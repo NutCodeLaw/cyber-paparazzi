@@ -94,5 +94,37 @@
       }
     ],
     "updated_at": "2026-11-23T09:07:04.943238+07:00"
+  },
+  {
+    "week_id": "2026-W49",
+    "date": "2026-11-30",
+    "episode_title": "Protein Genesis, Congressional Hot Seat & 0-Day AI Infiltrators",
+    "topics": [
+      {
+        "title": "GPT-6 ทลายพรมแดนชีวะ! ออกแบบโมเลกุลโปรตีน Bind เป้าหมายสำเร็จ 5 ชนิด",
+        "track": "ai_frontier"
+      },
+      {
+        "title": "สัญญาณเตือนระดับชาติ! AI Hackers ขุดและยิงช่องโหว่ 0-Day เองแบบไร้เงามนุษย์",
+        "track": "software_devtools"
+      },
+      {
+        "title": "Anthropic ส่ง Claude Ship นั่งเก้าอี้ Senior Dev ตรวจโค้ด แก้บั๊ก และกด Approved PR อัตโนมัติ",
+        "track": "software_devtools"
+      },
+      {
+        "title": "Jensen Huang เตรียมขึ้นเวทีชี้แจงสภาคองเกรสสหรัฐฯ สางปมคุมส่งออกชิป AI สุดเดือด",
+        "track": "hardware_silicon"
+      },
+      {
+        "title": "ฉีกตำราประสาทเทียม! DAWIN ประมวลผลคลื่น Spatiotemporal เรียนรู้มิติเวลาแบบต่อเนื่อง",
+        "track": "local_open_ai"
+      },
+      {
+        "title": "มือกลไกไบโอนิกเจเนอเรชันใหม่ เชื่อมเส้นประสาทแขน รับรู้แรงสัมผัสได้เหมือนแขนจริง!",
+        "track": "deep_tech"
+      }
+    ],
+    "updated_at": "2026-11-30T09:13:33.475552+07:00"
   }
 ]

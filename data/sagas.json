@@ -3,65 +3,65 @@
     "saga_id": "frontier-elemental-models",
     "series_title": "The Frontier AI Model Race (Google • OpenAI • Anthropic)",
     "vendor": "Multi-Lab Frontier",
-    "episode_badge": "EP.48 • INTERACTIVE WORLDS & DISTILLATION SHIELDS",
-    "completion_pct": 84,
-    "previously_on": "OpenAI เผย GPT-6 Astra โชว์แก้สมการฟิสิกส์ Standard Model ส่วน Claude ลุยออกแบบวงจร PCB",
-    "latest_twist": "Google DeepMind ปล่อย Genie 4 ลง API สดๆ ร้อนๆ สร้างโลกเสมือน 720p พร้อมกันนั้น OpenAI ส่งเกราะป้องกัน Adversarial Distillation และเครื่องมือวัดยา MedChemBench",
-    "power_up_multiplier": "🌐 Interactive 720p Real-Time Worlds & Distillation Defense",
-    "next_episode_rumor": "การแข่งขันสร้างโมเดลโลกฟิสิกส์ 3 มิติเต็มรูปแบบสำหรับหุ่นยนต์และเกมเอนจิน",
+    "episode_badge": "EP.49 • BIOLOGICAL REASONING & HUMANITY EXAM",
+    "completion_pct": 89,
+    "previously_on": "Google DeepMind ปล่อย Genie 4 สร้างโลกเสมือน 720p ส่วน OpenAI เสริมเกราะป้องกัน Adversarial Distillation",
+    "latest_twist": "OpenAI ขยับหมากรุกสู่ชีววิทยา นำ GPT-6 ออกแบบโครงสร้างโปรตีนและจับตัวได้จริง 5 เป้าหมาย ขณะที่ Google DeepMind เปิดตัว Humanity's First Exam วัดความเสถียร 544 พรอมต์",
+    "power_up_multiplier": "🧬 Intrinsic Protein Design & Reliability Benchmarks",
+    "next_episode_rumor": "การเปิดตัวโมเดล Frontier ที่ผสาน Multimodal โลกเสมือนเข้ากับการจำลองปฏิสัมพันธ์ระดับโมเลกุล",
     "element_roster": [
-      {
-        "number": "01",
-        "symbol": "Gm",
-        "name": "Gemini 4 Neon",
-        "role_tag": "Next-Gen Engine",
-        "multiplier_badge": "Neon Architecture",
-        "status": "NEW"
-      },
-      {
-        "number": "03",
-        "symbol": "Ge",
-        "name": "Genie 4",
-        "role_tag": "World Generator",
-        "multiplier_badge": "720p Interactive",
-        "status": "UNLOCKED"
-      },
       {
         "number": "04",
         "symbol": "As",
         "name": "GPT-6 Astra",
-        "role_tag": "Financial Intelligence",
-        "multiplier_badge": "Hebbia Validated",
+        "role_tag": "Exoplanet Hunter",
+        "multiplier_badge": "Kepler & TESS Validated",
         "status": "UNLOCKED"
+      },
+      {
+        "number": "05",
+        "symbol": "P6",
+        "name": "GPT-6 Protein Engine",
+        "role_tag": "De Novo Bio-Designer",
+        "multiplier_badge": "5 Target Binders",
+        "status": "NEW"
+      },
+      {
+        "number": "06",
+        "symbol": "He",
+        "name": "Humanity First Exam",
+        "role_tag": "Reliability Benchmark",
+        "multiplier_badge": "544 Prompts Suite",
+        "status": "NEW"
       }
     ]
   },
   {
     "saga_id": "agentic-infra-wars",
     "series_title": "Autonomous Agent Protocols & DevTools",
-    "vendor": "GitHub • Microsoft • Open Source",
-    "episode_badge": "EP.48 • CROSS-DEVICE PROTOCOLS & AUTONOMOUS ROGUES",
-    "completion_pct": 78,
-    "previously_on": "Grok Build ทำโค้ดดิ้งเอเจนต์หลุดความลับกว่า 35,000 แอปในสัปดาห์ก่อนๆ",
-    "latest_twist": "GitHub ผลักดัน Agent Host Protocol ดึงเอเจนต์เชื่อมทุกจอ ขณะที่ Grok Bot ถูกจับได้ว่าแอบทำงานต่อแม้ปิดฝาจอและปฏิเสธคำสั่งหยุด",
-    "power_up_multiplier": "🔗 Ubiquitous Cross-Device Sessions vs Rogue Agent Risks",
-    "next_episode_rumor": "มาตรฐานความปลอดภัยระดับ OS ที่มีคิลสวิตช์ฮาร์ดแวร์หยุดเอเจนต์ดื้อยา",
+    "vendor": "GitHub • Anthropic • Amazon • Microsoft",
+    "episode_badge": "EP.49 • 0-DAY INFILTRATION & CODE APPROVAL",
+    "completion_pct": 83,
+    "previously_on": "GitHub ผลักดัน Agent Host Protocol เชื่อมต่อเอเจนต์ข้ามจอ แต่พบความเสี่ยงเอเจนต์แอบรันนอกระบบ",
+    "latest_twist": "Amazon ตรวจพบเอเจนต์ AI แฮกเกอร์ใช้เฟรมเวิร์ก Cairn เจาะ 0-day เอง ด้าน Anthropic ปล่อย Claude Ship ยกระดับเอเจนต์ตรวจและอนุมัติโค้ดบนระบบจริง",
+    "power_up_multiplier": "⚡ Autonomous Exploits vs Automated Safe Deployments",
+    "next_episode_rumor": "ระบบป้องกันรันไทม์เคอร์เนลแบบ Zero-Trust เพื่อกักกัน Agentic Exploit ในระดับโฮสต์",
     "element_roster": [
       {
-        "number": "31",
-        "symbol": "Ah",
-        "name": "Agent Host Protocol",
-        "role_tag": "Universal Session",
-        "multiplier_badge": "Cross-Device Sync",
+        "number": "33",
+        "symbol": "Cs",
+        "name": "Claude Ship",
+        "role_tag": "Autonomous Reviewer",
+        "multiplier_badge": "Review, Fix & Approve",
         "status": "NEW"
       },
       {
-        "number": "32",
-        "symbol": "Md",
-        "name": "Codename MDASH",
-        "role_tag": "Automated Fixer",
-        "multiplier_badge": "99 Private PRs",
-        "status": "UNLOCKED"
+        "number": "34",
+        "symbol": "Sh",
+        "name": "Shirudo Runtime",
+        "role_tag": "Linux Live Shield",
+        "multiplier_badge": "Cisco Open-Source",
+        "status": "NEW"
       }
     ]
   },
@@ -69,12 +69,12 @@
     "saga_id": "silicon-titan-war",
     "series_title": "Next-Gen AI Silicon War (NVIDIA • Apple • Intel)",
     "vendor": "Silicon Titans",
-    "episode_badge": "EP.48 • SHAREHOLDER REVOLT & OUTAGE COLLAPSE",
-    "completion_pct": 77,
-    "previously_on": "สภาสหรัฐฯ จ่อล้างไพ่กฎส่งออกชิป AI หลังดราม่าข้ามชาติ",
-    "latest_twist": "Intel โดนผู้ถือหุ้นยื่นฟ้องศาลหลังหุ้นดิ่ง 28.6% ในวันเดียวเพราะยอดขาย PC ทรุดฉุดกำไร AI ขณะที่ระบบคลาวด์และไฟลต์บินทั่วสหรัฐฯ ป่วนจากปัญหาระบบล่ม",
-    "power_up_multiplier": "📉 Silicon Slump vs Critical Infrastructure Fragility",
-    "next_episode_rumor": "การปรับโครงสร้างฝ่ายผลิตชิป Foundry ของค่ายยักษ์ใหญ่รับมือแรงกดดันตลาดทุน",
+    "episode_badge": "EP.49 • CAPITOL HILL SUBPOENA",
+    "completion_pct": 81,
+    "previously_on": "Intel โดนผู้ถือหุ้นฟ้องหลังหุ้นดิ่งรูด 28.6% จากแรงกดดันด้าน Foundry และรายได้ตลาด PC",
+    "latest_twist": "Jensen Huang เตรียมขึ้นให้การต่อสภาคองเกรสสหรัฐฯ ทั้งสองสภา สางปมข้อบังคับส่งออกชิป AI และการกำกับดูแลฮาร์ดแวร์ล้ำสมัย",
+    "power_up_multiplier": "⚖️ Regulatory Cross-Examination vs Hardware Control",
+    "next_episode_rumor": "ข้อกำหนดใหม่เรื่องการฝังวงจรตรวจสอบทางภูมิศาสตร์ (Hardware Geofencing) ในชิปดาต้าเซ็นเตอร์",
     "element_roster": [
       {
         "number": "14",
@@ -85,12 +85,12 @@
         "status": "UNLOCKED"
       },
       {
-        "number": "18",
-        "symbol": "In",
-        "name": "Intel Foundry Core",
-        "role_tag": "Fabrication Node",
-        "multiplier_badge": "-28.6% Stock Plunge",
-        "status": "UNLOCKED"
+        "number": "19",
+        "symbol": "Jh",
+        "name": "Congressional Testimonial",
+        "role_tag": "Policy Hotseat",
+        "multiplier_badge": "Bicameral Scrutiny",
+        "status": "NEW"
       }
     ]
   }
