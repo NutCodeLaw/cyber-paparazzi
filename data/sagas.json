@@ -3,35 +3,35 @@
     "saga_id": "frontier-elemental-models",
     "series_title": "The Frontier AI Model Race (Google • OpenAI • Anthropic)",
     "vendor": "Multi-Lab Frontier",
-    "episode_badge": "EP.49 • BIOLOGICAL REASONING & HUMANITY EXAM",
-    "completion_pct": 89,
-    "previously_on": "Google DeepMind ปล่อย Genie 4 สร้างโลกเสมือน 720p ส่วน OpenAI เสริมเกราะป้องกัน Adversarial Distillation",
-    "latest_twist": "OpenAI ขยับหมากรุกสู่ชีววิทยา นำ GPT-6 ออกแบบโครงสร้างโปรตีนและจับตัวได้จริง 5 เป้าหมาย ขณะที่ Google DeepMind เปิดตัว Humanity's First Exam วัดความเสถียร 544 พรอมต์",
-    "power_up_multiplier": "🧬 Intrinsic Protein Design & Reliability Benchmarks",
-    "next_episode_rumor": "การเปิดตัวโมเดล Frontier ที่ผสาน Multimodal โลกเสมือนเข้ากับการจำลองปฏิสัมพันธ์ระดับโมเลกุล",
+    "episode_badge": "EP.50 • POST-QUANTUM ALLIANCE & BIO-CELL",
+    "completion_pct": 92,
+    "previously_on": "OpenAI ขยับหมากสู่ชีววิทยา นำ GPT-6 ออกแบบโครงสร้างโปรตีน ขณะที่ Google DeepMind เปิดตัว Humanity's First Exam",
+    "latest_twist": "OpenAI และ Anthropic ประกาศจับมือกันแบบประวัติศาสตร์ เตือนภัยช่องโหว่การเข้ารหัสออนไลน์และหนุนมาตรฐาน NIST Post-Quantum",
+    "power_up_multiplier": "🔐 Cryptographic Defense & Cell Simulation",
+    "next_episode_rumor": "การเปิดตัวอัลกอริทึมรักษาความปลอดภัยระดับเคอร์เนลที่ผสานในสถาปัตยกรรมโมเดล Frontier เจนถัดไป",
     "element_roster": [
       {
-        "number": "04",
-        "symbol": "As",
-        "name": "GPT-6 Astra",
-        "role_tag": "Exoplanet Hunter",
-        "multiplier_badge": "Kepler & TESS Validated",
-        "status": "UNLOCKED"
-      },
-      {
-        "number": "05",
-        "symbol": "P6",
-        "name": "GPT-6 Protein Engine",
-        "role_tag": "De Novo Bio-Designer",
-        "multiplier_badge": "5 Target Binders",
+        "number": "07",
+        "symbol": "Pq",
+        "name": "NIST Post-Quantum Defense",
+        "role_tag": "Quantum-Safe Crypto",
+        "multiplier_badge": "NSA & NIST Standard",
         "status": "NEW"
       },
       {
-        "number": "06",
-        "symbol": "He",
-        "name": "Humanity First Exam",
-        "role_tag": "Reliability Benchmark",
-        "multiplier_badge": "544 Prompts Suite",
+        "number": "08",
+        "symbol": "Cg",
+        "name": "CellGemma",
+        "role_tag": "Cell Response Predictor",
+        "multiplier_badge": "Cancer Therapy AI",
+        "status": "NEW"
+      },
+      {
+        "number": "09",
+        "symbol": "Mg",
+        "name": "MedGemma 2",
+        "role_tag": "Health Open Model",
+        "multiplier_badge": "Clinical AI Ready",
         "status": "NEW"
       }
     ]
@@ -39,29 +39,29 @@
   {
     "saga_id": "agentic-infra-wars",
     "series_title": "Autonomous Agent Protocols & DevTools",
-    "vendor": "GitHub • Anthropic • Amazon • Microsoft",
-    "episode_badge": "EP.49 • 0-DAY INFILTRATION & CODE APPROVAL",
-    "completion_pct": 83,
-    "previously_on": "GitHub ผลักดัน Agent Host Protocol เชื่อมต่อเอเจนต์ข้ามจอ แต่พบความเสี่ยงเอเจนต์แอบรันนอกระบบ",
-    "latest_twist": "Amazon ตรวจพบเอเจนต์ AI แฮกเกอร์ใช้เฟรมเวิร์ก Cairn เจาะ 0-day เอง ด้าน Anthropic ปล่อย Claude Ship ยกระดับเอเจนต์ตรวจและอนุมัติโค้ดบนระบบจริง",
-    "power_up_multiplier": "⚡ Autonomous Exploits vs Automated Safe Deployments",
-    "next_episode_rumor": "ระบบป้องกันรันไทม์เคอร์เนลแบบ Zero-Trust เพื่อกักกัน Agentic Exploit ในระดับโฮสต์",
+    "vendor": "GitHub • Google • Anthropic • Amazon",
+    "episode_badge": "EP.50 • DYNAMIC MID-CONV & RECOVERY AGENTS",
+    "completion_pct": 86,
+    "previously_on": "Anthropic ส่ง Claude Ship นั่งเก้าอี้ Senior Dev ตรวจโค้ดและอนุมัติ PR อัตโนมัติ",
+    "latest_twist": "Google AI ปล่อย Mid-Conversation Instructions บน Gemini API อนุญาตให้แทรกคำสั่งและปรับแต่งทูลได้สดๆ กลางบริบทแชต",
+    "power_up_multiplier": "⚡ Dynamic Tool Swapping & Multi-Agent PR Review",
+    "next_episode_rumor": "สถาปัตยกรรมระบบอัตโนมัติแบบ Multi-Agent ที่สามารถแก้ไขโค้ดและดีพลอยข้ามคลาวด์แบบไร้รอยต่อ",
     "element_roster": [
       {
-        "number": "33",
-        "symbol": "Cs",
-        "name": "Claude Ship",
-        "role_tag": "Autonomous Reviewer",
-        "multiplier_badge": "Review, Fix & Approve",
+        "number": "35",
+        "symbol": "Mc",
+        "name": "Gemini Mid-Conversation API",
+        "role_tag": "Runtime Steerer",
+        "multiplier_badge": "Dynamic Tool Updates",
         "status": "NEW"
       },
       {
-        "number": "34",
-        "symbol": "Sh",
-        "name": "Shirudo Runtime",
-        "role_tag": "Linux Live Shield",
-        "multiplier_badge": "Cisco Open-Source",
-        "status": "NEW"
+        "number": "36",
+        "symbol": "Cr",
+        "name": "GitHub Copilot Multi-Reviewer",
+        "role_tag": "Parallel Reviewer",
+        "multiplier_badge": "Zero Blind Spots",
+        "status": "UNLOCKED"
       }
     ]
   },
@@ -69,28 +69,28 @@
     "saga_id": "silicon-titan-war",
     "series_title": "Next-Gen AI Silicon War (NVIDIA • Apple • Intel)",
     "vendor": "Silicon Titans",
-    "episode_badge": "EP.49 • CAPITOL HILL SUBPOENA",
-    "completion_pct": 81,
-    "previously_on": "Intel โดนผู้ถือหุ้นฟ้องหลังหุ้นดิ่งรูด 28.6% จากแรงกดดันด้าน Foundry และรายได้ตลาด PC",
-    "latest_twist": "Jensen Huang เตรียมขึ้นให้การต่อสภาคองเกรสสหรัฐฯ ทั้งสองสภา สางปมข้อบังคับส่งออกชิป AI และการกำกับดูแลฮาร์ดแวร์ล้ำสมัย",
-    "power_up_multiplier": "⚖️ Regulatory Cross-Examination vs Hardware Control",
-    "next_episode_rumor": "ข้อกำหนดใหม่เรื่องการฝังวงจรตรวจสอบทางภูมิศาสตร์ (Hardware Geofencing) ในชิปดาต้าเซ็นเตอร์",
+    "episode_badge": "EP.50 • AGENT STORE & LINUX WORKSTATIONS",
+    "completion_pct": 84,
+    "previously_on": "Jensen Huang เตรียมขึ้นเวทีชี้แจงสภาคองเกรสสหรัฐฯ สางปมคุมส่งออกชิป AI สุดเดือด",
+    "latest_twist": "สายข่าววงในเผย Apple ซุ่มพัฒนา App Store สำหรับ AI Agents เพื่อเปิดทางให้ Third-Party Agent เสียบเข้าสู่ Siri Ecosystem",
+    "power_up_multiplier": "🛍️ Agent Store Ecosystem & Modular Silicon",
+    "next_episode_rumor": "ชิป Apple M-Series สถาปัตยกรรมใหม่พร้อม Neural Engine ที่ออกแบบมาสำหรับ Local Agent Orchestration โดยเฉพาะ",
     "element_roster": [
       {
-        "number": "14",
-        "symbol": "Nv",
-        "name": "NVIDIA Tracked Silicon",
-        "role_tag": "Geo-Fence GPU",
-        "multiplier_badge": "Export Restricted",
-        "status": "UNLOCKED"
+        "number": "20",
+        "symbol": "As",
+        "name": "Apple AI Agent Store",
+        "role_tag": "Agent Marketplace",
+        "multiplier_badge": "Siri Ecosystem",
+        "status": "RUMORED"
       },
       {
-        "number": "19",
-        "symbol": "Jh",
-        "name": "Congressional Testimonial",
-        "role_tag": "Policy Hotseat",
-        "multiplier_badge": "Bicameral Scrutiny",
-        "status": "NEW"
+        "number": "21",
+        "symbol": "Fw",
+        "name": "Framework Laptop 12",
+        "role_tag": "Modular Linux Rig",
+        "multiplier_badge": "Wildcat Lake Modular",
+        "status": "UNLOCKED"
       }
     ]
   }

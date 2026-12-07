@@ -126,5 +126,37 @@
       }
     ],
     "updated_at": "2026-11-30T09:13:33.475552+07:00"
+  },
+  {
+    "week_id": "2026-W50",
+    "date": "2026-12-07",
+    "episode_title": "Quantum Panic, Cancer Bio-AI & The Closed-Source Pivot",
+    "topics": [
+      {
+        "title": "OpenAI x Anthropic พันธมิตรสะเทือนวงการ! ประกาศเตือนภัยควอนตัมเจาะระบบเข้ารหัสลับ",
+        "track": "ai_frontier"
+      },
+      {
+        "title": "Google DeepMind ส่ง CellGemma ปฏิวัติพันธุศาสตร์ ทำนายพฤติกรรมเซลล์สยบมะเร็ง!",
+        "track": "deep_tech"
+      },
+      {
+        "title": "สายฟรีระส่ำ! DeepSeek จ่อล็อกกุญแจโมเดลเรือธง เลิกโอเพนซอร์สอ้างความปลอดภัยโลก",
+        "track": "local_open_ai"
+      },
+      {
+        "title": "Gemini API ปล่อย Mid-Conversation Updates สั่งเปลี่ยนทูลและปรับพฤติกรรมสดกลางแชต!",
+        "track": "software_devtools"
+      },
+      {
+        "title": "Apple จ่อผุด App Store สำหรับ AI Agents ปั้น Siri สู่ศูนย์กลางสั่งการบริการข้ามแอป!",
+        "track": "hardware_silicon"
+      },
+      {
+        "title": "ดาวเทียมดูดอากาศสู่อวกาศ! นวัตกรรม Air-Breathing Engines ชิงชัยวงโคจรต่ำพิเศษ",
+        "track": "deep_tech"
+      }
+    ],
+    "updated_at": "2026-12-07T09:10:13.429965+07:00"
   }
 ]

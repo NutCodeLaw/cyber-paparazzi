@@ -1,0 +1,420 @@
+{
+  "week_id": "2026-W50",
+  "date": "2026-12-07",
+  "date_formatted": "วันจันทร์ที่ 7 ธันวาคม 2569",
+  "time": "09:09 น.",
+  "intel_stats": {
+    "total_feeds": 18,
+    "active_feeds": 18,
+    "raw_candidates": 112,
+    "recent_deduped": 76,
+    "selected_count": 76
+  },
+  "episode_banner": {
+    "season_ep": "SEASON 2026 • EP.50",
+    "episode_title": "Quantum Panic, Cancer Bio-AI & The Closed-Source Pivot",
+    "heat_score": 92,
+    "heat_label": "CODE RED",
+    "heat_rationale": "ความตื่นตระหนกด้านการเข้ารหัสลับสั่นสะเทือนวงการเมื่อ OpenAI และ Anthropic จับมือเตือนภัยควอนตัม ขณะที่ DeepSeek ส่อแววปิดประตูโอเพนซอร์สเพื่อความปลอดภัยระดับชาติ",
+    "wiretap_ticker": [
+      "OpenAI ผนึกกำลัง Anthropic ออกแถลงการณ์ร่วมด่วน ปลุกโลกไซเบอร์เปลี่ยนผ่านสู่ Post-Quantum Crypto",
+      "Google DeepMind ส่ง CellGemma ปฏิวัติแบบจำลองเซลล์มะเร็ง สปีดวงการวิจัยยาแบบก้าวกระโดด",
+      "DeepSeek ส่งสัญญาณช็อกวงการ อาจปิดซอร์สโมเดลเรือธงตัวท็อป สกัดภัยคุกคาม AI ขั้นวิกฤต"
+    ]
+  },
+  "tech_series_sagas": [
+    {
+      "saga_id": "frontier-elemental-models",
+      "series_title": "The Frontier AI Model Race (Google • OpenAI • Anthropic)",
+      "vendor": "Multi-Lab Frontier",
+      "episode_badge": "EP.50 • POST-QUANTUM ALLIANCE & BIO-CELL",
+      "completion_pct": 92,
+      "previously_on": "OpenAI ขยับหมากสู่ชีววิทยา นำ GPT-6 ออกแบบโครงสร้างโปรตีน ขณะที่ Google DeepMind เปิดตัว Humanity's First Exam",
+      "latest_twist": "OpenAI และ Anthropic ประกาศจับมือกันแบบประวัติศาสตร์ เตือนภัยช่องโหว่การเข้ารหัสออนไลน์และหนุนมาตรฐาน NIST Post-Quantum",
+      "power_up_multiplier": "🔐 Cryptographic Defense & Cell Simulation",
+      "next_episode_rumor": "การเปิดตัวอัลกอริทึมรักษาความปลอดภัยระดับเคอร์เนลที่ผสานในสถาปัตยกรรมโมเดล Frontier เจนถัดไป",
+      "element_roster": [
+        {
+          "number": "07",
+          "symbol": "Pq",
+          "name": "NIST Post-Quantum Defense",
+          "role_tag": "Quantum-Safe Crypto",
+          "multiplier_badge": "NSA & NIST Standard",
+          "status": "NEW"
+        },
+        {
+          "number": "08",
+          "symbol": "Cg",
+          "name": "CellGemma",
+          "role_tag": "Cell Response Predictor",
+          "multiplier_badge": "Cancer Therapy AI",
+          "status": "NEW"
+        },
+        {
+          "number": "09",
+          "symbol": "Mg",
+          "name": "MedGemma 2",
+          "role_tag": "Health Open Model",
+          "multiplier_badge": "Clinical AI Ready",
+          "status": "NEW"
+        }
+      ]
+    },
+    {
+      "saga_id": "agentic-infra-wars",
+      "series_title": "Autonomous Agent Protocols & DevTools",
+      "vendor": "GitHub • Google • Anthropic • Amazon",
+      "episode_badge": "EP.50 • DYNAMIC MID-CONV & RECOVERY AGENTS",
+      "completion_pct": 86,
+      "previously_on": "Anthropic ส่ง Claude Ship นั่งเก้าอี้ Senior Dev ตรวจโค้ดและอนุมัติ PR อัตโนมัติ",
+      "latest_twist": "Google AI ปล่อย Mid-Conversation Instructions บน Gemini API อนุญาตให้แทรกคำสั่งและปรับแต่งทูลได้สดๆ กลางบริบทแชต",
+      "power_up_multiplier": "⚡ Dynamic Tool Swapping & Multi-Agent PR Review",
+      "next_episode_rumor": "สถาปัตยกรรมระบบอัตโนมัติแบบ Multi-Agent ที่สามารถแก้ไขโค้ดและดีพลอยข้ามคลาวด์แบบไร้รอยต่อ",
+      "element_roster": [
+        {
+          "number": "35",
+          "symbol": "Mc",
+          "name": "Gemini Mid-Conversation API",
+          "role_tag": "Runtime Steerer",
+          "multiplier_badge": "Dynamic Tool Updates",
+          "status": "NEW"
+        },
+        {
+          "number": "36",
+          "symbol": "Cr",
+          "name": "GitHub Copilot Multi-Reviewer",
+          "role_tag": "Parallel Reviewer",
+          "multiplier_badge": "Zero Blind Spots",
+          "status": "UNLOCKED"
+        }
+      ]
+    },
+    {
+      "saga_id": "silicon-titan-war",
+      "series_title": "Next-Gen AI Silicon War (NVIDIA • Apple • Intel)",
+      "vendor": "Silicon Titans",
+      "episode_badge": "EP.50 • AGENT STORE & LINUX WORKSTATIONS",
+      "completion_pct": 84,
+      "previously_on": "Jensen Huang เตรียมขึ้นเวทีชี้แจงสภาคองเกรสสหรัฐฯ สางปมคุมส่งออกชิป AI สุดเดือด",
+      "latest_twist": "สายข่าววงในเผย Apple ซุ่มพัฒนา App Store สำหรับ AI Agents เพื่อเปิดทางให้ Third-Party Agent เสียบเข้าสู่ Siri Ecosystem",
+      "power_up_multiplier": "🛍️ Agent Store Ecosystem & Modular Silicon",
+      "next_episode_rumor": "ชิป Apple M-Series สถาปัตยกรรมใหม่พร้อม Neural Engine ที่ออกแบบมาสำหรับ Local Agent Orchestration โดยเฉพาะ",
+      "element_roster": [
+        {
+          "number": "20",
+          "symbol": "As",
+          "name": "Apple AI Agent Store",
+          "role_tag": "Agent Marketplace",
+          "multiplier_badge": "Siri Ecosystem",
+          "status": "RUMORED"
+        },
+        {
+          "number": "21",
+          "symbol": "Fw",
+          "name": "Framework Laptop 12",
+          "role_tag": "Modular Linux Rig",
+          "multiplier_badge": "Wildcat Lake Modular",
+          "status": "UNLOCKED"
+        }
+      ]
+    }
+  ],
+  "weekly_showdown": {
+    "title": "ศึกเดิมพันความปลอดภัย: Open-Weight Autonomy ปะทะ Frontier Quantum Shield",
+    "fighter_left": {
+      "name": "Frontier Alliance (OpenAI & Anthropic)",
+      "vendor": "OpenAI / Anthropic",
+      "avatar_emoji": "🛡️",
+      "total_score": 90,
+      "special_move": "Post-Quantum Cryptographic Pact"
+    },
+    "fighter_right": {
+      "name": "DeepSeek Open Retreat",
+      "vendor": "DeepSeek",
+      "avatar_emoji": "🛑",
+      "total_score": 83,
+      "special_move": "High-Capability Model Gatekeeping"
+    },
+    "winner_verdict": "Frontier Alliance ครองเกมสัปดาห์นี้ด้วยการชิงธงผู้นำความปลอดภัยไซเบอร์ระดับชาติและผลักดันมาตรฐานสากล ขณะที่การถอยร่นของ DeepSeek สร้างความระส่ำระสายในฝั่งโอเพนซอร์ส",
+    "rounds": [
+      {
+        "metric_name": "ยกที่ 1: วิสัยทัศน์ความปลอดภัยระดับโครงสร้าง (Systemic Security)",
+        "left_pct": 58,
+        "right_pct": 42,
+        "round_note": "พันธมิตร OpenAI-Anthropic ปลุกตื่นตัวควอนตัมร่วมกับ NIST และ NSA"
+      },
+      {
+        "metric_name": "ยกที่ 2: ความเชื่อมั่นต่อชุมชนนักพัฒนา (Developer Trust)",
+        "left_pct": 52,
+        "right_pct": 48,
+        "round_note": "DeepSeek ส่งสัญญาณกักโมเดลท็อปไว้หลังกำแพงปิด ทำลายความหวังสาย Open"
+      },
+      {
+        "metric_name": "ยกที่ 3: อิทธิพลชี้นำนโยบายระดับโลก (Policy Influence)",
+        "left_pct": 60,
+        "right_pct": 40,
+        "round_note": "สหรัฐฯ ขานรับแนวทาง Post-Quantum ทันที ทิ้งให้ฝั่งโมเดลเปิดต้องปรับกระบวนทัพ"
+      }
+    ]
+  },
+  "ai_arms_race": [
+    {
+      "faction": "OpenAI",
+      "icon": "🟢",
+      "power_score": 91,
+      "weekly_delta": 3,
+      "stance_badge": "STRIKING",
+      "signature_move": "จับมือ Anthropic ดัน Post-Quantum Crypto และแจกสิทธิ์ ChatGPT รัฐแคลิฟอร์เนีย"
+    },
+    {
+      "faction": "Google DeepMind",
+      "icon": "🔵",
+      "power_score": 90,
+      "weekly_delta": 4,
+      "stance_badge": "SURGING",
+      "signature_move": "เปิดตัว CellGemma ทลายขีดจำกัดมะเร็ง และส่ง MedGemma 2 ลงสนามการแพทย์"
+    },
+    {
+      "faction": "Anthropic",
+      "icon": "🟠",
+      "power_score": 88,
+      "weekly_delta": 2,
+      "stance_badge": "SURGING",
+      "signature_move": "ร่วมแถลงการณ์ควอนตัมและรุกคืบอุตสาหกรรมยาด้วยโมเดลชีววิทยา"
+    },
+    {
+      "faction": "Meta & Open-Weight",
+      "icon": "🦙",
+      "power_score": 81,
+      "weekly_delta": -1,
+      "stance_badge": "DEFENDING",
+      "signature_move": "รับแรงกระแทกข่าวลือ DeepSeek ส่อแววถอยทัพการปล่อยโมเดลเสรี"
+    },
+    {
+      "faction": "NVIDIA & Silicon",
+      "icon": "⚡",
+      "power_score": 91,
+      "weekly_delta": 1,
+      "stance_badge": "DOMINATING",
+      "signature_move": "เดินหน้าคุมฮาร์ดแวร์ดาต้าเซ็นเตอร์เตรียมพร้อมรับเวิร์กลอยด์ Post-Quantum"
+    },
+    {
+      "faction": "xAI & DeepSeek",
+      "icon": "🟣",
+      "power_score": 79,
+      "weekly_delta": -2,
+      "stance_badge": "CHALLENGING",
+      "signature_move": "DeepSeek พิจารณาปิดซอร์สโมเดลตัวเก่ง อ้างความเสี่ยงด้านความปลอดภัย"
+    }
+  ],
+  "top_scoops": [
+    {
+      "track": "ai_frontier",
+      "headline": "OpenAI x Anthropic พันธมิตรสะเทือนวงการ! ประกาศเตือนภัยควอนตัมเจาะระบบเข้ารหัสลับ",
+      "paparazzi_hook": "สองค่ายยักษ์ใหญ่ที่เคยฟาดฟันกันแทบตาย จู่ๆ กอดคอออกแถลงการณ์ร่วมช็อกโลก! สายสืบชี้พบสัญญาณอันตรายว่าการเข้ารหัสลับปัจจุบันส่อแววแตกพ่ายต่อพลังคำนวณขั้นสูง",
+      "engineer_spec_summary": "แถลงการณ์ร่วมผลักดันองค์กรทั่วโลกเร่งย้ายไปใช้มาตรฐาน Post-Quantum Cryptography ของ NIST ทันที หลังพบจุดอ่อนในการเข้ารหัสแบบดั้งเดิมที่ใช้บนอินเทอร์เน็ต ขณะที่อัลกอริทึมมาตรฐานใหม่ไม่ได้รับผลกระทบ",
+      "spec_chips": [
+        "🔐 NIST PQC Standards",
+        "⚡ Joint Threat Advisory",
+        "🎯 Zero Trust Encryption"
+      ],
+      "hype_score": 95,
+      "real_impact_score": 96,
+      "spy_verdict": "GAME CHANGER",
+      "source_name": "OpenAI Newsroom",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "track": "deep_tech",
+      "headline": "Google DeepMind ส่ง CellGemma ปฏิวัติพันธุศาสตร์ ทำนายพฤติกรรมเซลล์สยบมะเร็ง!",
+      "paparazzi_hook": "ไม่ใช่แค่เล่นเกมหรือเขียนโค้ดแล้ว! DeepMind ปล่อยโมเดลระดับโมเลกุลเจาะลึกปฏิกิริยาเซลล์มนุษย์ ทำเอาบริษัทยาชั้นนำนั่งไม่ติดเก้าอี้",
+      "engineer_spec_summary": "CellGemma ถูกออกแบบเพื่อพยากรณ์การตอบสนองของเซลล์ต่อการรักษาแบบจำเพาะ ช่วยลดระยะเวลาและต้นทุนในการทดลองทางคลินิกเพื่อเร่งกระบวนการค้นคว้ายารักษามะเร็ง",
+      "spec_chips": [
+        "🧬 Cellular Prediction",
+        "🔬 Cancer Accelerated Discovery",
+        "📈 DeepMind Bio Core"
+      ],
+      "hype_score": 91,
+      "real_impact_score": 94,
+      "spy_verdict": "GAME CHANGER",
+      "source_name": "Google DeepMind Blog",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "track": "local_open_ai",
+      "headline": "สายฟรีระส่ำ! DeepSeek จ่อล็อกกุญแจโมเดลเรือธง เลิกโอเพนซอร์สอ้างความปลอดภัยโลก",
+      "paparazzi_hook": "ม้ามืดแดนมังกรที่เคยแจกโมเดลฟรีจนสะเทือน Silicon Valley จู่ๆ ส่งสัญญาณกลับลำกักโมเดลตัวท็อปไว้หลังกำแพง ทำเอาคอมมูนิตี้โอเพนซอร์สกรีดร้องระงม!",
+      "engineer_spec_summary": "DeepSeek เปิดเผยความเป็นไปได้ในการระงับการปล่อยโอเพนซอร์สสำหรับโมเดลรุ่นที่มีขีดความสามารถสูงสุด หลังความกังวลด้าน AI Safety และความเสี่ยงต่อการนำไปใช้ในทางที่ผิดระดับนานาชาติพุ่งสูง",
+      "spec_chips": [
+        "🛑 Model Withholding",
+        "⚠️ AI Risk Containment",
+        "🇨🇳 Frontier Export Restrict"
+      ],
+      "hype_score": 88,
+      "real_impact_score": 90,
+      "spy_verdict": "WATCHLIST",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5"
+    },
+    {
+      "track": "software_devtools",
+      "headline": "Gemini API ปล่อย Mid-Conversation Updates สั่งเปลี่ยนทูลและปรับพฤติกรรมสดกลางแชต!",
+      "paparazzi_hook": "ไม่ต้องทุบเซสชันทิ้งเพื่อเริ่มใหม่! Google เปิดฟีเจอร์เด็ดให้นักพัฒนาสับสวิตช์ System Instructions และแทรก Tool Call ได้ทันทีขณะเอเจนต์กำลังรันงาน",
+      "engineer_spec_summary": "ฟีเจอร์ Mid-conversation instruction and tool changes ใน Gemini API ช่วยให้เวิร์กโฟลว์ของ Agent มีความยืดหยุ่นสูง สามารถปรับแต่งนโยบายและชุดฟังก์ชันได้ตามบริบทจริงโดยไม่ต้องรีเซ็ต Context History",
+      "spec_chips": [
+        "⚡ Dynamic Tool Injection",
+        "🔄 In-flight Instruction Shift",
+        "🛠️ Gemini API Preview"
+      ],
+      "hype_score": 85,
+      "real_impact_score": 89,
+      "spy_verdict": "SOLID UPGRADE",
+      "source_name": "Google AI Blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "track": "hardware_silicon",
+      "headline": "Apple จ่อผุด App Store สำหรับ AI Agents ปั้น Siri สู่ศูนย์กลางสั่งการบริการข้ามแอป!",
+      "paparazzi_hook": "ทิม คุก ไม่ยอมตกขบวน! สื่อวงในแฉ Apple ซุ่มวางพิมพ์เขียวสโตร์รูปแบบใหม่ ให้ผู้ใช้ดาวน์โหลด Agentic Extensions มาเชื่อมต่อกับ Siri โดยตรง",
+      "engineer_spec_summary": "รายงานชี้ว่า Apple กำลังเตรียมโครงสร้างพื้นฐานเพื่อรองรับ Third-Party Agent Extensions บูรณาการเข้ากับ Siri เพื่อรองรับงาน Agentic Workflow ภายในระบบปฏิบัติการและอุปกรณ์ตระกูล Apple",
+      "spec_chips": [
+        "🤖 Agent Marketplace",
+        "🍏 Siri Next-Gen Hooks",
+        "📱 App Store Paradigm"
+      ],
+      "hype_score": 87,
+      "real_impact_score": 85,
+      "spy_verdict": "WATCHLIST",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "track": "deep_tech",
+      "headline": "ดาวเทียมดูดอากาศสู่อวกาศ! นวัตกรรม Air-Breathing Engines ชิงชัยวงโคจรต่ำพิเศษ",
+      "paparazzi_hook": "การแข่งขันอวกาศยุคใหม่ไม่พึ่งถังเชื้อเพลิงหนักๆ อีกต่อไป! นวัตกรรมเครื่องยนต์ดูดโมเลกุลก๊าซในชั้นบรรยากาศมาสร้างแรงขับเคลื่อนกำลังเปลี่ยนโฉมกองทัพดาวเทียม",
+      "engineer_spec_summary": "เทคโนโลยี Air-breathing electric propulsion กำลังถูกพัฒนาเพื่อรักษาตำแหน่งของดาวเทียมในระดับ Very Low Earth Orbit (VLEO) โดยการดูดอากาศเบาบางมาเป็นไอออนขับดัน ช่วยยืดอายุภารกิจได้หลายเท่า",
+      "spec_chips": [
+        "🚀 Air-Breathing Propulsion",
+        "🛰️ VLEO Orbit Control",
+        "⚡ Infinite Propellant Potential"
+      ],
+      "hype_score": 86,
+      "real_impact_score": 88,
+      "spy_verdict": "SOLID UPGRADE",
+      "source_name": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+    }
+  ],
+  "action_compass": {
+    "switch_now": [
+      {
+        "item": "Gemini API Mid-Conversation Updates",
+        "reason": "ช่วยให้ Agent เปลี่ยนเครื่องมือและคำสั่งได้ทันทีโดยไม่ต้องเริ่มต้นเซสชันใหม่ ประหยัดโทเคนและเวลา"
+      },
+      {
+        "item": "GitHub Copilot Multi-Agent Code Review",
+        "reason": "ใช้เอเจนต์อิสระหลายตัวช่วยสแกนโค้ดพร้อมกัน ลดจุดบอดความปลอดภัยและลดอัตรา False Positive ได้อย่างชัดเจน"
+      }
+    ],
+    "wait_next_ep": [
+      {
+        "item": "การพึ่งพาโมเดลโอเพนซอร์สตัวท็อปจาก DeepSeek",
+        "reason": "ควรรอดูความชัดเจนเรื่องนโยบายกักเก็บโมเดล ก่อนวางสถาปัตยกรรมระบบระยะยาวบนเชนดังกล่าว"
+      },
+      {
+        "item": "Apple AI Agent Ecosystem",
+        "reason": "ยังอยู่ในขั้นข่าวกรองและสเปกหลุด ควรรอการเปิดตัวเครื่องมือ SDK และ API อย่างเป็นทางการ"
+      }
+    ],
+    "skip_hype_trap": [
+      {
+        "item": "ความตื่นตระหนกว่าคอมพิวเตอร์ควอนตัมทำลายรหัสผ่านพังหมดวันนี้",
+        "reason": "อัลกอริทึมที่ถูกวิเคราะห์ยังไม่สามารถนำมาโจมตีได้จริงในทางปฏิบัติ แต่ควรเตรียมแผนย้ายสู่ NIST Post-Quantum ตามรอบปกติ"
+      }
+    ]
+  },
+  "launch_radar": [
+    {
+      "name": "CellGemma",
+      "category": "AI Model",
+      "vendor": "Google DeepMind",
+      "killer_spec": "พยากรณ์การตอบสนองของเซลล์มนุษย์ระดับแม่นยำสูงเพื่อเร่งพัฒนายารักษามะเร็ง",
+      "availability": "Research Preview",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "name": "MedGemma 2",
+      "category": "AI Model",
+      "vendor": "Google Research",
+      "killer_spec": "โมเดลเปิดสายการแพทย์ที่ทรงพลังที่สุดสำหรับนักพัฒนาโซลูชันสุขภาพ",
+      "availability": "Open-Weight",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5"
+    },
+    {
+      "name": "Gemini Mid-Conversation API",
+      "category": "Software",
+      "vendor": "Google AI",
+      "killer_spec": "ปรับแต่งคำสั่งและทูลของโมเดลได้ทันทีระหว่างเซสชันสนทนาต่อเนื่อง",
+      "availability": "API Preview",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "name": "Framework Laptop 12 (Linux Ready)",
+      "category": "Hardware",
+      "vendor": "Framework",
+      "killer_spec": "แล็ปท็อปโมดูลาร์ถอดประกอบง่าย พร้อมชิป Wildcat Lake และระบบปฏิบัติการ Fedora Linux",
+      "availability": "Available Now",
+      "source_url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
+    }
+  ],
+  "track_briefs": [
+    {
+      "track": "ai_frontier",
+      "tag": "#QuantumPact",
+      "headline": "OpenAI และ Anthropic ผนึกกำลังต้านภัยควอนตัม",
+      "punchline": "ศัตรูทางธุรกิจจับมือชั่วคราว ดันมาตรฐาน NIST Post-Quantum ปกป้องโครงสร้างพื้นฐานอินเทอร์เน็ตโลก",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "track": "hardware_silicon",
+      "tag": "#FrameworkModular",
+      "headline": "Framework Laptop 12 ปลุกชีพแล็ปท็อปสายโมดูลาร์คู่ Linux",
+      "punchline": "สเปก Intel Wildcat Lake ปรับแต่งพอร์ตได้ตามใจ คล่องตัวสูงเมื่อจับคู่กับโอเพนซอร์ส Fedora",
+      "source_url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
+    },
+    {
+      "track": "software_devtools",
+      "tag": "#CopilotCodeReview",
+      "headline": "GitHub Copilot ส่งเอเจนต์หลายหัวสแกนโค้ดไร้จุดบอด",
+      "punchline": "ลดปัญหากวนใจในการรีวิวโค้ดด้วยการใช้ AI หลายตัวร่วมตรวจสอบแบบคู่ขนานก่อนกด Approve",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "track": "local_open_ai",
+      "tag": "#MedGemma2",
+      "headline": "Google ส่ง MedGemma 2 โมเดลสุขภาพโอเพนเวตตัวท็อป",
+      "punchline": "เปิดให้นักพัฒนาสายชีวการแพทย์นำไปรันและปรับแต่งได้เสรี ยกระดับ AI สาธารณสุข",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5"
+    },
+    {
+      "track": "deep_tech",
+      "tag": "#VLEOPropulsion",
+      "headline": "ดาวเทียมติดแอร์เอนจิน ปฏิวัติการบินอวกาศชั้นบรรยากาศต่ำ",
+      "punchline": "ดูดโมเลกุลอากาศสร้างแรงผลักไฟฟ้า บินค้างฟ้าในระดับวงโคจรต่ำพิเศษได้ยาวนานต่อเนื่อง",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+    }
+  ],
+  "next_week_watchlist": [
+    {
+      "window": "สัปดาห์หน้า",
+      "event": "การประชุมสภาและรายงานความคืบหน้าเรื่องมาตรฐานควอนตัมตามคำแนะนำของ NSA และ NIST",
+      "hype_level": "HIGH"
+    },
+    {
+      "window": "ปลายเดือนธันวาคม",
+      "event": "แถลงการณ์อย่างเป็นทางการจาก DeepSeek เรื่องนโยบายการเปิดให้เข้าถึงโมเดลรุ่นใหม่",
+      "hype_level": "HIGH"
+    }
+  ],
+  "audio_script_th": "สวัสดีเช้าวันจันทร์ครับ นี่คือคลื่นลับ Cyber Paparazzi สรุปข่าว IT และ AI รอบสัปดาห์ที่ห้าสิบ ประจำวันที่เจ็ด ธันวาคม สองพันห้าร้อยหกสิบเก้า สัปดาห์นี้สมรภูมิปัญญาประดิษฐ์ส่งสัญญาณเตือนระดับสีแดง เมื่อสองค่ายคู่ปรับอย่างโอเพนเอไอและแอนโทรพิก จับมือกันออกแถลงการณ์ประวัติศาสตร์ เตือนภัยช่องโหว่ของการเข้ารหัสลับบนโลกออนไลน์ พร้อมเรียกร้องให้เปลี่ยนผ่านสู่มาตรฐานความปลอดภัยยุคโพสต์ควอนตัมของเอ็นไอเอสทีทันที ขณะเดียวกันฝั่งกูเกิลดีพไมนด์เดินหน้ารุกคืบวงการชีววิทยา เปิดตัวเซลล์เจมมา โมเดลพยากรณ์การตอบสนองของเซลล์มนุษย์เพื่อปฏิวัติการคิดค้นยารักษามะเร็ง และส่งเมดเจมมาสองลงสู่มือนักพัฒนาสายสุขภาพ แต่ที่ทำเอาชุมชนโอเพนซอร์สทั่วโลกต้องช็อก คือสัญญาณจากดีพซีคที่อาจพิจารณาปิดซอร์สโมเดลตัวเก่งที่สุดเพราะความกังวลด้านความปลอดภัยระดับสากล ปิดท้ายด้วยฝั่งฮาร์ดแวร์ เมื่อแอปเปิลซุ่มวางแผนสร้างแอปสโตร์สำหรับเอไอเอเจนต์โดยเฉพาะ สัปดาห์นี้โลกเทคโนโลยีเปลี่ยนผ่านเร็วมาก จับสัญญาณให้มั่น แล้วพบกันใหม่ในตอนต่อไปครับ"
+}
