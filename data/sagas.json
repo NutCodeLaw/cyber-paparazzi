@@ -3,35 +3,35 @@
     "saga_id": "frontier-elemental-models",
     "series_title": "The Frontier AI Model Race (Google • OpenAI • Anthropic)",
     "vendor": "Multi-Lab Frontier",
-    "episode_badge": "EP.50 • POST-QUANTUM ALLIANCE & BIO-CELL",
-    "completion_pct": 92,
-    "previously_on": "OpenAI ขยับหมากสู่ชีววิทยา นำ GPT-6 ออกแบบโครงสร้างโปรตีน ขณะที่ Google DeepMind เปิดตัว Humanity's First Exam",
-    "latest_twist": "OpenAI และ Anthropic ประกาศจับมือกันแบบประวัติศาสตร์ เตือนภัยช่องโหว่การเข้ารหัสออนไลน์และหนุนมาตรฐาน NIST Post-Quantum",
-    "power_up_multiplier": "🔐 Cryptographic Defense & Cell Simulation",
-    "next_episode_rumor": "การเปิดตัวอัลกอริทึมรักษาความปลอดภัยระดับเคอร์เนลที่ผสานในสถาปัตยกรรมโมเดล Frontier เจนถัดไป",
+    "episode_badge": "EP.51 • ASTRA UNLEASHED & MOLECULAR CRYPTO",
+    "completion_pct": 95,
+    "previously_on": "OpenAI และ Anthropic ประกาศจับมือเตือนภัยช่องโหว่รหัสลับ หนุนมาตรฐาน NIST Post-Quantum",
+    "latest_twist": "OpenAI ประกาศเปิดตัวเรือธง GPT-6.3 Astra และจับมือ Ligo Biosciences ทำ CryoAnalysisBench วิเคราะห์โครงสร้างโมเลกุลระดับ Cryo-EM",
+    "power_up_multiplier": "⚡ Hardest-Task Flagship & Cryo-EM Benchmark",
+    "next_episode_rumor": "การเปิดตัวโมเดล Frontier เจนถัดไปที่ผสานระบบความปลอดภัยและถอดรหัสพันธุกรรมแบบเรียลไทม์",
     "element_roster": [
       {
-        "number": "07",
-        "symbol": "Pq",
-        "name": "NIST Post-Quantum Defense",
-        "role_tag": "Quantum-Safe Crypto",
-        "multiplier_badge": "NSA & NIST Standard",
+        "number": "10",
+        "symbol": "As",
+        "name": "GPT-6.3 Astra",
+        "role_tag": "Flagship Workhorse",
+        "multiplier_badge": "Hardest Tasks",
         "status": "NEW"
       },
       {
-        "number": "08",
-        "symbol": "Cg",
-        "name": "CellGemma",
-        "role_tag": "Cell Response Predictor",
-        "multiplier_badge": "Cancer Therapy AI",
-        "status": "NEW"
+        "number": "11",
+        "symbol": "Cy",
+        "name": "GPT-6 Cyber",
+        "role_tag": "Security Auditor",
+        "multiplier_badge": "146 0-Days Caught",
+        "status": "UNLOCKED"
       },
       {
-        "number": "09",
-        "symbol": "Mg",
-        "name": "MedGemma 2",
-        "role_tag": "Health Open Model",
-        "multiplier_badge": "Clinical AI Ready",
+        "number": "12",
+        "symbol": "Nb",
+        "name": "Nano Banana 3",
+        "role_tag": "Visual Engine",
+        "multiplier_badge": "Gemini Integration",
         "status": "NEW"
       }
     ]
@@ -40,27 +40,27 @@
     "saga_id": "agentic-infra-wars",
     "series_title": "Autonomous Agent Protocols & DevTools",
     "vendor": "GitHub • Google • Anthropic • Amazon",
-    "episode_badge": "EP.50 • DYNAMIC MID-CONV & RECOVERY AGENTS",
-    "completion_pct": 86,
-    "previously_on": "Anthropic ส่ง Claude Ship นั่งเก้าอี้ Senior Dev ตรวจโค้ดและอนุมัติ PR อัตโนมัติ",
-    "latest_twist": "Google AI ปล่อย Mid-Conversation Instructions บน Gemini API อนุญาตให้แทรกคำสั่งและปรับแต่งทูลได้สดๆ กลางบริบทแชต",
-    "power_up_multiplier": "⚡ Dynamic Tool Swapping & Multi-Agent PR Review",
-    "next_episode_rumor": "สถาปัตยกรรมระบบอัตโนมัติแบบ Multi-Agent ที่สามารถแก้ไขโค้ดและดีพลอยข้ามคลาวด์แบบไร้รอยต่อ",
+    "episode_badge": "EP.51 • COPILOT FUSION EFFICIENCY STRIKE",
+    "completion_pct": 89,
+    "previously_on": "Google AI ปล่อย Mid-Conversation Instructions ให้ปรับแต่งทูลสดกลางบริบทแชต",
+    "latest_twist": "GitHub เปิดตัว Copilot Fusion ผงาดอันดับ 1 บน Coding Agent Index โดยลดต้นทุนเหลือเพียง 1 ใน 3 ผ่านระบบสลับโมเดลอัตโนมัติ",
+    "power_up_multiplier": "💰 1/3 Token Cost & Dynamic Reasoning Allocation",
+    "next_episode_rumor": "การเชื่อมโยง Coding Agents แบบ Heterogeneous Swarm ที่บริหารจัดการคลาวด์และแก้บิลด์พร้อมกัน",
     "element_roster": [
       {
-        "number": "35",
-        "symbol": "Mc",
-        "name": "Gemini Mid-Conversation API",
-        "role_tag": "Runtime Steerer",
-        "multiplier_badge": "Dynamic Tool Updates",
+        "number": "37",
+        "symbol": "Cf",
+        "name": "Copilot Fusion",
+        "role_tag": "Multi-Model Router",
+        "multiplier_badge": "3x Cheaper / #1 Index",
         "status": "NEW"
       },
       {
-        "number": "36",
-        "symbol": "Cr",
-        "name": "GitHub Copilot Multi-Reviewer",
-        "role_tag": "Parallel Reviewer",
-        "multiplier_badge": "Zero Blind Spots",
+        "number": "38",
+        "symbol": "Gs",
+        "name": "gh secure",
+        "role_tag": "Repo Hardener",
+        "multiplier_badge": "2-Minute CLI Lock",
         "status": "UNLOCKED"
       }
     ]
@@ -69,28 +69,28 @@
     "saga_id": "silicon-titan-war",
     "series_title": "Next-Gen AI Silicon War (NVIDIA • Apple • Intel)",
     "vendor": "Silicon Titans",
-    "episode_badge": "EP.50 • AGENT STORE & LINUX WORKSTATIONS",
-    "completion_pct": 84,
-    "previously_on": "Jensen Huang เตรียมขึ้นเวทีชี้แจงสภาคองเกรสสหรัฐฯ สางปมคุมส่งออกชิป AI สุดเดือด",
-    "latest_twist": "สายข่าววงในเผย Apple ซุ่มพัฒนา App Store สำหรับ AI Agents เพื่อเปิดทางให้ Third-Party Agent เสียบเข้าสู่ Siri Ecosystem",
-    "power_up_multiplier": "🛍️ Agent Store Ecosystem & Modular Silicon",
-    "next_episode_rumor": "ชิป Apple M-Series สถาปัตยกรรมใหม่พร้อม Neural Engine ที่ออกแบบมาสำหรับ Local Agent Orchestration โดยเฉพาะ",
+    "episode_badge": "EP.51 • AERODYNAMIC SILICON REVOLUTION",
+    "completion_pct": 86,
+    "previously_on": "สายข่าววงในเผย Apple ซุ่มพัฒนา App Store สำหรับ AI Agents เพื่อเสียบเข้ากับ Siri",
+    "latest_twist": "FIA ฉีกกฎเกณฑ์เดิม อนุญาตให้ทีม F1 ใช้ GPU และ Machine Learning ในการทดสอบ CFD แอโรไดนามิกส์ตั้งแต่ปี 2028 ภายใต้แคปพลังงาน 125 kW TDP",
+    "power_up_multiplier": "🏎️ 125kW TDP Cap & Neural CFD Simulation",
+    "next_episode_rumor": "NVIDIA และ AMD เตรียมเปิดตัวการ์ดเร่งความเร็วเฉพาะทางสำหรับ F1 CFD Cluster รองรับกฎใหม่ปี 2028",
     "element_roster": [
       {
-        "number": "20",
-        "symbol": "As",
-        "name": "Apple AI Agent Store",
-        "role_tag": "Agent Marketplace",
-        "multiplier_badge": "Siri Ecosystem",
-        "status": "RUMORED"
+        "number": "22",
+        "symbol": "Fg",
+        "name": "F1 GPU-CFD Protocol",
+        "role_tag": "Aero ML Engine",
+        "multiplier_badge": "125 kW Limit",
+        "status": "UNLOCKED"
       },
       {
-        "number": "21",
-        "symbol": "Fw",
-        "name": "Framework Laptop 12",
-        "role_tag": "Modular Linux Rig",
-        "multiplier_badge": "Wildcat Lake Modular",
-        "status": "UNLOCKED"
+        "number": "23",
+        "symbol": "Bp",
+        "name": "Boox Picco",
+        "role_tag": "Pocket E-Ink Rig",
+        "multiplier_badge": "Ultra Compact",
+        "status": "NEW"
       }
     ]
   }

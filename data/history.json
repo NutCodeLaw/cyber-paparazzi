@@ -158,5 +158,37 @@
       }
     ],
     "updated_at": "2026-12-07T09:10:13.429965+07:00"
+  },
+  {
+    "week_id": "2026-W51",
+    "date": "2026-12-14",
+    "episode_title": "Astra Rising & The Agentic Fusion Protocol",
+    "topics": [
+      {
+        "title": "OpenAI ลั่นไกส่งท้ายปี! เปิดตัวเรือธง GPT-6.3 Astra รับมืองานระดับมหาหิน",
+        "track": "ai_frontier"
+      },
+      {
+        "title": "Copilot Fusion ถล่มบัลลังก์! ครองแชมป์ #1 Coding Agent ด้วยราคาเพียง 1 ใน 3",
+        "track": "software_devtools"
+      },
+      {
+        "title": "F1 ฉีกกฎประวัติศาสตร์! ปลดแอก CPU-only เปิดทาง GPU และ AI คุมงานแอโรไดนามิกส์ปี 2028",
+        "track": "hardware_silicon"
+      },
+      {
+        "title": "Mozilla สั่ง GPT-6 Cyber กวาดล้าง Firefox เจอช่องโหว่ลับรวดเดียว 146 จุด!",
+        "track": "ai_frontier"
+      },
+      {
+        "title": "OmniDiMM ทลายมิติแบนราบ! สถาปัตยกรรม Any-to-Any เชื่อมโยง 1D, 2D และ 3D โลกจริง",
+        "track": "local_open_ai"
+      },
+      {
+        "title": "Data Center พลิกขั้ว! โชว์ต้นแบบ 'Energy-Saving Mode' ปรับการกินไฟตามใจโครงข่ายไฟฟ้า",
+        "track": "deep_tech"
+      }
+    ],
+    "updated_at": "2026-12-14T09:47:59.162584+07:00"
   }
 ]

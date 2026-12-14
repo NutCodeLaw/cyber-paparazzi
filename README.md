@@ -25,90 +25,90 @@
 👉 **อ่านไฟล์แยก:** [`LATEST.md`](./LATEST.md) • **เปิดหน้าเว็บ Interactive:** [`index.html`](./index.html)
 
 <!-- PAPARAZZI_REPORT_START -->
-# 📸 Cyber Paparazzi — SEASON 2026 • EP.50
-## 🎬 Quantum Panic, Cancer Bio-AI & The Closed-Source Pivot
-📅 **วันจันทร์ที่ 7 ธันวาคม 2569** (`2026-W50`) • ⏰ อัปเดตเวลา **09:09 น.** • 🌡️ **Tech Heat:** 🔥🔥🔥🔥🔥🔥 **92/100** (`CODE RED`)
+# 📸 Cyber Paparazzi — SEASON 2026 • EP.51
+## 🎬 Astra Rising & The Agentic Fusion Protocol
+📅 **วันจันทร์ที่ 14 ธันวาคม 2569** (`2026-W51`) • ⏰ อัปเดตเวลา **09:47 น.** • 🌡️ **Tech Heat:** 🔥🔥🔥🔥🔥🔥 **93/100** (`HIGH VOLTAGE`)
 
-> **📡 Wiretap Verdict:** ความตื่นตระหนกด้านการเข้ารหัสลับสั่นสะเทือนวงการเมื่อ OpenAI และ Anthropic จับมือเตือนภัยควอนตัม ขณะที่ DeepSeek ส่อแววปิดประตูโอเพนซอร์สเพื่อความปลอดภัยระดับชาติ
+> **📡 Wiretap Verdict:** OpenAI ปล่อยของแรงส่งท้ายปีด้วย GPT-6.3 Astra ท้าชนเวที Agentic coding ขณะที่วงการ F1 ประกาศปลดล็อก GPU สิ้นสุดยุค CPU-only
 
 ---
 
 ## 🧪 Periodic Table of Tech Series (ซีรีส์เทคโนโลยีต่อเนื่องข้ามสัปดาห์)
 
-### 📺 The Frontier AI Model Race (Google • OpenAI • Anthropic) — `EP.50 • POST-QUANTUM ALLIANCE & BIO-CELL`
-**ค่าย:** Multi-Lab Frontier • **Team Combo:** 🟩🟩🟩🟩🟩 `92%` • **Power-Up:** `🔐 Cryptographic Defense & Cell Simulation`
+### 📺 The Frontier AI Model Race (Google • OpenAI • Anthropic) — `EP.51 • ASTRA UNLEASHED & MOLECULAR CRYPTO`
+**ค่าย:** Multi-Lab Frontier • **Team Combo:** 🟩🟩🟩🟩🟩 `95%` • **Power-Up:** `⚡ Hardest-Task Flagship & Cryo-EM Benchmark`
 
 ```mermaid
 flowchart LR
-    E0["🔥 NEW [Pq] NIST Post-Quantum D..."]
-    E1["🔥 NEW [Cg] CellGemma"]
-    E2["🔥 NEW [Mg] MedGemma 2"]
+    E0["🔥 NEW [As] GPT-6.3 Astra"]
+    E1["✅ [Cy] GPT-6 Cyber"]
+    E2["🔥 NEW [Nb] Nano Banana 3"]
     E0 --> E1 --> E2
 ```
 
 | # | ธาตุ | ชื่อรุ่น / ชิป | บทบาท | Multiplier | สถานะ |
 |:---:|:---:|:---|:---|:---|:---:|
-| `07` | **Pq** | NIST Post-Quantum Defense | Quantum-Safe Crypto | `NSA & NIST Standard` | 🔥 **NEW** |
-| `08` | **Cg** | CellGemma | Cell Response Predictor | `Cancer Therapy AI` | 🔥 **NEW** |
-| `09` | **Mg** | MedGemma 2 | Health Open Model | `Clinical AI Ready` | 🔥 **NEW** |
+| `10` | **As** | GPT-6.3 Astra | Flagship Workhorse | `Hardest Tasks` | 🔥 **NEW** |
+| `11` | **Cy** | GPT-6 Cyber | Security Auditor | `146 0-Days Caught` | 🟢 UNLOCKED |
+| `12` | **Nb** | Nano Banana 3 | Visual Engine | `Gemini Integration` | 🔥 **NEW** |
 
 > [!NOTE]
-> ⏪ **Previously On:** OpenAI ขยับหมากสู่ชีววิทยา นำ GPT-6 ออกแบบโครงสร้างโปรตีน ขณะที่ Google DeepMind เปิดตัว Humanity's First Exam
-> ⚡ **This Week's Twist:** OpenAI และ Anthropic ประกาศจับมือกันแบบประวัติศาสตร์ เตือนภัยช่องโหว่การเข้ารหัสออนไลน์และหนุนมาตรฐาน NIST Post-Quantum
-> 🔮 **Next Episode Teaser:** การเปิดตัวอัลกอริทึมรักษาความปลอดภัยระดับเคอร์เนลที่ผสานในสถาปัตยกรรมโมเดล Frontier เจนถัดไป
+> ⏪ **Previously On:** OpenAI และ Anthropic ประกาศจับมือเตือนภัยช่องโหว่รหัสลับ หนุนมาตรฐาน NIST Post-Quantum
+> ⚡ **This Week's Twist:** OpenAI ประกาศเปิดตัวเรือธง GPT-6.3 Astra และจับมือ Ligo Biosciences ทำ CryoAnalysisBench วิเคราะห์โครงสร้างโมเลกุลระดับ Cryo-EM
+> 🔮 **Next Episode Teaser:** การเปิดตัวโมเดล Frontier เจนถัดไปที่ผสานระบบความปลอดภัยและถอดรหัสพันธุกรรมแบบเรียลไทม์
 
-### 📺 Autonomous Agent Protocols & DevTools — `EP.50 • DYNAMIC MID-CONV & RECOVERY AGENTS`
-**ค่าย:** GitHub • Google • Anthropic • Amazon • **Team Combo:** 🟩🟩🟩🟩⬜ `86%` • **Power-Up:** `⚡ Dynamic Tool Swapping & Multi-Agent PR Review`
+### 📺 Autonomous Agent Protocols & DevTools — `EP.51 • COPILOT FUSION EFFICIENCY STRIKE`
+**ค่าย:** GitHub • Google • Anthropic • Amazon • **Team Combo:** 🟩🟩🟩🟩⬜ `89%` • **Power-Up:** `💰 1/3 Token Cost & Dynamic Reasoning Allocation`
 
 ```mermaid
 flowchart LR
-    E0["🔥 NEW [Mc] Gemini Mid-Conversa..."]
-    E1["✅ [Cr] GitHub Copilot Mult..."]
+    E0["🔥 NEW [Cf] Copilot Fusion"]
+    E1["✅ [Gs] gh secure"]
     E0 --> E1
 ```
 
 | # | ธาตุ | ชื่อรุ่น / ชิป | บทบาท | Multiplier | สถานะ |
 |:---:|:---:|:---|:---|:---|:---:|
-| `35` | **Mc** | Gemini Mid-Conversation API | Runtime Steerer | `Dynamic Tool Updates` | 🔥 **NEW** |
-| `36` | **Cr** | GitHub Copilot Multi-Reviewer | Parallel Reviewer | `Zero Blind Spots` | 🟢 UNLOCKED |
+| `37` | **Cf** | Copilot Fusion | Multi-Model Router | `3x Cheaper / #1 Index` | 🔥 **NEW** |
+| `38` | **Gs** | gh secure | Repo Hardener | `2-Minute CLI Lock` | 🟢 UNLOCKED |
 
 > [!NOTE]
-> ⏪ **Previously On:** Anthropic ส่ง Claude Ship นั่งเก้าอี้ Senior Dev ตรวจโค้ดและอนุมัติ PR อัตโนมัติ
-> ⚡ **This Week's Twist:** Google AI ปล่อย Mid-Conversation Instructions บน Gemini API อนุญาตให้แทรกคำสั่งและปรับแต่งทูลได้สดๆ กลางบริบทแชต
-> 🔮 **Next Episode Teaser:** สถาปัตยกรรมระบบอัตโนมัติแบบ Multi-Agent ที่สามารถแก้ไขโค้ดและดีพลอยข้ามคลาวด์แบบไร้รอยต่อ
+> ⏪ **Previously On:** Google AI ปล่อย Mid-Conversation Instructions ให้ปรับแต่งทูลสดกลางบริบทแชต
+> ⚡ **This Week's Twist:** GitHub เปิดตัว Copilot Fusion ผงาดอันดับ 1 บน Coding Agent Index โดยลดต้นทุนเหลือเพียง 1 ใน 3 ผ่านระบบสลับโมเดลอัตโนมัติ
+> 🔮 **Next Episode Teaser:** การเชื่อมโยง Coding Agents แบบ Heterogeneous Swarm ที่บริหารจัดการคลาวด์และแก้บิลด์พร้อมกัน
 
-### 📺 Next-Gen AI Silicon War (NVIDIA • Apple • Intel) — `EP.50 • AGENT STORE & LINUX WORKSTATIONS`
-**ค่าย:** Silicon Titans • **Team Combo:** 🟩🟩🟩🟩⬜ `84%` • **Power-Up:** `🛍️ Agent Store Ecosystem & Modular Silicon`
+### 📺 Next-Gen AI Silicon War (NVIDIA • Apple • Intel) — `EP.51 • AERODYNAMIC SILICON REVOLUTION`
+**ค่าย:** Silicon Titans • **Team Combo:** 🟩🟩🟩🟩⬜ `86%` • **Power-Up:** `🏎️ 125kW TDP Cap & Neural CFD Simulation`
 
 ```mermaid
 flowchart LR
-    E0["🔒 NEXT [As] Apple AI Agent Store"]
-    E1["✅ [Fw] Framework Laptop 12"]
+    E0["✅ [Fg] F1 GPU-CFD Protocol"]
+    E1["🔥 NEW [Bp] Boox Picco"]
     E0 --> E1
 ```
 
 | # | ธาตุ | ชื่อรุ่น / ชิป | บทบาท | Multiplier | สถานะ |
 |:---:|:---:|:---|:---|:---|:---:|
-| `20` | **As** | Apple AI Agent Store | Agent Marketplace | `Siri Ecosystem` | 🔒 RUMORED |
-| `21` | **Fw** | Framework Laptop 12 | Modular Linux Rig | `Wildcat Lake Modular` | 🟢 UNLOCKED |
+| `22` | **Fg** | F1 GPU-CFD Protocol | Aero ML Engine | `125 kW Limit` | 🟢 UNLOCKED |
+| `23` | **Bp** | Boox Picco | Pocket E-Ink Rig | `Ultra Compact` | 🔥 **NEW** |
 
 > [!NOTE]
-> ⏪ **Previously On:** Jensen Huang เตรียมขึ้นเวทีชี้แจงสภาคองเกรสสหรัฐฯ สางปมคุมส่งออกชิป AI สุดเดือด
-> ⚡ **This Week's Twist:** สายข่าววงในเผย Apple ซุ่มพัฒนา App Store สำหรับ AI Agents เพื่อเปิดทางให้ Third-Party Agent เสียบเข้าสู่ Siri Ecosystem
-> 🔮 **Next Episode Teaser:** ชิป Apple M-Series สถาปัตยกรรมใหม่พร้อม Neural Engine ที่ออกแบบมาสำหรับ Local Agent Orchestration โดยเฉพาะ
+> ⏪ **Previously On:** สายข่าววงในเผย Apple ซุ่มพัฒนา App Store สำหรับ AI Agents เพื่อเสียบเข้ากับ Siri
+> ⚡ **This Week's Twist:** FIA ฉีกกฎเกณฑ์เดิม อนุญาตให้ทีม F1 ใช้ GPU และ Machine Learning ในการทดสอบ CFD แอโรไดนามิกส์ตั้งแต่ปี 2028 ภายใต้แคปพลังงาน 125 kW TDP
+> 🔮 **Next Episode Teaser:** NVIDIA และ AMD เตรียมเปิดตัวการ์ดเร่งความเร็วเฉพาะทางสำหรับ F1 CFD Cluster รองรับกฎใหม่ปี 2028
 
 ---
 
-## ⚔️ 1v1 Weekly Spec Showdown: ศึกเดิมพันความปลอดภัย: Open-Weight Autonomy ปะทะ Frontier Quantum Shield
+## ⚔️ 1v1 Weekly Spec Showdown: Agentic Coding Supremacy: GitHub Copilot Fusion vs Frontier Proprietary Models
 
-| 🥊 🛡️ Frontier Alliance (OpenAI & Anthropic) (`OpenAI / Anthropic`) | 📊 ยกตัดสิน (Tug-of-War) | 🛑 DeepSeek Open Retreat (`DeepSeek`) 🥊 |
+| 🥊 🐙 Copilot Fusion (`GitHub`) | 📊 ยกตัดสิน (Tug-of-War) | ⚡ GPT-6.3 Astra (`OpenAI`) 🥊 |
 |:---|:---:|:---|
-| **Score:** `90/100` • *ท่าไม้ตาย:* Post-Quantum Cryptographic Pact | **ภาพรวม** | **Score:** `83/100` • *ท่าไม้ตาย:* High-Capability Model Gatekeeping |
-| **58%** | ยกที่ 1: วิสัยทัศน์ความปลอดภัยระดับโครงสร้าง (Systemic Security) <br> 🟦🟦🟦🟪🟪🟪 <br> *พันธมิตร OpenAI-Anthropic ปลุกตื่นตัวควอนตัมร่วมกับ NIST และ NSA* | **42%** |
-| **52%** | ยกที่ 2: ความเชื่อมั่นต่อชุมชนนักพัฒนา (Developer Trust) <br> 🟦🟦🟦🟪🟪🟪 <br> *DeepSeek ส่งสัญญาณกักโมเดลท็อปไว้หลังกำแพงปิด ทำลายความหวังสาย Open* | **48%** |
-| **60%** | ยกที่ 3: อิทธิพลชี้นำนโยบายระดับโลก (Policy Influence) <br> 🟦🟦🟦🟦🟪🟪 <br> *สหรัฐฯ ขานรับแนวทาง Post-Quantum ทันที ทิ้งให้ฝั่งโมเดลเปิดต้องปรับกระบวนทัพ* | **40%** |
+| **Score:** `91/100` • *ท่าไม้ตาย:* Dynamic Turn-by-Turn Model Routing & 1/3 Cost Slasher | **ภาพรวม** | **Score:** `89/100` • *ท่าไม้ตาย:* Raw Brute-Force Heavy Reasoning on Flagship Workloads |
+| **49%** | ยกที่ 1: ประสิทธิภาพ & ความฉลาด (Performance) <br> 🟦🟦🟦🟪🟪🟪 <br> *GPT-6.3 Astra กวาดงานยากได้ลึกกว่าในคำสั่งระดับบริบทโหดหิน* | **51%** |
+| **68%** | ยกที่ 2: ความคุ้มค่า & ต้นทุน (Value / Cost) <br> 🟦🟦🟦🟦🟪🟪 <br> *Copilot Fusion ประหยัดต้นทุนเฉลี่ยได้ถึงสองในสามด้วยระบบ Adaptive Workflow* | **32%** |
+| **53%** | ยกที่ 3: อิทธิพลต่อระบบนิเวศ (Ecosystem Impact) <br> 🟦🟦🟦🟪🟪🟪 <br> *GitHub ปลั๊กตรงสู่นักพัฒนาหลายสิบล้านคนบน Repo ทั่วโลกทันที* | **47%** |
 
-> **🏆 คำตัดสินผู้ชนะสัปดาห์นี้:** Frontier Alliance ครองเกมสัปดาห์นี้ด้วยการชิงธงผู้นำความปลอดภัยไซเบอร์ระดับชาติและผลักดันมาตรฐานสากล ขณะที่การถอยร่นของ DeepSeek สร้างความระส่ำระสายในฝั่งโอเพนซอร์ส
+> **🏆 คำตัดสินผู้ชนะสัปดาห์นี้:** Copilot Fusion เฉือนชนะด้านความคุ้มค่าระดับองค์กรหลังคว้าอันดับหนึ่งบน Coding Agent Index ด้วยการใช้โทเค็นลดลงเหลือหนึ่งในสาม
 
 ---
 
@@ -116,64 +116,64 @@ flowchart LR
 
 | ค่าย / กองกำลัง | พลังสัปดาห์นี้ (Power Meter) | เปลี่ยนแปลง | สถานะ | ท่าเด็ดประจำสัปดาห์ |
 |:---|:---|:---:|:---:|:---|
-| 🟢 **OpenAI** | 🟦🟦🟦🟦🟦 **91** | 🟢 ▲+3 | `STRIKING` | จับมือ Anthropic ดัน Post-Quantum Crypto และแจกสิทธิ์ ChatGPT รัฐแคลิฟอร์เนีย |
-| 🔵 **Google DeepMind** | 🟦🟦🟦🟦⬜ **90** | 🟢 ▲+4 | `SURGING` | เปิดตัว CellGemma ทลายขีดจำกัดมะเร็ง และส่ง MedGemma 2 ลงสนามการแพทย์ |
-| 🟠 **Anthropic** | 🟦🟦🟦🟦⬜ **88** | 🟢 ▲+2 | `SURGING` | ร่วมแถลงการณ์ควอนตัมและรุกคืบอุตสาหกรรมยาด้วยโมเดลชีววิทยา |
-| 🦙 **Meta & Open-Weight** | 🟦🟦🟦🟦⬜ **81** | 🔴 ▼-1 | `DEFENDING` | รับแรงกระแทกข่าวลือ DeepSeek ส่อแววถอยทัพการปล่อยโมเดลเสรี |
-| ⚡ **NVIDIA & Silicon** | 🟦🟦🟦🟦🟦 **91** | 🟢 ▲+1 | `DOMINATING` | เดินหน้าคุมฮาร์ดแวร์ดาต้าเซ็นเตอร์เตรียมพร้อมรับเวิร์กลอยด์ Post-Quantum |
-| 🟣 **xAI & DeepSeek** | 🟦🟦🟦🟦⬜ **79** | 🔴 ▼-2 | `CHALLENGING` | DeepSeek พิจารณาปิดซอร์สโมเดลตัวเก่ง อ้างความเสี่ยงด้านความปลอดภัย |
+| 🟢 **OpenAI** | 🟦🟦🟦🟦🟦 **93** | 🟢 ▲+4 | `SURGING` | ทิ้งระเบิดเปิดตัว GPT-6.3 Astra และเผยสถิติ GPT-6 Cyber ขุดบั๊กไฟร์ฟ็อกซ์กระจุย 146 ตัว |
+| 🔵 **Google DeepMind** | 🟦🟦🟦🟦⬜ **90** | 🟢 ▲+2 | `STRIKING` | ดัน Gemini 4 สู่เอเจนต์โค้ดดิ้งพันธมิตร และปล่อยตัวเรนเดอร์ภาพ Nano Banana 3 |
+| 🟠 **Anthropic** | 🟦🟦🟦🟦⬜ **87** | 🟢 ▲+1 | `DEFENDING` | ตั้งรับรักษาฐานตลาด Claude Enterprise ท่ามกลางกระแสโมเดลคู่แข่งที่หั่นราคา |
+| 🦙 **Meta & Open-Weight** | 🟦🟦🟦🟦⬜ **83** | 🟢 ▲+2 | `SURGING` | ชุมชนวิจัยดัน StreamJIT และ OmniDiMM บุกเบิกโมเดล Any-to-Any 3D มัลติโมดัล |
+| ⚡ **NVIDIA & Silicon** | 🟦🟦🟦🟦🟦 **92** | 🟢 ▲+1 | `DOMINATING` | เตรียมขยายตลาดสู่ F1 Motorsport หลัง FIA ปลดล็อกกฎให้ใช้ GPU และ ML ในปี 2028 |
+| 🟣 **xAI & DeepSeek** | 🟦🟦🟦🟦⬜ **80** | ⚪ 0 | `CHALLENGING` | เผชิญแรงจับตามองหลังกระแสข่าวล็อกโมเดลเรือธงเป็น Closed-Source เพื่อความปลอดภัย |
 
 ---
 
 ## 📸 Top Paparazzi Scoops (ครบ 5 สายข่าวหลัก)
 
-### 1. 🤖 OpenAI x Anthropic พันธมิตรสะเทือนวงการ! ประกาศเตือนภัยควอนตัมเจาะระบบเข้ารหัสลับ — `GAME CHANGER`
-`🔐 NIST PQC Standards` `⚡ Joint Threat Advisory` `🎯 Zero Trust Encryption`
+### 1. 🤖 OpenAI ลั่นไกส่งท้ายปี! เปิดตัวเรือธง GPT-6.3 Astra รับมืองานระดับมหาหิน — `GAME CHANGER`
+`⚡ Flagship Tier` `🎯 Hardest-Work Focus` `🧪 CryoAnalysis Ready`
 
-- **📸 โหมดปาปารัสซี่:** สองค่ายยักษ์ใหญ่ที่เคยฟาดฟันกันแทบตาย จู่ๆ กอดคอออกแถลงการณ์ร่วมช็อกโลก! สายสืบชี้พบสัญญาณอันตรายว่าการเข้ารหัสลับปัจจุบันส่อแววแตกพ่ายต่อพลังคำนวณขั้นสูง
-- **⚙️ โหมดสเปกวิศวกร:** แถลงการณ์ร่วมผลักดันองค์กรทั่วโลกเร่งย้ายไปใช้มาตรฐาน Post-Quantum Cryptography ของ NIST ทันที หลังพบจุดอ่อนในการเข้ารหัสแบบดั้งเดิมที่ใช้บนอินเทอร์เน็ต ขณะที่อัลกอริทึมมาตรฐานใหม่ไม่ได้รับผลกระทบ
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥🔥 `95%` | Real Impact 💎💎💎💎💎 `96%`
-- **🔗 แหล่งข่าวทางการ:** [OpenAI Newsroom](https://openai.com/index/joint-statement-recent-advances-cryptography)
+- **📸 โหมดปาปารัสซี่:** ไม่มีกั๊กอีกต่อไปเมื่อ Sam Altman สั่งปล่อยหมัดฮุก GPT-6.3 Astra สู่สนามรบ หวังเด็ดหัวคู่แข่งที่กำลังไล่กวด! สื่อสายลับสืบทราบว่านี่คือการยกระดับขุมพลังงานคำนวณขั้นสูงสำหรับองค์กรที่ต้องการผลลัพธ์ระดับไร้ความผิดพลาด
+- **⚙️ โหมดสเปกวิศวกร:** GPT-6.3 Astra ถูกวางตำแหน่งเป็นโมเดลเรือธงสำหรับงานที่ซับซ้อนที่สุด เน้นการแก้ปัญหา Logic หนักหน่วงและการสังเคราะห์ข้อมูลหลายชั้น ทั้งยังมาพร้อมความสามารถระดับสูงในการจับคู่โครงสร้างชีวโมเลกุลในมาตรฐาน CryoAnalysisBench
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥🔥 `96%` | Real Impact 💎💎💎💎💎 `94%`
+- **🔗 แหล่งข่าวทางการ:** [OpenAI Newsroom](https://openai.com/index/introducing-gpt-6-3-astra)
 
-### 2. 🧬 Google DeepMind ส่ง CellGemma ปฏิวัติพันธุศาสตร์ ทำนายพฤติกรรมเซลล์สยบมะเร็ง! — `GAME CHANGER`
-`🧬 Cellular Prediction` `🔬 Cancer Accelerated Discovery` `📈 DeepMind Bio Core`
+### 2. 🛠️ Copilot Fusion ถล่มบัลลังก์! ครองแชมป์ #1 Coding Agent ด้วยราคาเพียง 1 ใน 3 — `GAME CHANGER`
+`🏆 #1 Coding Agent` `💰 1/3 Total Cost` `🧠 Turn-by-Turn Routing`
 
-- **📸 โหมดปาปารัสซี่:** ไม่ใช่แค่เล่นเกมหรือเขียนโค้ดแล้ว! DeepMind ปล่อยโมเดลระดับโมเลกุลเจาะลึกปฏิกิริยาเซลล์มนุษย์ ทำเอาบริษัทยาชั้นนำนั่งไม่ติดเก้าอี้
-- **⚙️ โหมดสเปกวิศวกร:** CellGemma ถูกออกแบบเพื่อพยากรณ์การตอบสนองของเซลล์ต่อการรักษาแบบจำเพาะ ช่วยลดระยะเวลาและต้นทุนในการทดลองทางคลินิกเพื่อเร่งกระบวนการค้นคว้ายารักษามะเร็ง
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥🔥 `91%` | Real Impact 💎💎💎💎💎 `94%`
-- **🔗 แหล่งข่าวทางการ:** [Google DeepMind Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+- **📸 โหมดปาปารัสซี่:** GitHub ทำเอาตลาดสะเทือนเมื่อส่ง Copilot Fusion ทุบทุกสถิติคว้าอันดับหนึ่ง Coding Agent Index แบบหักปากกาเซียน! เล่นเอาโมเดลเดี่ยวๆ เหงื่อตกเพราะถูกหักหลังด้วยกลยุทธ์สลับสมองกลแบบเรียลไทม์
+- **⚙️ โหมดสเปกวิศวกร:** Copilot Fusion ใช้สถาปัตยกรรม Dynamic Routing เลือกโมเดล ระดับ Reasoning และ Workflow ที่เหมาะสมในแต่ละเทิร์นของการเขียนโค้ดอัตโนมัติ ส่งผลให้ประสิทธิภาพทะลุอันดับ 1 ในขณะที่ลดต้นทุนการประมวลผลลงถึง 66%
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥🔥 `92%` | Real Impact 💎💎💎💎💎 `95%`
+- **🔗 แหล่งข่าวทางการ:** [GitHub Blog](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 
-### 3. 🦙 สายฟรีระส่ำ! DeepSeek จ่อล็อกกุญแจโมเดลเรือธง เลิกโอเพนซอร์สอ้างความปลอดภัยโลก — `WATCHLIST`
-`🛑 Model Withholding` `⚠️ AI Risk Containment` `🇨🇳 Frontier Export Restrict`
+### 3. 🖥️ F1 ฉีกกฎประวัติศาสตร์! ปลดแอก CPU-only เปิดทาง GPU และ AI คุมงานแอโรไดนามิกส์ปี 2028 — `SOLID UPGRADE`
+`🏎️ CFD Modernization` `⚡ 125 kW TDP Limit` `🗓️ Effective 2028`
 
-- **📸 โหมดปาปารัสซี่:** ม้ามืดแดนมังกรที่เคยแจกโมเดลฟรีจนสะเทือน Silicon Valley จู่ๆ ส่งสัญญาณกลับลำกักโมเดลตัวท็อปไว้หลังกำแพง ทำเอาคอมมูนิตี้โอเพนซอร์สกรีดร้องระงม!
-- **⚙️ โหมดสเปกวิศวกร:** DeepSeek เปิดเผยความเป็นไปได้ในการระงับการปล่อยโอเพนซอร์สสำหรับโมเดลรุ่นที่มีขีดความสามารถสูงสุด หลังความกังวลด้าน AI Safety และความเสี่ยงต่อการนำไปใช้ในทางที่ผิดระดับนานาชาติพุ่งสูง
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `88%` | Real Impact 💎💎💎💎▫️ `90%`
-- **🔗 แหล่งข่าวทางการ:** [Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5)
+- **📸 โหมดปาปารัสซี่:** วงการรถสูตรหนึ่งสั่นสะเทือนเมื่อ FIA ยอมทิ้งขนบโบราณที่กักขังการคำนวณลมไว้บน CPU นานนับสิบปี! งานนี้ค่ายชิปสายเขียวสายแดงเตรียมเปิดวอร์แย่งชิงสัญญาคลัสเตอร์จำลองอุโมงค์ลมดิจิทัล
+- **⚙️ โหมดสเปกวิศวกร:** สหพันธ์ยานยนต์นานาชาติ (FIA) ประกาศอนุญาตให้ทีมแข่ง F1 สามารถนำสถาปัตยกรรม GPU และเทคนิค Machine Learning มาใช้ในการประมวลผล Computational Fluid Dynamics (CFD) เริ่มต้นฤดูกาล 2028 พร้อมกำหนดเพดานพลังงานใหม่ที่ 125 kW TDP สำหรับการคำนวณ
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `88%` | Real Impact 💎💎💎💎💎 `91%`
+- **🔗 แหล่งข่าวทางการ:** [Tom's Hardware](https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition)
 
-### 4. 🛠️ Gemini API ปล่อย Mid-Conversation Updates สั่งเปลี่ยนทูลและปรับพฤติกรรมสดกลางแชต! — `SOLID UPGRADE`
-`⚡ Dynamic Tool Injection` `🔄 In-flight Instruction Shift` `🛠️ Gemini API Preview`
+### 4. 🤖 Mozilla สั่ง GPT-6 Cyber กวาดล้าง Firefox เจอช่องโหว่ลับรวดเดียว 146 จุด! — `SOLID UPGRADE`
+`🛡️ 146 Bugs Found` `⏱️ 3-Week Campaign` `🦊 Firefox Core Tested`
 
-- **📸 โหมดปาปารัสซี่:** ไม่ต้องทุบเซสชันทิ้งเพื่อเริ่มใหม่! Google เปิดฟีเจอร์เด็ดให้นักพัฒนาสับสวิตช์ System Instructions และแทรก Tool Call ได้ทันทีขณะเอเจนต์กำลังรันงาน
-- **⚙️ โหมดสเปกวิศวกร:** ฟีเจอร์ Mid-conversation instruction and tool changes ใน Gemini API ช่วยให้เวิร์กโฟลว์ของ Agent มีความยืดหยุ่นสูง สามารถปรับแต่งนโยบายและชุดฟังก์ชันได้ตามบริบทจริงโดยไม่ต้องรีเซ็ต Context History
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `85%` | Real Impact 💎💎💎💎▫️ `89%`
-- **🔗 แหล่งข่าวทางการ:** [Google AI Blog](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
+- **📸 โหมดปาปารัสซี่:** ใครบอกว่า AI ตรวจโค้ดเป็นแค่กิมมิกต้องคิดใหม่ เมื่อเบราว์เซอร์หางกระรอกนำ GPT-6 Cyber ลงไปดำน้ำใน C++ แล้วงมบั๊กขึ้นมาได้กองโตใน 3 สัปดาห์! วิศวกรมนุษย์ยอมรับต้องรีบตรวจและปิดช่องโหว่แทบไม่ทัน
+- **⚙️ โหมดสเปกวิศวกร:** วิศวกรความปลอดภัยของ Mozilla รายงานการค้นพบบั๊กบน Firefox รวม 146 รายการภายในเวลาเพียง 3 สัปดาห์ โดยใช้โมเดลเฉพาะทาง GPT-6 Cyber ทำงานร่วมกับการตรวจสอบและรีวิวแพตช์โดยทีมวิศวกรแกนหลักก่อนปล่อยอัปเดต
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `89%` | Real Impact 💎💎💎💎💎 `93%`
+- **🔗 แหล่งข่าวทางการ:** [OpenAI Newsroom](https://openai.com/business/customer-stories/mozilla-firefox-security)
 
-### 5. 🖥️ Apple จ่อผุด App Store สำหรับ AI Agents ปั้น Siri สู่ศูนย์กลางสั่งการบริการข้ามแอป! — `WATCHLIST`
-`🤖 Agent Marketplace` `🍏 Siri Next-Gen Hooks` `📱 App Store Paradigm`
+### 5. 🦙 OmniDiMM ทลายมิติแบนราบ! สถาปัตยกรรม Any-to-Any เชื่อมโยง 1D, 2D และ 3D โลกจริง — `SOLID UPGRADE`
+`📐 1D/2D/3D Unified` `🔄 Any-to-Any Modeling` `🤖 Spatial Intelligence`
 
-- **📸 โหมดปาปารัสซี่:** ทิม คุก ไม่ยอมตกขบวน! สื่อวงในแฉ Apple ซุ่มวางพิมพ์เขียวสโตร์รูปแบบใหม่ ให้ผู้ใช้ดาวน์โหลด Agentic Extensions มาเชื่อมต่อกับ Siri โดยตรง
-- **⚙️ โหมดสเปกวิศวกร:** รายงานชี้ว่า Apple กำลังเตรียมโครงสร้างพื้นฐานเพื่อรองรับ Third-Party Agent Extensions บูรณาการเข้ากับ Siri เพื่อรองรับงาน Agentic Workflow ภายในระบบปฏิบัติการและอุปกรณ์ตระกูล Apple
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `87%` | Real Impact 💎💎💎💎▫️ `85%`
-- **🔗 แหล่งข่าวทางการ:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
+- **📸 โหมดปาปารัสซี่:** งานวิจัยล่าสุดกำลังลาก AI ออกจากภาพสองมิติสู่โลกความจริงสามมิติแบบสมบูรณ์! เมื่อนักพัฒนาโอเพนซอร์สผลักดัน OmniDiMM ให้โมเดลมองเห็นและสั่งการมิติเชิงพื้นที่ได้รอบทิศ
+- **⚙️ โหมดสเปกวิศวกร:** OmniDiMM ก้าวข้ามขีดจำกัดเดิมของ Large Multimodal Models ที่รองรับเพียงข้อมูล 1D ข้อความ หรือ 2D รูปภาพ โดยสร้างไปป์ไลน์ Unified Representation ที่รองรับการแปลงข้อมูลแบบ Any-to-Any ข้ามระหว่าง 1D, 2D และ 3D Point Clouds สำหรับงาน Physical World Agent
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `85%` | Real Impact 💎💎💎💎▫️ `87%`
+- **🔗 แหล่งข่าวทางการ:** [Hugging Face Papers](https://huggingface.co/papers/2612.09231)
 
-### 6. 🧬 ดาวเทียมดูดอากาศสู่อวกาศ! นวัตกรรม Air-Breathing Engines ชิงชัยวงโคจรต่ำพิเศษ — `SOLID UPGRADE`
-`🚀 Air-Breathing Propulsion` `🛰️ VLEO Orbit Control` `⚡ Infinite Propellant Potential`
+### 6. 🧬 Data Center พลิกขั้ว! โชว์ต้นแบบ 'Energy-Saving Mode' ปรับการกินไฟตามใจโครงข่ายไฟฟ้า — `WATCHLIST`
+`⚡ Grid-Responsive` `🔋 Dynamic Load Shifting` `🌱 Scalable Green Compute`
 
-- **📸 โหมดปาปารัสซี่:** การแข่งขันอวกาศยุคใหม่ไม่พึ่งถังเชื้อเพลิงหนักๆ อีกต่อไป! นวัตกรรมเครื่องยนต์ดูดโมเลกุลก๊าซในชั้นบรรยากาศมาสร้างแรงขับเคลื่อนกำลังเปลี่ยนโฉมกองทัพดาวเทียม
-- **⚙️ โหมดสเปกวิศวกร:** เทคโนโลยี Air-breathing electric propulsion กำลังถูกพัฒนาเพื่อรักษาตำแหน่งของดาวเทียมในระดับ Very Low Earth Orbit (VLEO) โดยการดูดอากาศเบาบางมาเป็นไอออนขับดัน ช่วยยืดอายุภารกิจได้หลายเท่า
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `86%` | Real Impact 💎💎💎💎▫️ `88%`
-- **🔗 แหล่งข่าวทางการ:** [MIT Technology Review](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/)
+- **📸 โหมดปาปารัสซี่:** ในยุคที่ศูนย์ข้อมูล AI โดนด่าเรื่องสูบไฟเมืองจนหมดหลอด สถาบัน IEEE พาไปดูดาต้าเซ็นเตอร์ยุคใหม่ที่ยอมก้มหัวให้โครงข่ายไฟฟ้า! ไม่ใช่แค่ประหยัดไฟ แต่ช่วยพยุงระบบกริดเมื่อเกิดวิกฤต
+- **⚙️ โหมดสเปกวิศวกร:** โครงการ Aurora พลิกวิธีบริหารจัดการพลังงานของ AI Data Center ด้วยการพัฒนา Energy-Saving Mode ที่สามารถปรับลดหรือเพิ่มระดับการประมวลผลแบบยืดหยุ่นตามกำลังการจ่ายไฟของกริดไฟฟ้าภายนอก ช่วยแก้ปัญหาคอขวดด้านโครงสร้างพื้นฐานพลังงานระดับภูมิภาค
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `83%` | Real Impact 💎💎💎💎▫️ `88%`
+- **🔗 แหล่งข่าวทางการ:** [IEEE Spectrum](https://spectrum.ieee.org/aurora-energy-flexible-data-center)
 
 ---
 
@@ -181,8 +181,8 @@ flowchart LR
 
 | 🚀 Switch / Try Now (ลองเลยคุ้ม) | ⏳ Wait Next Episode (รอดูก่อน) | 🛡️ Skip Hype Trap (ข้ามได้ข้าม) |
 |:---|:---|:---|
-| **Gemini API Mid-Conversation Updates** — ช่วยให้ Agent เปลี่ยนเครื่องมือและคำสั่งได้ทันทีโดยไม่ต้องเริ่มต้นเซสชันใหม่ ประหยัดโทเคนและเวลา | **การพึ่งพาโมเดลโอเพนซอร์สตัวท็อปจาก DeepSeek** — ควรรอดูความชัดเจนเรื่องนโยบายกักเก็บโมเดล ก่อนวางสถาปัตยกรรมระบบระยะยาวบนเชนดังกล่าว | **ความตื่นตระหนกว่าคอมพิวเตอร์ควอนตัมทำลายรหัสผ่านพังหมดวันนี้** — อัลกอริทึมที่ถูกวิเคราะห์ยังไม่สามารถนำมาโจมตีได้จริงในทางปฏิบัติ แต่ควรเตรียมแผนย้ายสู่ NIST Post-Quantum ตามรอบปกติ |
-| **GitHub Copilot Multi-Agent Code Review** — ใช้เอเจนต์อิสระหลายตัวช่วยสแกนโค้ดพร้อมกัน ลดจุดบอดความปลอดภัยและลดอัตรา False Positive ได้อย่างชัดเจน | **Apple AI Agent Ecosystem** — ยังอยู่ในขั้นข่าวกรองและสเปกหลุด ควรรอการเปิดตัวเครื่องมือ SDK และ API อย่างเป็นทางการ | - |
+| **gh secure CLI** — ช่วยล็อกคอนฟิกความปลอดภัยของคลังโค้ดสาธารณะได้สมบูรณ์แบบในเวลาไม่ถึงสองนาที | **GPT-6.3 Astra Production Workloads** — ควรรอผลทดสอบความเสถียรและ Benchmark ละเอียดจากชุมชนก่อนย้ายโปรดักชันใหญ่ | **AI In Vitro Fertilization (IVF) Claims** — งานวิจัยล่าสุดชี้ชัดว่ายังไม่มีหลักฐานทางการแพทย์เพียงพอว่า AI เพิ่มอัตราสำเร็จของการมีบุตรได้จริง |
+| **GitHub Copilot Fusion** — ได้ประสิทธิภาพงาน Agentic coding อันดับหนึ่งในราคาโทเค็นที่ถูกลงกว่าเดิมสามเท่า | **Closed-Source DeepSeek Models** — รอดูท่าทีที่ชัดเจนเรื่องการเปิดเผยน้ำหนักโมเดลเพื่อความปลอดภัยว่ากระทบสายเซิร์ฟเวอร์ส่วนตัวหรือไม่ | - |
 
 ---
 
@@ -190,23 +190,24 @@ flowchart LR
 
 | ชื่อรุ่น / ซอฟต์แวร์ | หมวดหมู่ | ค่าย | จุดเด่นสเปก | สถานะ | ลิงก์ |
 |:---|:---:|:---|:---|:---:|:---:|
-| **CellGemma** | `AI Model` | Google DeepMind | พยากรณ์การตอบสนองของเซลล์มนุษย์ระดับแม่นยำสูงเพื่อเร่งพัฒนายารักษามะเร็ง | `Research Preview` | [Open](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) |
-| **MedGemma 2** | `AI Model` | Google Research | โมเดลเปิดสายการแพทย์ที่ทรงพลังที่สุดสำหรับนักพัฒนาโซลูชันสุขภาพ | `Open-Weight` | [Open](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5) |
-| **Gemini Mid-Conversation API** | `Software` | Google AI | ปรับแต่งคำสั่งและทูลของโมเดลได้ทันทีระหว่างเซสชันสนทนาต่อเนื่อง | `API Preview` | [Open](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) |
-| **Framework Laptop 12 (Linux Ready)** | `Hardware` | Framework | แล็ปท็อปโมดูลาร์ถอดประกอบง่าย พร้อมชิป Wildcat Lake และระบบปฏิบัติการ Fedora Linux | `Available Now` | [Open](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review) |
+| **GPT-6.3 Astra** | `AI Model` | OpenAI | โมเดลเรือธงรุ่นล่าสุดเน้นงานคำนวณและโลจิกที่ยากที่สุด | `API` | [Open](https://openai.com/index/introducing-gpt-6-3-astra) |
+| **Copilot Fusion** | `Software` | GitHub | Dynamic Model Router คว้าอันดับ 1 Coding Agent ด้วยต้นทุนเพียง 1 ใน 3 | `Beta` | [Open](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) |
+| **Nano Banana 3** | `AI Model` | Google DeepMind | ขุมพลังสร้างและเรนเดอร์ภาพรุ่นใหม่ที่ผสานบน Gemini App | `API` | [Open](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) |
+| **gh secure** | `Software` | GitHub | CLI Extension ฟรีสำหรับตั้งค่าความปลอดภัย Core Repo จบใน 2 นาที | `Open-Weight` | [Open](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) |
+| **Boox Picco** | `Hardware` | Onyx Boox | เครื่องอ่าน E-reader จิ๋วไซส์ฝ่ามือจอ E-Ink ขนาดพกพา | `Pre-order` | [Open](https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on) |
 
 ---
 
 ## ⚡ Quick Wiretaps & 📅 Next Week Watchlist
 
-- 🤖 **`#QuantumPact` OpenAI และ Anthropic ผนึกกำลังต้านภัยควอนตัม**: ศัตรูทางธุรกิจจับมือชั่วคราว ดันมาตรฐาน NIST Post-Quantum ปกป้องโครงสร้างพื้นฐานอินเทอร์เน็ตโลก ([Link](https://openai.com/index/joint-statement-recent-advances-cryptography))
-- 🖥️ **`#FrameworkModular` Framework Laptop 12 ปลุกชีพแล็ปท็อปสายโมดูลาร์คู่ Linux**: สเปก Intel Wildcat Lake ปรับแต่งพอร์ตได้ตามใจ คล่องตัวสูงเมื่อจับคู่กับโอเพนซอร์ส Fedora ([Link](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review))
-- 🛠️ **`#CopilotCodeReview` GitHub Copilot ส่งเอเจนต์หลายหัวสแกนโค้ดไร้จุดบอด**: ลดปัญหากวนใจในการรีวิวโค้ดด้วยการใช้ AI หลายตัวร่วมตรวจสอบแบบคู่ขนานก่อนกด Approve ([Link](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/))
-- 🦙 **`#MedGemma2` Google ส่ง MedGemma 2 โมเดลสุขภาพโอเพนเวตตัวท็อป**: เปิดให้นักพัฒนาสายชีวการแพทย์นำไปรันและปรับแต่งได้เสรี ยกระดับ AI สาธารณสุข ([Link](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjNqeVVSRWNYVTNkQ3JySXRtbmFuX3BGMGRyaHdaUE9aYldVVzlKYlFtTWFEQ3ljRWtWczk1TDBwbnFmcm5aaEt4MjZhSml4bWtUUU5semV5eFltQmlCOGhOQ241bGMyZFF2M0NNN0xYd0JQUDBYcC1iMlFCVGwxbnFsSE1zNkplVmpHdVVfNGhFQWUwMHJQRnE2eW5Tb2c2UU5hNE1mak4?oc=5))
-- 🧬 **`#VLEOPropulsion` ดาวเทียมติดแอร์เอนจิน ปฏิวัติการบินอวกาศชั้นบรรยากาศต่ำ**: ดูดโมเลกุลอากาศสร้างแรงผลักไฟฟ้า บินค้างฟ้าในระดับวงโคจรต่ำพิเศษได้ยาวนานต่อเนื่อง ([Link](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/))
+- 🤖 **`#AstraDrop` OpenAI ปล่อย GPT-6.3 Astra รับงานมหาโหด**: ส่งสัญญาณจัดเต็มเรือธงส่งท้ายปีเพื่อยึดหัวหาดงานองค์กรระดับยากสุดขั้ว ([Link](https://openai.com/index/introducing-gpt-6-3-astra))
+- 🖥️ **`#F1GPU2028` F1 ยุติยุค CPU หันซบ GPU และ Machine Learning**: เปิดเพดาน 125 กิโลวัตต์ให้คำนวณแอโรไดนามิกส์ด้วยชิปเร่งความเร็วในปี 2028 ([Link](https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition))
+- 🛠️ **`#CopilotFusion` Copilot Fusion นั่งแท่นอันดับหนึ่งแถมฟันค่าใช้จ่าย**: จัดสรรโมเดลและกระบวนการคิดตามจังหวะงาน ลดต้นทุนเหลือเพียงหนึ่งในสาม ([Link](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/))
+- 🦙 **`#OmniDiMM3D` OmniDiMM รวมผสาน 1D 2D และ 3D ในโมเดลเดียว**: ก้าวข้ามข้อจำกัดภาพนิ่งสู่ความเข้าใจมิติเชิงพื้นที่ของโลกกายภาพอย่างแท้จริง ([Link](https://huggingface.co/papers/2612.09231))
+- 🧬 **`#FlexibleGridDC` Aurora Data Center ปรับพลังงานตามโครงข่ายไฟฟ้า**: พลิกมุมมองศูนย์ข้อมูลปัญญาประดิษฐ์ให้ช่วยพยุงระบบจ่ายไฟแทนการสูบพลังงานสูญเปล่า ([Link](https://spectrum.ieee.org/aurora-energy-flexible-data-center))
 
-- ⏱️ **[HIGH] สัปดาห์หน้า:** การประชุมสภาและรายงานความคืบหน้าเรื่องมาตรฐานควอนตัมตามคำแนะนำของ NSA และ NIST
-- ⏱️ **[HIGH] ปลายเดือนธันวาคม:** แถลงการณ์อย่างเป็นทางการจาก DeepSeek เรื่องนโยบายการเปิดให้เข้าถึงโมเดลรุ่นใหม่
+- ⏱️ **[HIGH] สัปดาห์หน้า:** การปล่อยอัปเดตและขยายโควตาการใช้งานของ GPT-6.3 Astra บนคลาวด์องค์กร
+- ⏱️ **[MEDIUM] ปลายเดือนธันวาคม 2026:** การทดสอบเบื้องต้นของโมเดลโอเพนซอร์ส 3D World Comprehension บนหุ่นยนต์ต้นแบบ
 
 ---
 *จัดทำและตรวจสอบความถูกต้องโดย Cyber Paparazzi Autonomous Spy Pipeline (Allied HQ)*
