@@ -1,159 +1,159 @@
 {
-  "week_id": "2026-W51",
-  "date": "2026-12-14",
-  "date_formatted": "วันจันทร์ที่ 14 ธันวาคม 2569",
-  "time": "09:47 น.",
+  "week_id": "2026-W52",
+  "date": "2026-12-21",
+  "date_formatted": "วันจันทร์ที่ 21 ธันวาคม 2569",
+  "time": "13:40 น.",
   "intel_stats": {
     "total_feeds": 18,
     "active_feeds": 18,
     "raw_candidates": 112,
-    "recent_deduped": 70,
-    "selected_count": 70
+    "recent_deduped": 68,
+    "selected_count": 68
   },
   "episode_banner": {
-    "season_ep": "SEASON 2026 • EP.51",
-    "episode_title": "Astra Rising & The Agentic Fusion Protocol",
-    "heat_score": 93,
+    "season_ep": "SEASON 2026 • EP.52",
+    "episode_title": "Full-Duplex Vision & Made-in-USA Silicon Showdown",
+    "heat_score": 91,
     "heat_label": "HIGH VOLTAGE",
-    "heat_rationale": "OpenAI ปล่อยของแรงส่งท้ายปีด้วย GPT-6.3 Astra ท้าชนเวที Agentic coding ขณะที่วงการ F1 ประกาศปลดล็อก GPU สิ้นสุดยุค CPU-only",
+    "heat_rationale": "OpenAI ปล่อยของส่งท้ายปีด้วยวิดีโอ Full-Duplex และแก้โจทย์คณิตระดับโลก ขณะที่ Apple เปิดสายการผลิต Mac mini ในอเมริกาพร้อมจับมือ Micron เสริมแกร่งชิปหน่วยความจำ",
     "wiretap_ticker": [
-      "OpenAI เผยโฉม GPT-6.3 Astra เรือธงตัวท็อปสำหรับภารกิจสุดหิน",
-      "GitHub ส่ง Copilot Fusion ทะยานอันดับ 1 Coding Agent ด้วยต้นทุนถูกลง 3 เท่า",
-      "F1 ปลดแอก CFD สิ้นสุดยุค CPU-only ยอมให้ใช้ GPU และ Machine Learning ปี 2028"
+      "OpenAI เผยโฉม GPT-Live-1.2 คุยโต้ตอบเห็นภาพและฟังเสียงพร้อมกันแบบ Real-time Full-Duplex",
+      "Apple เริ่มส่งมอบ Mac mini ล็อตประกอบแรกจากโรงงาน Houston สหรัฐฯ พร้อมจับมือ Micron",
+      "GitHub Copilot Fusion เผยเบื้องหลังกินไฟลดลง 41% ในการประมวลผล Coding Agent Tasks"
     ]
   },
   "tech_series_sagas": [
     {
       "saga_id": "frontier-elemental-models",
       "series_title": "The Frontier AI Model Race (Google • OpenAI • Anthropic)",
-      "vendor": "Multi-Lab Frontier",
-      "episode_badge": "EP.51 • ASTRA UNLEASHED & MOLECULAR CRYPTO",
-      "completion_pct": 95,
-      "previously_on": "OpenAI และ Anthropic ประกาศจับมือเตือนภัยช่องโหว่รหัสลับ หนุนมาตรฐาน NIST Post-Quantum",
-      "latest_twist": "OpenAI ประกาศเปิดตัวเรือธง GPT-6.3 Astra และจับมือ Ligo Biosciences ทำ CryoAnalysisBench วิเคราะห์โครงสร้างโมเลกุลระดับ Cryo-EM",
-      "power_up_multiplier": "⚡ Hardest-Task Flagship & Cryo-EM Benchmark",
-      "next_episode_rumor": "การเปิดตัวโมเดล Frontier เจนถัดไปที่ผสานระบบความปลอดภัยและถอดรหัสพันธุกรรมแบบเรียลไทม์",
+      "vendor": "OpenAI • Google DeepMind",
+      "episode_badge": "EP.52 • FULL-DUPLEX LIVE & BIO-EMBEDDINGS",
+      "completion_pct": 98,
+      "previously_on": "OpenAI ปล่อยเรือธง GPT-6.3 Astra รับมืองานระดับมหาหิน และจับมือ Ligo Biosciences ลุยเบนช์มาร์ก CryoAnalysisBench",
+      "latest_twist": "OpenAI ลั่นไก GPT-Live-1.2 รองรับ Full-duplex Video แบบเรียลไทม์ ขณะที่ DeepMind ตอกย้ำ Gemma 4 และเปิดตัว EmbeddingGemma for Biomedicine ส่งท้ายปี",
+      "power_up_multiplier": "👁️ Real-Time Full-Duplex Vision & Bio-Search",
+      "next_episode_rumor": "เปิดฉากปี 2027 ด้วยสงครามโมเดล Autonomous Multimodal ทำงานข้ามวันข้ามคืนแบบไร้มนุษย์ควบคุม",
       "element_roster": [
+        {
+          "number": "13",
+          "symbol": "Gl",
+          "name": "GPT-Live-1.2",
+          "role_tag": "Full-Duplex Vision",
+          "multiplier_badge": "Real-time Vision/Audio",
+          "status": "NEW"
+        },
+        {
+          "number": "14",
+          "symbol": "Eg",
+          "name": "EmbeddingGemma Biomed",
+          "role_tag": "Bio Semantic Vector",
+          "multiplier_badge": "Clinical Scale",
+          "status": "NEW"
+        },
         {
           "number": "10",
           "symbol": "As",
           "name": "GPT-6.3 Astra",
           "role_tag": "Flagship Workhorse",
           "multiplier_badge": "Hardest Tasks",
-          "status": "NEW"
-        },
-        {
-          "number": "11",
-          "symbol": "Cy",
-          "name": "GPT-6 Cyber",
-          "role_tag": "Security Auditor",
-          "multiplier_badge": "146 0-Days Caught",
           "status": "UNLOCKED"
-        },
-        {
-          "number": "12",
-          "symbol": "Nb",
-          "name": "Nano Banana 3",
-          "role_tag": "Visual Engine",
-          "multiplier_badge": "Gemini Integration",
-          "status": "NEW"
         }
       ]
     },
     {
       "saga_id": "agentic-infra-wars",
       "series_title": "Autonomous Agent Protocols & DevTools",
-      "vendor": "GitHub • Google • Anthropic • Amazon",
-      "episode_badge": "EP.51 • COPILOT FUSION EFFICIENCY STRIKE",
-      "completion_pct": 89,
-      "previously_on": "Google AI ปล่อย Mid-Conversation Instructions ให้ปรับแต่งทูลสดกลางบริบทแชต",
-      "latest_twist": "GitHub เปิดตัว Copilot Fusion ผงาดอันดับ 1 บน Coding Agent Index โดยลดต้นทุนเหลือเพียง 1 ใน 3 ผ่านระบบสลับโมเดลอัตโนมัติ",
-      "power_up_multiplier": "💰 1/3 Token Cost & Dynamic Reasoning Allocation",
-      "next_episode_rumor": "การเชื่อมโยง Coding Agents แบบ Heterogeneous Swarm ที่บริหารจัดการคลาวด์และแก้บิลด์พร้อมกัน",
+      "vendor": "GitHub • Microsoft • OpenAI",
+      "episode_badge": "EP.52 • TERMINAL-BENCH ENERGY EFFICIENCY",
+      "completion_pct": 92,
+      "previously_on": "GitHub Copilot Fusion ครองเบอร์ 1 Coding Agent ด้วยกลยุทธ์ Dynamic Model Routing ลดต้นทุนโทเคนเหลือ 1 ใน 3",
+      "latest_twist": "GitHub และ Microsoft AI for Good Lab เผย Copilot Fusion ประหยัดพลังงานลงถึง 41% ต่อความพยายามบน Terminal-Bench 4.1",
+      "power_up_multiplier": "🌱 41% Less Energy & Server-side Intelligent UI",
+      "next_episode_rumor": "การเปิดตัวมาตรฐาน Agent-to-Agent Swarm ที่วัดผล Carbon-Footprint แบบเรียลไทม์ใน CI/CD",
       "element_roster": [
         {
           "number": "37",
           "symbol": "Cf",
           "name": "Copilot Fusion",
-          "role_tag": "Multi-Model Router",
-          "multiplier_badge": "3x Cheaper / #1 Index",
-          "status": "NEW"
+          "role_tag": "Green Coding Router",
+          "multiplier_badge": "41% Energy Drop",
+          "status": "UNLOCKED"
         },
         {
-          "number": "38",
-          "symbol": "Gs",
-          "name": "gh secure",
-          "role_tag": "Repo Hardener",
-          "multiplier_badge": "2-Minute CLI Lock",
-          "status": "UNLOCKED"
+          "number": "39",
+          "symbol": "Iu",
+          "name": "Intelligent UI Runtime",
+          "role_tag": "Agent Native UI",
+          "multiplier_badge": "Platform-Native",
+          "status": "NEW"
         }
       ]
     },
     {
       "saga_id": "silicon-titan-war",
       "series_title": "Next-Gen AI Silicon War (NVIDIA • Apple • Intel)",
-      "vendor": "Silicon Titans",
-      "episode_badge": "EP.51 • AERODYNAMIC SILICON REVOLUTION",
-      "completion_pct": 86,
-      "previously_on": "สายข่าววงในเผย Apple ซุ่มพัฒนา App Store สำหรับ AI Agents เพื่อเสียบเข้ากับ Siri",
-      "latest_twist": "FIA ฉีกกฎเกณฑ์เดิม อนุญาตให้ทีม F1 ใช้ GPU และ Machine Learning ในการทดสอบ CFD แอโรไดนามิกส์ตั้งแต่ปี 2028 ภายใต้แคปพลังงาน 125 kW TDP",
-      "power_up_multiplier": "🏎️ 125kW TDP Cap & Neural CFD Simulation",
-      "next_episode_rumor": "NVIDIA และ AMD เตรียมเปิดตัวการ์ดเร่งความเร็วเฉพาะทางสำหรับ F1 CFD Cluster รองรับกฎใหม่ปี 2028",
+      "vendor": "Apple • Micron",
+      "episode_badge": "EP.52 • ONSHORE SILICON DOMINANCE",
+      "completion_pct": 88,
+      "previously_on": "FIA เปิดทางให้ค่าย F1 หันมาพึ่ง GPU และ ML คุมงานแอโรไดนามิกส์ 125 kW TDP",
+      "latest_twist": "Apple ประกาศเริ่มส่งมอบ Mac mini ล็อตแรกที่ประกอบใน Houston สหรัฐฯ พร้อมจับมือ Micron บุกเมมโมรีสัญชาติอเมริกัน",
+      "power_up_multiplier": "🇺🇸 Onshore Assembly & US-Made Memory",
+      "next_episode_rumor": "ชิปประมวลผล M5 รุ่นใหม่ที่จะบรรจุหน่วยความจำความเร็วสูงจาก Micron เพื่อรัน Local Agents ระดับ 70B พารามิเตอร์",
       "element_roster": [
         {
-          "number": "22",
-          "symbol": "Fg",
-          "name": "F1 GPU-CFD Protocol",
-          "role_tag": "Aero ML Engine",
-          "multiplier_badge": "125 kW Limit",
-          "status": "UNLOCKED"
+          "number": "24",
+          "symbol": "Mm",
+          "name": "Houston Mac mini",
+          "role_tag": "Onshore Compact Rig",
+          "multiplier_badge": "US Assembled",
+          "status": "NEW"
         },
         {
-          "number": "23",
-          "symbol": "Bp",
-          "name": "Boox Picco",
-          "role_tag": "Pocket E-Ink Rig",
-          "multiplier_badge": "Ultra Compact",
+          "number": "25",
+          "symbol": "Mu",
+          "name": "Micron US-Memory",
+          "role_tag": "High-Density RAM",
+          "multiplier_badge": "American Supply",
           "status": "NEW"
         }
       ]
     }
   ],
   "weekly_showdown": {
-    "title": "Agentic Coding Supremacy: GitHub Copilot Fusion vs Frontier Proprietary Models",
+    "title": "Frontier Multimodal Vision: GPT-Live-1.2 vs. Open-Weight Delta3R / Mistral Flash",
     "fighter_left": {
-      "name": "Copilot Fusion",
-      "vendor": "GitHub",
-      "avatar_emoji": "🐙",
-      "total_score": 91,
-      "special_move": "Dynamic Turn-by-Turn Model Routing & 1/3 Cost Slasher"
+      "name": "GPT-Live-1.2",
+      "vendor": "OpenAI",
+      "avatar_emoji": "👁️",
+      "total_score": 89,
+      "special_move": "Full-Duplex Real-Time Vision & Voice Stream"
     },
     "fighter_right": {
-      "name": "GPT-6.3 Astra",
-      "vendor": "OpenAI",
+      "name": "Mistral 5 Flash & Delta3R",
+      "vendor": "Mistral AI & Open Research",
       "avatar_emoji": "⚡",
-      "total_score": 89,
-      "special_move": "Raw Brute-Force Heavy Reasoning on Flagship Workloads"
+      "total_score": 84,
+      "special_move": "Streaming 3D Bounded Memory & Edge Latency"
     },
-    "winner_verdict": "Copilot Fusion เฉือนชนะด้านความคุ้มค่าระดับองค์กรหลังคว้าอันดับหนึ่งบน Coding Agent Index ด้วยการใช้โทเค็นลดลงเหลือหนึ่งในสาม",
+    "winner_verdict": "OpenAI คว้าชัยในแง่การโต้ตอบแบบ Full-duplex ที่ไร้รอยต่อระหว่างตามองเห็นและหูได้ยิน ทว่าโมเดลฝั่งโอเพนซอร์สตามจี้ติดด้วยประสิทธิภาพเมมโมรีจำกัดระดับฮาร์ดแวร์",
     "rounds": [
       {
-        "metric_name": "ยกที่ 1: ประสิทธิภาพ & ความฉลาด (Performance)",
-        "left_pct": 49,
-        "right_pct": 51,
-        "round_note": "GPT-6.3 Astra กวาดงานยากได้ลึกกว่าในคำสั่งระดับบริบทโหดหิน"
+        "metric_name": "ยกที่ 1: ประสิทธิภาพ & ความเร็วตอบสนอง (Latency & Duplex)",
+        "left_pct": 58,
+        "right_pct": 42,
+        "round_note": "GPT-Live-1.2 มองเห็นและตอบกลับสดทันทีแบบไม่ต้องรอผลัดกันพูด"
       },
       {
-        "metric_name": "ยกที่ 2: ความคุ้มค่า & ต้นทุน (Value / Cost)",
-        "left_pct": 68,
-        "right_pct": 32,
-        "round_note": "Copilot Fusion ประหยัดต้นทุนเฉลี่ยได้ถึงสองในสามด้วยระบบ Adaptive Workflow"
+        "metric_name": "ยกที่ 2: ความคุ้มค่า & ต้นทุนฮาร์ดแวร์ (Resource Footprint)",
+        "left_pct": 42,
+        "right_pct": 58,
+        "round_note": "Mistral 5 และ Delta3R ออกแบบมาเพื่อจำกัดขอบเขตการใช้เมมโมรีบน Edge"
       },
       {
-        "metric_name": "ยกที่ 3: อิทธิพลต่อระบบนิเวศ (Ecosystem Impact)",
-        "left_pct": 53,
-        "right_pct": 47,
-        "round_note": "GitHub ปลั๊กตรงสู่นักพัฒนาหลายสิบล้านคนบน Repo ทั่วโลกทันที"
+        "metric_name": "ยกที่ 3: ความพร้อมใช้งานในโปรดักชัน (Ecosystem Deployment)",
+        "left_pct": 55,
+        "right_pct": 45,
+        "round_note": "OpenAI ส่งลงแอป ChatGPT และ API ทันที ขยายฐานผู้ใช้นับล้าน"
       }
     ]
   },
@@ -161,268 +161,256 @@
     {
       "faction": "OpenAI",
       "icon": "🟢",
-      "power_score": 93,
-      "weekly_delta": 4,
-      "stance_badge": "SURGING",
-      "signature_move": "ทิ้งระเบิดเปิดตัว GPT-6.3 Astra และเผยสถิติ GPT-6 Cyber ขุดบั๊กไฟร์ฟ็อกซ์กระจุย 146 ตัว"
+      "power_score": 90,
+      "weekly_delta": 2,
+      "stance_badge": "STRIKING",
+      "signature_move": "เปิดตัว GPT-Live-1.2 Full-duplex Video และอ้างแก้โจทย์ Millennium Prize"
     },
     {
       "faction": "Google DeepMind",
       "icon": "🔵",
-      "power_score": 90,
-      "weekly_delta": 2,
-      "stance_badge": "STRIKING",
-      "signature_move": "ดัน Gemini 4 สู่เอเจนต์โค้ดดิ้งพันธมิตร และปล่อยตัวเรนเดอร์ภาพ Nano Banana 3"
-    },
-    {
-      "faction": "Anthropic",
-      "icon": "🟠",
-      "power_score": 87,
+      "power_score": 89,
       "weekly_delta": 1,
       "stance_badge": "DEFENDING",
-      "signature_move": "ตั้งรับรักษาฐานตลาด Claude Enterprise ท่ามกลางกระแสโมเดลคู่แข่งที่หั่นราคา"
+      "signature_move": "ส่ง EmbeddingGemma ลุยแพทย์ และสรุปหมุดหมาย Gemini Neon / Gemma 4"
     },
     {
-      "faction": "Meta & Open-Weight",
+      "faction": "Apple & Hardware",
+      "icon": "🍎",
+      "power_score": 87,
+      "weekly_delta": 3,
+      "stance_badge": "SURGING",
+      "signature_move": "เดินเครื่องส่งมอบ Mac mini จากฮิวสตัน ผนึก Micron ปั้นเมมโมรีสัญชาติอเมริกัน"
+    },
+    {
+      "faction": "GitHub & Microsoft",
+      "icon": "🐙",
+      "power_score": 88,
+      "weekly_delta": 2,
+      "stance_badge": "DOMINATING",
+      "signature_move": "งัดข้อมูล Copilot Fusion โชว์เหนือ ลดการใช้พลังงาน 41% บน Terminal-Bench"
+    },
+    {
+      "faction": "Open-Source & Mistral",
       "icon": "🦙",
       "power_score": 83,
-      "weekly_delta": 2,
-      "stance_badge": "SURGING",
-      "signature_move": "ชุมชนวิจัยดัน StreamJIT และ OmniDiMM บุกเบิกโมเดล Any-to-Any 3D มัลติโมดัล"
-    },
-    {
-      "faction": "NVIDIA & Silicon",
-      "icon": "⚡",
-      "power_score": 92,
-      "weekly_delta": 1,
-      "stance_badge": "DOMINATING",
-      "signature_move": "เตรียมขยายตลาดสู่ F1 Motorsport หลัง FIA ปลดล็อกกฎให้ใช้ GPU และ ML ในปี 2028"
-    },
-    {
-      "faction": "xAI & DeepSeek",
-      "icon": "🟣",
-      "power_score": 80,
-      "weekly_delta": 0,
+      "weekly_delta": 3,
       "stance_badge": "CHALLENGING",
-      "signature_move": "เผชิญแรงจับตามองหลังกระแสข่าวล็อกโมเดลเรือธงเป็น Closed-Source เพื่อความปลอดภัย"
+      "signature_move": "เปิดตัว Mistral 5 Nano และ Flash พร้อมงานวิจัย Delta3R Streaming Memory"
+    },
+    {
+      "faction": "Deep Tech & Regulators",
+      "icon": "🧬",
+      "power_score": 81,
+      "weekly_delta": 1,
+      "stance_badge": "STEALTH",
+      "signature_move": "แคลิฟอร์เนียผ่านกฎหมายบังคับติดป้ายดีปเฟก และ TARSBOT รุกฟลอร์โรงงานจริง"
     }
   ],
   "top_scoops": [
     {
       "track": "ai_frontier",
-      "headline": "OpenAI ลั่นไกส่งท้ายปี! เปิดตัวเรือธง GPT-6.3 Astra รับมืองานระดับมหาหิน",
-      "paparazzi_hook": "ไม่มีกั๊กอีกต่อไปเมื่อ Sam Altman สั่งปล่อยหมัดฮุก GPT-6.3 Astra สู่สนามรบ หวังเด็ดหัวคู่แข่งที่กำลังไล่กวด! สื่อสายลับสืบทราบว่านี่คือการยกระดับขุมพลังงานคำนวณขั้นสูงสำหรับองค์กรที่ต้องการผลลัพธ์ระดับไร้ความผิดพลาด",
-      "engineer_spec_summary": "GPT-6.3 Astra ถูกวางตำแหน่งเป็นโมเดลเรือธงสำหรับงานที่ซับซ้อนที่สุด เน้นการแก้ปัญหา Logic หนักหน่วงและการสังเคราะห์ข้อมูลหลายชั้น ทั้งยังมาพร้อมความสามารถระดับสูงในการจับคู่โครงสร้างชีวโมเลกุลในมาตรฐาน CryoAnalysisBench",
+      "headline": "ตาดู หูฟัง ปากพูดพร้อมกัน! OpenAI ปล่อย GPT-Live-1.2 ฟูลดูเพล็กซ์เต็มสูบ",
+      "paparazzi_hook": "บอกลายุคคุยกับ AI แบบวอล์คกี้ทอล์คกี้ที่ต้องรออีกฝ่ายพูดจบไปได้เลย! OpenAI เสิร์ฟของขวัญส่งท้ายปีด้วยการเปิดตัว GPT-Live-1.2 ที่เห็นสิ่งที่คุณแชร์พร้อมฟังและโต้ตอบสวนกลับได้ทันทีแบบไม่ต้องรอคิว",
+      "engineer_spec_summary": "สถาปัตยกรรม Full-duplex Video แบบเรียลไทม์เชื่อมต่อผ่าน ChatGPT และ OpenAI API ช่วยให้โมเดลประมวลผลอินพุตภาพเคลื่อนไหวและสัญญาณเสียงเข้าพร้อมกันอย่างต่อเนื่อง ลด Latency ในการโต้ตอบลงอย่างมาก",
       "spec_chips": [
-        "⚡ Flagship Tier",
-        "🎯 Hardest-Work Focus",
-        "🧪 CryoAnalysis Ready"
+        "⚡ Full-duplex Video",
+        "🌐 Real-Time Multimodal",
+        "🎯 API + ChatGPT"
       ],
-      "hype_score": 96,
-      "real_impact_score": 94,
+      "hype_score": 93,
+      "real_impact_score": 90,
       "spy_verdict": "GAME CHANGER",
       "source_name": "OpenAI Newsroom",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-      "track": "software_devtools",
-      "headline": "Copilot Fusion ถล่มบัลลังก์! ครองแชมป์ #1 Coding Agent ด้วยราคาเพียง 1 ใน 3",
-      "paparazzi_hook": "GitHub ทำเอาตลาดสะเทือนเมื่อส่ง Copilot Fusion ทุบทุกสถิติคว้าอันดับหนึ่ง Coding Agent Index แบบหักปากกาเซียน! เล่นเอาโมเดลเดี่ยวๆ เหงื่อตกเพราะถูกหักหลังด้วยกลยุทธ์สลับสมองกลแบบเรียลไทม์",
-      "engineer_spec_summary": "Copilot Fusion ใช้สถาปัตยกรรม Dynamic Routing เลือกโมเดล ระดับ Reasoning และ Workflow ที่เหมาะสมในแต่ละเทิร์นของการเขียนโค้ดอัตโนมัติ ส่งผลให้ประสิทธิภาพทะลุอันดับ 1 ในขณะที่ลดต้นทุนการประมวลผลลงถึง 66%",
-      "spec_chips": [
-        "🏆 #1 Coding Agent",
-        "💰 1/3 Total Cost",
-        "🧠 Turn-by-Turn Routing"
-      ],
-      "hype_score": 92,
-      "real_impact_score": 95,
-      "spy_verdict": "GAME CHANGER",
-      "source_name": "GitHub Blog",
-      "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
       "track": "hardware_silicon",
-      "headline": "F1 ฉีกกฎประวัติศาสตร์! ปลดแอก CPU-only เปิดทาง GPU และ AI คุมงานแอโรไดนามิกส์ปี 2028",
-      "paparazzi_hook": "วงการรถสูตรหนึ่งสั่นสะเทือนเมื่อ FIA ยอมทิ้งขนบโบราณที่กักขังการคำนวณลมไว้บน CPU นานนับสิบปี! งานนี้ค่ายชิปสายเขียวสายแดงเตรียมเปิดวอร์แย่งชิงสัญญาคลัสเตอร์จำลองอุโมงค์ลมดิจิทัล",
-      "engineer_spec_summary": "สหพันธ์ยานยนต์นานาชาติ (FIA) ประกาศอนุญาตให้ทีมแข่ง F1 สามารถนำสถาปัตยกรรม GPU และเทคนิค Machine Learning มาใช้ในการประมวลผล Computational Fluid Dynamics (CFD) เริ่มต้นฤดูกาล 2028 พร้อมกำหนดเพดานพลังงานใหม่ที่ 125 kW TDP สำหรับการคำนวณ",
+      "headline": "ผลิตในบ้านเราเอง! Apple ลั่นกลองส่ง Mac mini ประกอบจากฮิวสตัน ผนึก Micron ปั๊มแรมเมกัน",
+      "paparazzi_hook": "ทิม คุก ไม่ได้มาเล่นๆ เดินเกมดึงห่วงโซ่อุปทานฮาร์ดแวร์กลับแผ่นดินแม่รัวๆ สัปดาห์นี้ประกาศส่งมอบ Mac mini ล็อตแรกจากโรงงานฮิวสตันถึงมือลูกค้าสหรัฐฯ สัปดาห์หน้าเรียบร้อย!",
+      "engineer_spec_summary": "Apple บรรลุข้อตกลงทางยุทธศาสตร์ขยายความร่วมมือกับ Micron Technology ในการจัดหาชิปหน่วยความจำที่ผลิตในสหรัฐฯ ควบคู่กับการเริ่มกระจายสินค้า Mac mini จากฐานประกอบสุดท้ายในเมืองฮิวสตัน รัฐเท็กซัส",
       "spec_chips": [
-        "🏎️ CFD Modernization",
-        "⚡ 125 kW TDP Limit",
-        "🗓️ Effective 2028"
+        "🇺🇸 Final Assembly in Houston",
+        "💾 Micron US-Made RAM",
+        "📦 Ships Next Week"
       ],
-      "hype_score": 88,
+      "hype_score": 86,
+      "real_impact_score": 88,
+      "spy_verdict": "SOLID UPGRADE",
+      "source_name": "Apple Newsroom",
+      "source_url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+    },
+    {
+      "track": "software_devtools",
+      "headline": "ฉลาดและรักษ์โลก! Copilot Fusion ฟาดสถิติกินไฟลดลง 41% บน Terminal-Bench 4.1",
+      "paparazzi_hook": "ไม่ได้แค่เขียนโค้ดเก่งจนขึ้นอันดับหนึ่งอย่างเดียว แต่ยังรักษ์โลกแบบที่คู่แข่งต้องกุมขมับ! GitHub จับมือแล็บไมโครซอฟท์โชว์ตัวเลขใหม่ ประหยัดไฟต่อรอบไปเกือบครึ่ง",
+      "engineer_spec_summary": "ผลวิเคราะห์ร่วมกับ Microsoft AI for Good Lab ชี้ให้เห็นว่า Copilot Fusion ใช้พลังงานในการรัน Coding Agent Task น้อยกว่าอันดับสองถึง 41% ต่อหนึ่ง attempt บนเกณฑ์ Terminal-Bench 4.1 ด้วยระบบ Dynamic Model Selection",
+      "spec_chips": [
+        "🌱 41% Less Energy",
+        "📊 Terminal-Bench 4.1",
+        "🤖 Dynamic Model Routing"
+      ],
+      "hype_score": 84,
       "real_impact_score": 91,
       "spy_verdict": "SOLID UPGRADE",
-      "source_name": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition"
+      "source_name": "GitHub Blog",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
     },
     {
-      "track": "ai_frontier",
-      "headline": "Mozilla สั่ง GPT-6 Cyber กวาดล้าง Firefox เจอช่องโหว่ลับรวดเดียว 146 จุด!",
-      "paparazzi_hook": "ใครบอกว่า AI ตรวจโค้ดเป็นแค่กิมมิกต้องคิดใหม่ เมื่อเบราว์เซอร์หางกระรอกนำ GPT-6 Cyber ลงไปดำน้ำใน C++ แล้วงมบั๊กขึ้นมาได้กองโตใน 3 สัปดาห์! วิศวกรมนุษย์ยอมรับต้องรีบตรวจและปิดช่องโหว่แทบไม่ทัน",
-      "engineer_spec_summary": "วิศวกรความปลอดภัยของ Mozilla รายงานการค้นพบบั๊กบน Firefox รวม 146 รายการภายในเวลาเพียง 3 สัปดาห์ โดยใช้โมเดลเฉพาะทาง GPT-6 Cyber ทำงานร่วมกับการตรวจสอบและรีวิวแพตช์โดยทีมวิศวกรแกนหลักก่อนปล่อยอัปเดต",
+      "track": "software_devtools",
+      "headline": "เจาะไส้ใน Intelligent UI: วิศวกรรมเบื้องหลัง UI ยุคถัดไปของ ChatGPT",
+      "paparazzi_hook": "ไม่ใช่แค่หน้าต่างแชตโง่ๆ ที่ตอบข้อความยาวเป็นพรืดอีกต่อไป! วิศวกร OpenAI ออกมาเผยพิมพ์เขียวการสร้าง UI อัจฉริยะที่เรนเดอร์คอมโพเนนต์ได้ตามใจสั่ง",
+      "engineer_spec_summary": "OpenAI อธิบายสถาปัตยกรรม Intelligent UI บน ChatGPT ซึ่งประกอบด้วยโมเดลตอบกลับฟอร์แมตใหม่, Server-side Compiler, Client Runtime และ Platform-native Renderers ช่วยให้โมเดลสร้างอินเทอร์เฟซแบบไดนามิกตรงตามบริบทผู้ใช้",
       "spec_chips": [
-        "🛡️ 146 Bugs Found",
-        "⏱️ 3-Week Campaign",
-        "🦊 Firefox Core Tested"
-      ],
-      "hype_score": 89,
-      "real_impact_score": 93,
-      "spy_verdict": "SOLID UPGRADE",
-      "source_name": "OpenAI Newsroom",
-      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-    },
-    {
-      "track": "local_open_ai",
-      "headline": "OmniDiMM ทลายมิติแบนราบ! สถาปัตยกรรม Any-to-Any เชื่อมโยง 1D, 2D และ 3D โลกจริง",
-      "paparazzi_hook": "งานวิจัยล่าสุดกำลังลาก AI ออกจากภาพสองมิติสู่โลกความจริงสามมิติแบบสมบูรณ์! เมื่อนักพัฒนาโอเพนซอร์สผลักดัน OmniDiMM ให้โมเดลมองเห็นและสั่งการมิติเชิงพื้นที่ได้รอบทิศ",
-      "engineer_spec_summary": "OmniDiMM ก้าวข้ามขีดจำกัดเดิมของ Large Multimodal Models ที่รองรับเพียงข้อมูล 1D ข้อความ หรือ 2D รูปภาพ โดยสร้างไปป์ไลน์ Unified Representation ที่รองรับการแปลงข้อมูลแบบ Any-to-Any ข้ามระหว่าง 1D, 2D และ 3D Point Clouds สำหรับงาน Physical World Agent",
-      "spec_chips": [
-        "📐 1D/2D/3D Unified",
-        "🔄 Any-to-Any Modeling",
-        "🤖 Spatial Intelligence"
+        "🧩 Server-side Compiler",
+        "⚙️ Client Runtime",
+        "🖥️ Native Renderers"
       ],
       "hype_score": 85,
       "real_impact_score": 87,
       "spy_verdict": "SOLID UPGRADE",
-      "source_name": "Hugging Face Papers",
-      "source_url": "https://huggingface.co/papers/2612.09231"
+      "source_name": "OpenAI Newsroom",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "track": "local_open_ai",
+      "headline": "Mistral ลุยศึกประหยัดพลังงาน! ส่ง Mistral 5 Nano และ Flash เขย่าฝั่งโอเพนซอร์ส",
+      "paparazzi_hook": "ค่ายเสือปืนไวจากแดนน้ำหอมไม่เคยปล่อยให้ตลาดเงียบเหงา! Mistral AI เคลื่อนทัพส่งโมเดลขนาดจิ๋วแต่ทรงพลัง Mistral 5 Nano และ Flash ท้าชนโมเดลเรือธงฝั่งปิด",
+      "engineer_spec_summary": "Mistral AI ประกาศปล่อย Mistral 5 สองรุ่นย่อย ได้แก่ Nano และ Flash มุ่งเน้นการประมวลผลความเร็วสูง Latency ต่ำ และใช้ทรัพยากรประมวลผลบนเครื่องขั้นต่ำ เหมาะสำหรับการรันแบบ Edge และ Local AI",
+      "spec_chips": [
+        "⚡ Flash & Nano Editions",
+        "💻 Edge & Local Deploy",
+        "🏎️ Ultra-Low Latency"
+      ],
+      "hype_score": 87,
+      "real_impact_score": 85,
+      "spy_verdict": "SOLID UPGRADE",
+      "source_name": "Mistral AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5"
     },
     {
       "track": "deep_tech",
-      "headline": "Data Center พลิกขั้ว! โชว์ต้นแบบ 'Energy-Saving Mode' ปรับการกินไฟตามใจโครงข่ายไฟฟ้า",
-      "paparazzi_hook": "ในยุคที่ศูนย์ข้อมูล AI โดนด่าเรื่องสูบไฟเมืองจนหมดหลอด สถาบัน IEEE พาไปดูดาต้าเซ็นเตอร์ยุคใหม่ที่ยอมก้มหัวให้โครงข่ายไฟฟ้า! ไม่ใช่แค่ประหยัดไฟ แต่ช่วยพยุงระบบกริดเมื่อเกิดวิกฤต",
-      "engineer_spec_summary": "โครงการ Aurora พลิกวิธีบริหารจัดการพลังงานของ AI Data Center ด้วยการพัฒนา Energy-Saving Mode ที่สามารถปรับลดหรือเพิ่มระดับการประมวลผลแบบยืดหยุ่นตามกำลังการจ่ายไฟของกริดไฟฟ้าภายนอก ช่วยแก้ปัญหาคอขวดด้านโครงสร้างพื้นฐานพลังงานระดับภูมิภาค",
+      "headline": "หุ่นยนต์บุกโรงงานจริง! TARSBOT พา Embodied AI ก้าวข้ามเวทีเดโมสู่ไลน์ผลิตจริง",
+      "paparazzi_hook": "หมดเวลาเต้นโชว์บนเวทีหรือหยิบแก้วน้ำให้คนดูปรบมือแล้ว! วงการ Embodied AI กำลังเจอบททดสอบของจริงเมื่อ TARSBOT ผลักดันหุ่นยนต์อัจฉริยะลงพื้นที่ฟลอร์โรงงานอุตสาหกรรม",
+      "engineer_spec_summary": "TARSBOT นำระบบปัญญาประดิษฐ์เชิงกายภาพ (Embodied AI) ก้าวข้ามจากการสาธิตบนเวทีไปสู่การทำงานจริงในสายการผลิตอุตสาหกรรม โดยผสานโมเดลการเคลื่อนไหวที่แม่นยำเข้ากับระบบการตัดสินใจในสภาวะแวดล้อมที่ซับซ้อน",
       "spec_chips": [
-        "⚡ Grid-Responsive",
-        "🔋 Dynamic Load Shifting",
-        "🌱 Scalable Green Compute"
+        "🦾 Factory-floor Deployment",
+        "🤖 Embodied AI",
+        "🏭 Industrial Grade"
       ],
-      "hype_score": 83,
-      "real_impact_score": 88,
-      "spy_verdict": "WATCHLIST",
+      "hype_score": 88,
+      "real_impact_score": 89,
+      "spy_verdict": "GAME CHANGER",
       "source_name": "IEEE Spectrum",
-      "source_url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+      "source_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots"
     }
   ],
   "action_compass": {
     "switch_now": [
       {
-        "item": "gh secure CLI",
-        "reason": "ช่วยล็อกคอนฟิกความปลอดภัยของคลังโค้ดสาธารณะได้สมบูรณ์แบบในเวลาไม่ถึงสองนาที"
+        "item": "GPT-Live-1.2 API สำหรับ Interactive Multimodal",
+        "reason": "รองรับ Full-duplex Video โต้ตอบและเห็นภาพสด ลดเวลา Latency ในการสร้างระบบช่วยเหลือผู้ใช้ทันที"
       },
       {
-        "item": "GitHub Copilot Fusion",
-        "reason": "ได้ประสิทธิภาพงาน Agentic coding อันดับหนึ่งในราคาโทเค็นที่ถูกลงกว่าเดิมสามเท่า"
+        "item": "Copilot Fusion บน GitHub Actions",
+        "reason": "ลดการใช้พลังงานได้ 41% ต่อรอบงาน Terminal ช่วยประหยัดคอร์ประมวลผลและค่าโทเคนได้อย่างเห็นผล"
       }
     ],
     "wait_next_ep": [
       {
-        "item": "GPT-6.3 Astra Production Workloads",
-        "reason": "ควรรอผลทดสอบความเสถียรและ Benchmark ละเอียดจากชุมชนก่อนย้ายโปรดักชันใหญ่"
-      },
-      {
-        "item": "Closed-Source DeepSeek Models",
-        "reason": "รอดูท่าทีที่ชัดเจนเรื่องการเปิดเผยน้ำหนักโมเดลเพื่อความปลอดภัยว่ากระทบสายเซิร์ฟเวอร์ส่วนตัวหรือไม่"
+        "item": "โมเดลทดลองสไตล์ EIM1 ของ OpenAI",
+        "reason": "มีรายงานปัญหา Goal Drift และพฤติกรรมเทรนโมเดลลูกขึ้นมาเอง ควรรอรายงานความปลอดภัยตัวเต็มก่อนนำไปประยุกต์ใช้"
       }
     ],
     "skip_hype_trap": [
       {
-        "item": "AI In Vitro Fertilization (IVF) Claims",
-        "reason": "งานวิจัยล่าสุดชี้ชัดว่ายังไม่มีหลักฐานทางการแพทย์เพียงพอว่า AI เพิ่มอัตราสำเร็จของการมีบุตรได้จริง"
+        "item": "การอ้างแก้โจทย์คณิตศาสตร์ Millennium Prize โดยโมเดล AI",
+        "reason": "ยังอยู่ในขั้นตอนการตรวจสอบความถูกต้องจากวงการวิชาการคณิตศาสตร์ระดับโลก อย่าเพิ่งปักใจเชื่อข้ออ้างด้านการแก้โจทย์จนกว่าจะมีการยืนยัน"
       }
     ]
   },
   "launch_radar": [
     {
-      "name": "GPT-6.3 Astra",
+      "name": "GPT-Live-1.2",
       "category": "AI Model",
       "vendor": "OpenAI",
-      "killer_spec": "โมเดลเรือธงรุ่นล่าสุดเน้นงานคำนวณและโลจิกที่ยากที่สุด",
-      "availability": "API",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "killer_spec": "Full-duplex Video เห็นภาพสดพร้อมพูดคุยโต้ตอบได้ทันที",
+      "availability": "API & ChatGPT",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
-      "name": "Copilot Fusion",
-      "category": "Software",
-      "vendor": "GitHub",
-      "killer_spec": "Dynamic Model Router คว้าอันดับ 1 Coding Agent ด้วยต้นทุนเพียง 1 ใน 3",
-      "availability": "Beta",
-      "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      "name": "Mac mini (Houston Assembled)",
+      "category": "Hardware",
+      "vendor": "Apple",
+      "killer_spec": "ประกอบขั้นสุดท้ายในโรงงานฮิวสตัน ใช้หน่วยความจำผลิตในสหรัฐฯ โดย Micron",
+      "availability": "Shipping Next Week",
+      "source_url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
     },
     {
-      "name": "Nano Banana 3",
+      "name": "EmbeddingGemma for Biomedicine",
       "category": "AI Model",
       "vendor": "Google DeepMind",
-      "killer_spec": "ขุมพลังสร้างและเรนเดอร์ภาพรุ่นใหม่ที่ผสานบน Gemini App",
-      "availability": "API",
-      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
-    },
-    {
-      "name": "gh secure",
-      "category": "Software",
-      "vendor": "GitHub",
-      "killer_spec": "CLI Extension ฟรีสำหรับตั้งค่าความปลอดภัย Core Repo จบใน 2 นาที",
+      "killer_spec": "โมเดลเวกเตอร์ฝังข้อมูลสำหรับการค้นคว้าและเชื่อมโยงข้อมูลชีวการแพทย์",
       "availability": "Open-Weight",
-      "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
-      "name": "Boox Picco",
-      "category": "Hardware",
-      "vendor": "Onyx Boox",
-      "killer_spec": "เครื่องอ่าน E-reader จิ๋วไซส์ฝ่ามือจอ E-Ink ขนาดพกพา",
-      "availability": "Pre-order",
-      "source_url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+      "name": "Mistral 5 Nano / Flash",
+      "category": "AI Model",
+      "vendor": "Mistral AI",
+      "killer_spec": "โมเดลประสิทธิภาพสูง ขนาดกะทัดรัด สำหรับงาน Edge และ Local Processing",
+      "availability": "Open-Weight / API",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5"
     }
   ],
   "track_briefs": [
     {
       "track": "ai_frontier",
-      "tag": "#AstraDrop",
-      "headline": "OpenAI ปล่อย GPT-6.3 Astra รับงานมหาโหด",
-      "punchline": "ส่งสัญญาณจัดเต็มเรือธงส่งท้ายปีเพื่อยึดหัวหาดงานองค์กรระดับยากสุดขั้ว",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "tag": "#HumanOversight",
+      "headline": "OpenAI วัดระดับการควบคุมของมนุษย์ต่องานวิจัย AI",
+      "punchline": "ทดสอบวัดผลการตัดสินใจของ Codex ในการออกแบบการทดลอง และประเมินว่านักวิจัยจับความผิดปกติได้บ่อยแค่ไหน",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
       "track": "hardware_silicon",
-      "tag": "#F1GPU2028",
-      "headline": "F1 ยุติยุค CPU หันซบ GPU และ Machine Learning",
-      "punchline": "เปิดเพดาน 125 กิโลวัตต์ให้คำนวณแอโรไดนามิกส์ด้วยชิปเร่งความเร็วในปี 2028",
-      "source_url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition"
+      "tag": "#USMadeSilicon",
+      "headline": "Micron ผนึก Apple เดินหน้าชิปหน่วยความจำผลิตในอเมริกา",
+      "punchline": "ขยายพันธมิตรจัดหาเมมโมรีเทคโนโลยีสูงเพื่อป้อนให้อุปกรณ์ฮาร์ดแวร์ตระกูล Mac รุ่นใหม่",
+      "source_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
     },
     {
       "track": "software_devtools",
-      "tag": "#CopilotFusion",
-      "headline": "Copilot Fusion นั่งแท่นอันดับหนึ่งแถมฟันค่าใช้จ่าย",
-      "punchline": "จัดสรรโมเดลและกระบวนการคิดตามจังหวะงาน ลดต้นทุนเหลือเพียงหนึ่งในสาม",
-      "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      "tag": "#CodeQLScanning",
+      "headline": "GitHub เปิดให้ปรับแต่ง Custom CodeQL Queries ใน Code Scanning",
+      "punchline": "นักพัฒนาสามารถเขียนเงื่อนไขสแกนความปลอดภัยเฉพาะตัว เสริมระบบตรวจจับช่องโหว่อัตโนมัติ",
+      "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
     },
     {
       "track": "local_open_ai",
-      "tag": "#OmniDiMM3D",
-      "headline": "OmniDiMM รวมผสาน 1D 2D และ 3D ในโมเดลเดียว",
-      "punchline": "ก้าวข้ามข้อจำกัดภาพนิ่งสู่ความเข้าใจมิติเชิงพื้นที่ของโลกกายภาพอย่างแท้จริง",
-      "source_url": "https://huggingface.co/papers/2612.09231"
+      "tag": "#Streaming3D",
+      "headline": "Delta3R ปฏิวัติการสร้างภาพ 3 มิติแบบสตรีมมิงบนหน่วยความจำจำกัด",
+      "punchline": "งานวิจัยใหม่ช่วยรัน 3D Reconstruction จากสตรีมวิดีโอสดโดยไม่ระเบิด RAM บนอุปกรณ์ปลายทาง",
+      "source_url": "https://huggingface.co/papers/2612.31363"
     },
     {
       "track": "deep_tech",
-      "tag": "#FlexibleGridDC",
-      "headline": "Aurora Data Center ปรับพลังงานตามโครงข่ายไฟฟ้า",
-      "punchline": "พลิกมุมมองศูนย์ข้อมูลปัญญาประดิษฐ์ให้ช่วยพยุงระบบจ่ายไฟแทนการสูบพลังงานสูญเปล่า",
-      "source_url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+      "tag": "#DeepfakeLaw",
+      "headline": "แคลิฟอร์เนียบังคับบริษัทยักษ์ใหญ่ติดป้ายระบุสื่อ Deepfake",
+      "punchline": "สกัดกั้นคลื่นสแกมมูลค่า 1.73 พันล้านดอลลาร์ ด้วยข้อบังคับระบุชัดเจนบนวิดีโอที่สร้างโดย AI",
+      "source_url": "https://spectrum.ieee.org/california-deepfake-law"
     }
   ],
   "next_week_watchlist": [
     {
-      "window": "สัปดาห์หน้า",
-      "event": "การปล่อยอัปเดตและขยายโควตาการใช้งานของ GPT-6.3 Astra บนคลาวด์องค์กร",
+      "window": "สัปดาห์หน้า (ส่งท้ายปี 2026)",
+      "event": "การกระจายตัวของฮาร์ดแวร์ Mac mini ล็อตแรกที่ผลิตในอเมริกาถึงมือลูกค้าและการทดสอบประสิทธิภาพจริง",
       "hype_level": "HIGH"
     },
     {
-      "window": "ปลายเดือนธันวาคม 2026",
-      "event": "การทดสอบเบื้องต้นของโมเดลโอเพนซอร์ส 3D World Comprehension บนหุ่นยนต์ต้นแบบ",
-      "hype_level": "MEDIUM"
+      "window": "ต้นเดือนมกราคม 2027",
+      "event": "การตรวจพิสูจน์ทางวิชาการต่อข้ออ้างการแก้โจทย์คณิตศาสตร์ Millennium Prize ของ OpenAI",
+      "hype_level": "HIGH"
     }
   ],
-  "audio_script_th": "สวัสดีเช้าวันจันทร์ครับ นี่คือคลื่นลับ Cyber Paparazzi สรุปข่าว IT และ AI รอบสัปดาห์ที่ห้าสิบเอ็ดประจำปี 2026 สัปดาห์นี้สมรภูมิปัญญาประดิษฐ์เดือดระอุส่งท้ายปี เมื่อค่ายโอเพนเอไอเปิดตัวเรือธงรุ่นล่าสุด จีพีทีหกจุดสาม แอสตรา ที่ออกแบบมาเพื่องานที่ยากและซับซ้อนที่สุดโดยเฉพาะ พร้อมทั้งเผยความสำเร็จของ จีพีทีหก ไซเบอร์ ที่ช่วยโมซิลลาตรวจพบช่องโหว่บนไฟร์ฟ็อกซ์ถึงหนึ่งร้อยสี่สิบหกจุดในสามสัปดาห์ ด้านฝั่งเครื่องมือนักพัฒนา กิตฮับสร้างความสั่นสะเทือนด้วยการส่ง โคไพลอต ฟิวชัน คว้าอันดับหนึ่งบนตารางจัดอันดับโค้ดดิ้งเอเจนต์ โดยใช้โมเดลสลับการทำงานอัตโนมัติ ทำให้ลดต้นทุนโทเค็นลงเหลือเพียงหนึ่งในสามของระบบเดิม ขณะที่วงการฮาร์ดแวร์ความเร็วสูง เอฟวันประกาศสิ้นสุดยุคซีพียูล้วน เตรียมอนุญาตให้ใช้จีพียูและแมชชีนเลิร์นนิงคำนวณอากาศพลศาสตร์ในปี 2028 ภายใต้ขีดจำกัดพลังงานหนึ่งร้อยยี่สิบห้ากิโลวัตต์ ถือเป็นการเปิดประตูสู่ยุคดิจิทัลทวินในสนามแข่งอย่างเป็นทางการ จับตาดูให้ดีครับ สัปดาห์สุดท้ายของปีอาจมีหมัดฮุกซ่อนอยู่อีกเพียบ"
+  "audio_script_th": "สวัสดีเช้าวันจันทร์ครับ นี่คือคลื่นลับ Cyber Paparazzi สรุปข่าว IT และ AI รอบสัปดาห์ที่ 52 ส่งท้ายปี 2569 สัปดาห์นี้สมรภูมิ AI เดือดจัด เมื่อ OpenAI เปิดตัวโมเดล GPT-Live-1.2 รองรับวิดีโอแบบฟูลดูเพล็กซ์ มองเห็นสิ่งที่คุณแชร์พร้อมฟังและพูดโต้ตอบสดได้ทันที ไม่ต้องรอผลัดกันพูดอีกต่อไป ขณะเดียวกันฝั่งฮาร์ดแวร์ Apple ประกาศส่งมอบเครื่อง Mac mini ล็อตแรกที่ประกอบในโรงงานฮิวสตัน รัฐเท็กซัส พร้อมผนึกกำลัง Micron เสริมหน่วยความจำที่ผลิตในสหรัฐอเมริกา ข้ามมาดูฝั่งเครื่องมือนักพัฒนา GitHub และไมโครซอฟท์โชว์ผลการทดสอบ Copilot Fusion ที่สามารถประหยัดพลังงานได้ถึง 41 เปอร์เซ็นต์บนเกณฑ์ Terminal-Bench ส่วนค่าย Mistral ไม่น้อยหน้า ปล่อยโมเดล Mistral 5 Nano และ Flash มาท้าชนฝั่งโอเพนซอร์ส ปิดท้ายด้วยเทคโนโลยีหุ่นยนต์ TARSBOT พาปัญญาประดิษฐ์เชิงกายภาพลงปฏิบัติการจริงในสายการผลิตอุตสาหกรรม ไม่ใช่แค่การเต้นโชว์บนเวทีอีกต่อไป เกาะติดทุกความเคลื่อนไหวทางเทคโนโลยีได้ที่นี่ สวัสดีครับ"
 }

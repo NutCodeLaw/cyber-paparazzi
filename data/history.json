@@ -190,5 +190,37 @@
       }
     ],
     "updated_at": "2026-12-14T09:47:59.162584+07:00"
+  },
+  {
+    "week_id": "2026-W52",
+    "date": "2026-12-21",
+    "episode_title": "Full-Duplex Vision & Made-in-USA Silicon Showdown",
+    "topics": [
+      {
+        "title": "ตาดู หูฟัง ปากพูดพร้อมกัน! OpenAI ปล่อย GPT-Live-1.2 ฟูลดูเพล็กซ์เต็มสูบ",
+        "track": "ai_frontier"
+      },
+      {
+        "title": "ผลิตในบ้านเราเอง! Apple ลั่นกลองส่ง Mac mini ประกอบจากฮิวสตัน ผนึก Micron ปั๊มแรมเมกัน",
+        "track": "hardware_silicon"
+      },
+      {
+        "title": "ฉลาดและรักษ์โลก! Copilot Fusion ฟาดสถิติกินไฟลดลง 41% บน Terminal-Bench 4.1",
+        "track": "software_devtools"
+      },
+      {
+        "title": "เจาะไส้ใน Intelligent UI: วิศวกรรมเบื้องหลัง UI ยุคถัดไปของ ChatGPT",
+        "track": "software_devtools"
+      },
+      {
+        "title": "Mistral ลุยศึกประหยัดพลังงาน! ส่ง Mistral 5 Nano และ Flash เขย่าฝั่งโอเพนซอร์ส",
+        "track": "local_open_ai"
+      },
+      {
+        "title": "หุ่นยนต์บุกโรงงานจริง! TARSBOT พา Embodied AI ก้าวข้ามเวทีเดโมสู่ไลน์ผลิตจริง",
+        "track": "deep_tech"
+      }
+    ],
+    "updated_at": "2026-12-21T13:41:23.666458+07:00"
   }
 ]

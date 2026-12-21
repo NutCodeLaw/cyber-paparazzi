@@ -2,94 +2,94 @@
   {
     "saga_id": "frontier-elemental-models",
     "series_title": "The Frontier AI Model Race (Google • OpenAI • Anthropic)",
-    "vendor": "Multi-Lab Frontier",
-    "episode_badge": "EP.51 • ASTRA UNLEASHED & MOLECULAR CRYPTO",
-    "completion_pct": 95,
-    "previously_on": "OpenAI และ Anthropic ประกาศจับมือเตือนภัยช่องโหว่รหัสลับ หนุนมาตรฐาน NIST Post-Quantum",
-    "latest_twist": "OpenAI ประกาศเปิดตัวเรือธง GPT-6.3 Astra และจับมือ Ligo Biosciences ทำ CryoAnalysisBench วิเคราะห์โครงสร้างโมเลกุลระดับ Cryo-EM",
-    "power_up_multiplier": "⚡ Hardest-Task Flagship & Cryo-EM Benchmark",
-    "next_episode_rumor": "การเปิดตัวโมเดล Frontier เจนถัดไปที่ผสานระบบความปลอดภัยและถอดรหัสพันธุกรรมแบบเรียลไทม์",
+    "vendor": "OpenAI • Google DeepMind",
+    "episode_badge": "EP.52 • FULL-DUPLEX LIVE & BIO-EMBEDDINGS",
+    "completion_pct": 98,
+    "previously_on": "OpenAI ปล่อยเรือธง GPT-6.3 Astra รับมืองานระดับมหาหิน และจับมือ Ligo Biosciences ลุยเบนช์มาร์ก CryoAnalysisBench",
+    "latest_twist": "OpenAI ลั่นไก GPT-Live-1.2 รองรับ Full-duplex Video แบบเรียลไทม์ ขณะที่ DeepMind ตอกย้ำ Gemma 4 และเปิดตัว EmbeddingGemma for Biomedicine ส่งท้ายปี",
+    "power_up_multiplier": "👁️ Real-Time Full-Duplex Vision & Bio-Search",
+    "next_episode_rumor": "เปิดฉากปี 2027 ด้วยสงครามโมเดล Autonomous Multimodal ทำงานข้ามวันข้ามคืนแบบไร้มนุษย์ควบคุม",
     "element_roster": [
+      {
+        "number": "13",
+        "symbol": "Gl",
+        "name": "GPT-Live-1.2",
+        "role_tag": "Full-Duplex Vision",
+        "multiplier_badge": "Real-time Vision/Audio",
+        "status": "NEW"
+      },
+      {
+        "number": "14",
+        "symbol": "Eg",
+        "name": "EmbeddingGemma Biomed",
+        "role_tag": "Bio Semantic Vector",
+        "multiplier_badge": "Clinical Scale",
+        "status": "NEW"
+      },
       {
         "number": "10",
         "symbol": "As",
         "name": "GPT-6.3 Astra",
         "role_tag": "Flagship Workhorse",
         "multiplier_badge": "Hardest Tasks",
-        "status": "NEW"
-      },
-      {
-        "number": "11",
-        "symbol": "Cy",
-        "name": "GPT-6 Cyber",
-        "role_tag": "Security Auditor",
-        "multiplier_badge": "146 0-Days Caught",
         "status": "UNLOCKED"
-      },
-      {
-        "number": "12",
-        "symbol": "Nb",
-        "name": "Nano Banana 3",
-        "role_tag": "Visual Engine",
-        "multiplier_badge": "Gemini Integration",
-        "status": "NEW"
       }
     ]
   },
   {
     "saga_id": "agentic-infra-wars",
     "series_title": "Autonomous Agent Protocols & DevTools",
-    "vendor": "GitHub • Google • Anthropic • Amazon",
-    "episode_badge": "EP.51 • COPILOT FUSION EFFICIENCY STRIKE",
-    "completion_pct": 89,
-    "previously_on": "Google AI ปล่อย Mid-Conversation Instructions ให้ปรับแต่งทูลสดกลางบริบทแชต",
-    "latest_twist": "GitHub เปิดตัว Copilot Fusion ผงาดอันดับ 1 บน Coding Agent Index โดยลดต้นทุนเหลือเพียง 1 ใน 3 ผ่านระบบสลับโมเดลอัตโนมัติ",
-    "power_up_multiplier": "💰 1/3 Token Cost & Dynamic Reasoning Allocation",
-    "next_episode_rumor": "การเชื่อมโยง Coding Agents แบบ Heterogeneous Swarm ที่บริหารจัดการคลาวด์และแก้บิลด์พร้อมกัน",
+    "vendor": "GitHub • Microsoft • OpenAI",
+    "episode_badge": "EP.52 • TERMINAL-BENCH ENERGY EFFICIENCY",
+    "completion_pct": 92,
+    "previously_on": "GitHub Copilot Fusion ครองเบอร์ 1 Coding Agent ด้วยกลยุทธ์ Dynamic Model Routing ลดต้นทุนโทเคนเหลือ 1 ใน 3",
+    "latest_twist": "GitHub และ Microsoft AI for Good Lab เผย Copilot Fusion ประหยัดพลังงานลงถึง 41% ต่อความพยายามบน Terminal-Bench 4.1",
+    "power_up_multiplier": "🌱 41% Less Energy & Server-side Intelligent UI",
+    "next_episode_rumor": "การเปิดตัวมาตรฐาน Agent-to-Agent Swarm ที่วัดผล Carbon-Footprint แบบเรียลไทม์ใน CI/CD",
     "element_roster": [
       {
         "number": "37",
         "symbol": "Cf",
         "name": "Copilot Fusion",
-        "role_tag": "Multi-Model Router",
-        "multiplier_badge": "3x Cheaper / #1 Index",
-        "status": "NEW"
+        "role_tag": "Green Coding Router",
+        "multiplier_badge": "41% Energy Drop",
+        "status": "UNLOCKED"
       },
       {
-        "number": "38",
-        "symbol": "Gs",
-        "name": "gh secure",
-        "role_tag": "Repo Hardener",
-        "multiplier_badge": "2-Minute CLI Lock",
-        "status": "UNLOCKED"
+        "number": "39",
+        "symbol": "Iu",
+        "name": "Intelligent UI Runtime",
+        "role_tag": "Agent Native UI",
+        "multiplier_badge": "Platform-Native",
+        "status": "NEW"
       }
     ]
   },
   {
     "saga_id": "silicon-titan-war",
     "series_title": "Next-Gen AI Silicon War (NVIDIA • Apple • Intel)",
-    "vendor": "Silicon Titans",
-    "episode_badge": "EP.51 • AERODYNAMIC SILICON REVOLUTION",
-    "completion_pct": 86,
-    "previously_on": "สายข่าววงในเผย Apple ซุ่มพัฒนา App Store สำหรับ AI Agents เพื่อเสียบเข้ากับ Siri",
-    "latest_twist": "FIA ฉีกกฎเกณฑ์เดิม อนุญาตให้ทีม F1 ใช้ GPU และ Machine Learning ในการทดสอบ CFD แอโรไดนามิกส์ตั้งแต่ปี 2028 ภายใต้แคปพลังงาน 125 kW TDP",
-    "power_up_multiplier": "🏎️ 125kW TDP Cap & Neural CFD Simulation",
-    "next_episode_rumor": "NVIDIA และ AMD เตรียมเปิดตัวการ์ดเร่งความเร็วเฉพาะทางสำหรับ F1 CFD Cluster รองรับกฎใหม่ปี 2028",
+    "vendor": "Apple • Micron",
+    "episode_badge": "EP.52 • ONSHORE SILICON DOMINANCE",
+    "completion_pct": 88,
+    "previously_on": "FIA เปิดทางให้ค่าย F1 หันมาพึ่ง GPU และ ML คุมงานแอโรไดนามิกส์ 125 kW TDP",
+    "latest_twist": "Apple ประกาศเริ่มส่งมอบ Mac mini ล็อตแรกที่ประกอบใน Houston สหรัฐฯ พร้อมจับมือ Micron บุกเมมโมรีสัญชาติอเมริกัน",
+    "power_up_multiplier": "🇺🇸 Onshore Assembly & US-Made Memory",
+    "next_episode_rumor": "ชิปประมวลผล M5 รุ่นใหม่ที่จะบรรจุหน่วยความจำความเร็วสูงจาก Micron เพื่อรัน Local Agents ระดับ 70B พารามิเตอร์",
     "element_roster": [
       {
-        "number": "22",
-        "symbol": "Fg",
-        "name": "F1 GPU-CFD Protocol",
-        "role_tag": "Aero ML Engine",
-        "multiplier_badge": "125 kW Limit",
-        "status": "UNLOCKED"
+        "number": "24",
+        "symbol": "Mm",
+        "name": "Houston Mac mini",
+        "role_tag": "Onshore Compact Rig",
+        "multiplier_badge": "US Assembled",
+        "status": "NEW"
       },
       {
-        "number": "23",
-        "symbol": "Bp",
-        "name": "Boox Picco",
-        "role_tag": "Pocket E-Ink Rig",
-        "multiplier_badge": "Ultra Compact",
+        "number": "25",
+        "symbol": "Mu",
+        "name": "Micron US-Memory",
+        "role_tag": "High-Density RAM",
+        "multiplier_badge": "American Supply",
         "status": "NEW"
       }
     ]
