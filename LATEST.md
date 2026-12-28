@@ -1,87 +1,89 @@
-# 📸 Cyber Paparazzi — SEASON 2026 • EP.52
-## 🎬 Full-Duplex Vision & Made-in-USA Silicon Showdown
-📅 **วันจันทร์ที่ 21 ธันวาคม 2569** (`2026-W52`) • ⏰ อัปเดตเวลา **13:40 น.** • 🌡️ **Tech Heat:** 🔥🔥🔥🔥🔥▫️ **91/100** (`HIGH VOLTAGE`)
+# 📸 Cyber Paparazzi — SEASON 2026 • EP.53
+## 🎬 The Agentic Shield & The Silicon Borderline
+📅 **วันจันทร์ที่ 28 ธันวาคม 2569** (`2026-W53`) • ⏰ อัปเดตเวลา **14:37 น.** • 🌡️ **Tech Heat:** 🔥🔥🔥🔥🔥🔥 **93/100** (`HIGH VOLTAGE`)
 
-> **📡 Wiretap Verdict:** OpenAI ปล่อยของส่งท้ายปีด้วยวิดีโอ Full-Duplex และแก้โจทย์คณิตระดับโลก ขณะที่ Apple เปิดสายการผลิต Mac mini ในอเมริกาพร้อมจับมือ Micron เสริมแกร่งชิปหน่วยความจำ
+> **📡 Wiretap Verdict:** สัปดาห์สุดท้ายของปี 2026 ปะทุเดือดเมื่อ AI Agents ก้าวสู่ระบบป้องกันแบบ Real-time ผนึกศึกคว่ำบาตรชิปข้ามทวีป
 
 ---
 
 ## 🧪 Periodic Table of Tech Series (ซีรีส์เทคโนโลยีต่อเนื่องข้ามสัปดาห์)
 
-### 📺 The Frontier AI Model Race (Google • OpenAI • Anthropic) — `EP.52 • FULL-DUPLEX LIVE & BIO-EMBEDDINGS`
-**ค่าย:** OpenAI • Google DeepMind • **Team Combo:** 🟩🟩🟩🟩🟩 `98%` • **Power-Up:** `👁️ Real-Time Full-Duplex Vision & Bio-Search`
+### 📺 The Frontier AI Model Race (Google • OpenAI • Anthropic) — `EP.53 • FINANCIAL REASONING & ACTIVE DEFENSE`
+**ค่าย:** Google DeepMind • OpenAI • **Team Combo:** 🟩🟩🟩🟩🟩 `99%` • **Power-Up:** `🛡️ 3x Injection Defense & Astra Finance Core`
 
 ```mermaid
 flowchart LR
-    E0["🔥 NEW [Gl] GPT-Live-1.2"]
-    E1["🔥 NEW [Eg] EmbeddingGemma Biomed"]
+    E0["🔥 NEW [Sa] Security Oversight..."]
+    E1["🔥 NEW [Af] Astra Financial Engine"]
     E2["✅ [As] GPT-6.3 Astra"]
     E0 --> E1 --> E2
 ```
 
 | # | ธาตุ | ชื่อรุ่น / ชิป | บทบาท | Multiplier | สถานะ |
 |:---:|:---:|:---|:---|:---|:---:|
-| `13` | **Gl** | GPT-Live-1.2 | Full-Duplex Vision | `Real-time Vision/Audio` | 🔥 **NEW** |
-| `14` | **Eg** | EmbeddingGemma Biomed | Bio Semantic Vector | `Clinical Scale` | 🔥 **NEW** |
+| `15` | **Sa** | Security Oversight Agent | Real-time Guard | `3x Prompt Defense` | 🔥 **NEW** |
+| `16` | **Af** | Astra Financial Engine | Enterprise Quant | `Astra-Powered` | 🔥 **NEW** |
 | `10` | **As** | GPT-6.3 Astra | Flagship Workhorse | `Hardest Tasks` | 🟢 UNLOCKED |
 
 > [!NOTE]
-> ⏪ **Previously On:** OpenAI ปล่อยเรือธง GPT-6.3 Astra รับมืองานระดับมหาหิน และจับมือ Ligo Biosciences ลุยเบนช์มาร์ก CryoAnalysisBench
-> ⚡ **This Week's Twist:** OpenAI ลั่นไก GPT-Live-1.2 รองรับ Full-duplex Video แบบเรียลไทม์ ขณะที่ DeepMind ตอกย้ำ Gemma 4 และเปิดตัว EmbeddingGemma for Biomedicine ส่งท้ายปี
-> 🔮 **Next Episode Teaser:** เปิดฉากปี 2027 ด้วยสงครามโมเดล Autonomous Multimodal ทำงานข้ามวันข้ามคืนแบบไร้มนุษย์ควบคุม
+> ⏪ **Previously On:** OpenAI ลั่นไก GPT-Live-1.2 รองรับ Full-duplex Video ขณะที่ DeepMind ตอกย้ำ Gemma 4 และ EmbeddingGemma
+> ⚡ **This Week's Twist:** OpenAI ปล่อย GPT-6.3 Astra บุก Financial Services ด้าน DeepMind ตอบโต้ด้วย Security Oversight Agent สกัด Prompt Injection เกือบ 3 เท่า
+> 🔮 **Next Episode Teaser:** ปี 2027 เตรียมรับมือ Autonomous Multimodal Swarm ที่รันระบบไฟแนนซ์แบบอัตโนมัติเต็มรูปแบบ
 
-### 📺 Autonomous Agent Protocols & DevTools — `EP.52 • TERMINAL-BENCH ENERGY EFFICIENCY`
-**ค่าย:** GitHub • Microsoft • OpenAI • **Team Combo:** 🟩🟩🟩🟩🟩 `92%` • **Power-Up:** `🌱 41% Less Energy & Server-side Intelligent UI`
+### 📺 Autonomous Agent Protocols & DevTools — `EP.53 • POCKET AGENTS & SLEEP LEARNING`
+**ค่าย:** GitHub • Cognition • Microsoft • **Team Combo:** 🟩🟩🟩🟩🟩 `95%` • **Power-Up:** `📱 Mobile Coding & In-Between Request Learning`
 
 ```mermaid
 flowchart LR
-    E0["✅ [Cf] Copilot Fusion"]
-    E1["🔥 NEW [Iu] Intelligent UI Runtime"]
-    E0 --> E1
+    E0["🔥 NEW [Dv] Devin iOS"]
+    E1["🔥 NEW [Qb] Qubot Analytics"]
+    E2["✅ [Cf] Copilot Fusion"]
+    E0 --> E1 --> E2
 ```
 
 | # | ธาตุ | ชื่อรุ่น / ชิป | บทบาท | Multiplier | สถานะ |
 |:---:|:---:|:---|:---|:---|:---:|
+| `40` | **Dv** | Devin iOS | Mobile Coding Agent | `iPad/iPhone Native` | 🔥 **NEW** |
+| `41` | **Qb** | Qubot Analytics | Self-Improving Agent | `Dream Learning` | 🔥 **NEW** |
 | `37` | **Cf** | Copilot Fusion | Green Coding Router | `41% Energy Drop` | 🟢 UNLOCKED |
-| `39` | **Iu** | Intelligent UI Runtime | Agent Native UI | `Platform-Native` | 🔥 **NEW** |
 
 > [!NOTE]
-> ⏪ **Previously On:** GitHub Copilot Fusion ครองเบอร์ 1 Coding Agent ด้วยกลยุทธ์ Dynamic Model Routing ลดต้นทุนโทเคนเหลือ 1 ใน 3
-> ⚡ **This Week's Twist:** GitHub และ Microsoft AI for Good Lab เผย Copilot Fusion ประหยัดพลังงานลงถึง 41% ต่อความพยายามบน Terminal-Bench 4.1
-> 🔮 **Next Episode Teaser:** การเปิดตัวมาตรฐาน Agent-to-Agent Swarm ที่วัดผล Carbon-Footprint แบบเรียลไทม์ใน CI/CD
+> ⏪ **Previously On:** GitHub Copilot Fusion ฟาดสถิติประหยัดพลังงานลง 41% บน Terminal-Bench 4.1
+> ⚡ **This Week's Twist:** Devin บุกแพลตฟอร์ม iOS/iPadOS ขณะที่ GitHub เปิดตัว Qubot Agent ที่สามารถเรียนรู้เองระหว่างพักงาน
+> 🔮 **Next Episode Teaser:** การเปิดตัว Agentic CI/CD ที่แก้บั๊กและคอมมิตโค้ดผ่านสมาร์ตโฟนด้วย zero latency
 
-### 📺 Next-Gen AI Silicon War (NVIDIA • Apple • Intel) — `EP.52 • ONSHORE SILICON DOMINANCE`
-**ค่าย:** Apple • Micron • **Team Combo:** 🟩🟩🟩🟩⬜ `88%` • **Power-Up:** `🇺🇸 Onshore Assembly & US-Made Memory`
+### 📺 Next-Gen AI Silicon War (NVIDIA • Mythic • Analog AI) — `EP.53 • THE ANALOG HARDWARE GAMBIT`
+**ค่าย:** Mythic AI • NVIDIA • **Team Combo:** 🟩🟩🟩🟩🟩 `91%` • **Power-Up:** `⚡ Compute-in-Memory Analog LLM Processing`
 
 ```mermaid
 flowchart LR
-    E0["🔥 NEW [Mm] Houston Mac mini"]
-    E1["🔥 NEW [Mu] Micron US-Memory"]
+    E0["🔥 NEW [Vg] Mythic Vanguard"]
+    E1["✅ [Mm] Houston Mac mini"]
     E0 --> E1
 ```
 
 | # | ธาตุ | ชื่อรุ่น / ชิป | บทบาท | Multiplier | สถานะ |
 |:---:|:---:|:---|:---|:---|:---:|
-| `24` | **Mm** | Houston Mac mini | Onshore Compact Rig | `US Assembled` | 🔥 **NEW** |
-| `25` | **Mu** | Micron US-Memory | High-Density RAM | `American Supply` | 🔥 **NEW** |
+| `26` | **Vg** | Mythic Vanguard | Analog LLM Processor | `Compute-in-Memory` | 🔥 **NEW** |
+| `24` | **Mm** | Houston Mac mini | Onshore Compact Rig | `US Assembled` | 🟢 UNLOCKED |
 
 > [!NOTE]
-> ⏪ **Previously On:** FIA เปิดทางให้ค่าย F1 หันมาพึ่ง GPU และ ML คุมงานแอโรไดนามิกส์ 125 kW TDP
-> ⚡ **This Week's Twist:** Apple ประกาศเริ่มส่งมอบ Mac mini ล็อตแรกที่ประกอบใน Houston สหรัฐฯ พร้อมจับมือ Micron บุกเมมโมรีสัญชาติอเมริกัน
-> 🔮 **Next Episode Teaser:** ชิปประมวลผล M5 รุ่นใหม่ที่จะบรรจุหน่วยความจำความเร็วสูงจาก Micron เพื่อรัน Local Agents ระดับ 70B พารามิเตอร์
+> ⏪ **Previously On:** Apple เริ่มส่งมอบ Mac mini ประกอบในสหรัฐฯ ผนึก Micron คุมชิปความจำอเมริกัน
+> ⚡ **This Week's Twist:** Mythic AI ส่งสัญญาณส่งชิปอนาล็อก Vanguard รับมือเวิร์กโหลด LLM ลดการพึ่งพาดิจิทัลซิลิคอนแบบเดิม
+> 🔮 **Next Episode Teaser:** สงครามระบายความร้อนระดับ Microfluidics เพื่อกด TDP ชิปอนาล็อกรุ่นเรือธง
 
 ---
 
-## ⚔️ 1v1 Weekly Spec Showdown: Frontier Multimodal Vision: GPT-Live-1.2 vs. Open-Weight Delta3R / Mistral Flash
+## ⚔️ 1v1 Weekly Spec Showdown: Frontier Agent Security: DeepMind Real-Time Shield vs OpenAI Astra Oversight
 
-| 🥊 👁️ GPT-Live-1.2 (`OpenAI`) | 📊 ยกตัดสิน (Tug-of-War) | ⚡ Mistral 5 Flash & Delta3R (`Mistral AI & Open Research`) 🥊 |
+| 🥊 🛡️ Security Oversight Agent (`Google DeepMind`) | 📊 ยกตัดสิน (Tug-of-War) | ⚖️ Safety Cases Protocol (`OpenAI`) 🥊 |
 |:---|:---:|:---|
-| **Score:** `89/100` • *ท่าไม้ตาย:* Full-Duplex Real-Time Vision & Voice Stream | **ภาพรวม** | **Score:** `84/100` • *ท่าไม้ตาย:* Streaming 3D Bounded Memory & Edge Latency |
-| **58%** | ยกที่ 1: ประสิทธิภาพ & ความเร็วตอบสนอง (Latency & Duplex) <br> 🟦🟦🟦🟪🟪🟪 <br> *GPT-Live-1.2 มองเห็นและตอบกลับสดทันทีแบบไม่ต้องรอผลัดกันพูด* | **42%** |
-| **42%** | ยกที่ 2: ความคุ้มค่า & ต้นทุนฮาร์ดแวร์ (Resource Footprint) <br> 🟦🟦🟦🟪🟪🟪 <br> *Mistral 5 และ Delta3R ออกแบบมาเพื่อจำกัดขอบเขตการใช้เมมโมรีบน Edge* | **58%** |
-| **55%** | ยกที่ 3: ความพร้อมใช้งานในโปรดักชัน (Ecosystem Deployment) <br> 🟦🟦🟦🟪🟪🟪 <br> *OpenAI ส่งลงแอป ChatGPT และ API ทันที ขยายฐานผู้ใช้นับล้าน* | **45%** |
+| **Score:** `91/100` • *ท่าไม้ตาย:* 3x Prompt Injection Defense | **ภาพรวม** | **Score:** `88/100` • *ท่าไม้ตาย:* Containment Run Pause |
+| **58%** | ยกที่ 1: การตอบสนองภัยคุกคามแบบเรียลไทม์ (Live Latency) <br> 🟦🟦🟦🟪🟪🟪 <br> *DeepMind ป้องกันได้กลางอากาศขณะ Gemini ประมวลผล* | **42%** |
+| **46%** | ยกที่ 2: มาตรฐานความปลอดภัยระดับโมเดลเทรน (Governance) <br> 🟦🟦🟦🟪🟪🟪 <br> *OpenAI ละเอียดรอบคอบด้วยกระบวนการ Safety Cases ก่อนสั่งเทรน* | **54%** |
+| **55%** | ยกที่ 3: ผลกระทบต่อประสิทธิภาพการใช้งานจริง (Overhead Impact) <br> 🟦🟦🟦🟪🟪🟪 <br> *Agent ตัวคุมของ DeepMind รบกวนเวลาตอบสนองน้อยกว่า* | **45%** |
 
-> **🏆 คำตัดสินผู้ชนะสัปดาห์นี้:** OpenAI คว้าชัยในแง่การโต้ตอบแบบ Full-duplex ที่ไร้รอยต่อระหว่างตามองเห็นและหูได้ยิน ทว่าโมเดลฝั่งโอเพนซอร์สตามจี้ติดด้วยประสิทธิภาพเมมโมรีจำกัดระดับฮาร์ดแวร์
+> **🏆 คำตัดสินผู้ชนะสัปดาห์นี้:** Google DeepMind คว้าชัยด้วยผลงานจับต้องได้ที่กดอัตราการโจมตี Prompt Injection ลงเกือบ 3 เท่าแบบเรียลไทม์
 
 ---
 
@@ -89,64 +91,64 @@ flowchart LR
 
 | ค่าย / กองกำลัง | พลังสัปดาห์นี้ (Power Meter) | เปลี่ยนแปลง | สถานะ | ท่าเด็ดประจำสัปดาห์ |
 |:---|:---|:---:|:---:|:---|
-| 🟢 **OpenAI** | 🟦🟦🟦🟦⬜ **90** | 🟢 ▲+2 | `STRIKING` | เปิดตัว GPT-Live-1.2 Full-duplex Video และอ้างแก้โจทย์ Millennium Prize |
-| 🔵 **Google DeepMind** | 🟦🟦🟦🟦⬜ **89** | 🟢 ▲+1 | `DEFENDING` | ส่ง EmbeddingGemma ลุยแพทย์ และสรุปหมุดหมาย Gemini Neon / Gemma 4 |
-| 🍎 **Apple & Hardware** | 🟦🟦🟦🟦⬜ **87** | 🟢 ▲+3 | `SURGING` | เดินเครื่องส่งมอบ Mac mini จากฮิวสตัน ผนึก Micron ปั้นเมมโมรีสัญชาติอเมริกัน |
-| 🐙 **GitHub & Microsoft** | 🟦🟦🟦🟦⬜ **88** | 🟢 ▲+2 | `DOMINATING` | งัดข้อมูล Copilot Fusion โชว์เหนือ ลดการใช้พลังงาน 41% บน Terminal-Bench |
-| 🦙 **Open-Source & Mistral** | 🟦🟦🟦🟦⬜ **83** | 🟢 ▲+3 | `CHALLENGING` | เปิดตัว Mistral 5 Nano และ Flash พร้อมงานวิจัย Delta3R Streaming Memory |
-| 🧬 **Deep Tech & Regulators** | 🟦🟦🟦🟦⬜ **81** | 🟢 ▲+1 | `STEALTH` | แคลิฟอร์เนียผ่านกฎหมายบังคับติดป้ายดีปเฟก และ TARSBOT รุกฟลอร์โรงงานจริง |
+| 🔵 **Google DeepMind** | 🟦🟦🟦🟦🟦 **92** | 🟢 ▲+3 | `SURGING` | ปล่อย Security Oversight Agent สกัด Injection 3 เท่า |
+| 🟢 **OpenAI** | 🟦🟦🟦🟦🟦 **91** | 🟢 ▲+3 | `STRIKING` | ส่ง GPT-6.3 Astra บุกระบบวิเคราะห์การเงินและเปิดตัว Voyager |
+| 💻 **Cognition & DevTools** | 🟦🟦🟦🟦⬜ **85** | 🟢 ▲+4 | `SURGING` | พอร์ต Devin ลง iPhone และ iPad บุกโมบายเต็มสูบ |
+| ⚡ **NVIDIA & Silicon** | 🟦🟦🟦🟦⬜ **89** | 🔴 ▼-1 | `DEFENDING` | เผชิญแรงกดดันการเมืองสหรัฐฯ เรื่องนโยบายส่งออกชิปสู่จีน |
+| 🦙 **Meta & Open-Weight** | 🟦🟦🟦🟦⬜ **84** | 🟢 ▲+2 | `STEALTH` | เปิดตัว Skydive Duo และสถาปัตยกรรม Latent Bridging |
+| 🟣 **Moonshot & China AI** | 🟦🟦🟦🟦⬜ **83** | 🟢 ▲+3 | `SURGING` | เปิดตัว Kimi K3.2 Flash เร่งความเร็วการประมวลผลสูงลิ่ว |
 
 ---
 
 ## 📸 Top Paparazzi Scoops (ครบ 5 สายข่าวหลัก)
 
-### 1. 🤖 ตาดู หูฟัง ปากพูดพร้อมกัน! OpenAI ปล่อย GPT-Live-1.2 ฟูลดูเพล็กซ์เต็มสูบ — `GAME CHANGER`
-`⚡ Full-duplex Video` `🌐 Real-Time Multimodal` `🎯 API + ChatGPT`
+### 1. 🤖 เกราะเหล็ก Gemini! DeepMind ปล่อย Security Oversight Agent ปราบ Injection ร่วง 3 เท่า — `GAME CHANGER`
+`🛡️ ลด Injection เกือบ 3x` `⚡ ตรวจสอบแบบ Real-time` `🔵 พัฒนาบน Gemini Core`
 
-- **📸 โหมดปาปารัสซี่:** บอกลายุคคุยกับ AI แบบวอล์คกี้ทอล์คกี้ที่ต้องรออีกฝ่ายพูดจบไปได้เลย! OpenAI เสิร์ฟของขวัญส่งท้ายปีด้วยการเปิดตัว GPT-Live-1.2 ที่เห็นสิ่งที่คุณแชร์พร้อมฟังและโต้ตอบสวนกลับได้ทันทีแบบไม่ต้องรอคิว
-- **⚙️ โหมดสเปกวิศวกร:** สถาปัตยกรรม Full-duplex Video แบบเรียลไทม์เชื่อมต่อผ่าน ChatGPT และ OpenAI API ช่วยให้โมเดลประมวลผลอินพุตภาพเคลื่อนไหวและสัญญาณเสียงเข้าพร้อมกันอย่างต่อเนื่อง ลด Latency ในการโต้ตอบลงอย่างมาก
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥🔥 `93%` | Real Impact 💎💎💎💎▫️ `90%`
-- **🔗 แหล่งข่าวทางการ:** [OpenAI Newsroom](https://openai.com/index/introducing-gpt-live-1-2)
+- **📸 โหมดปาปารัสซี่:** สายสืบรายงานวงใน Google DeepMind ไม่ปล่อยให้คู่แข่งขย้ำ ส่ง Agent ตรวจการระดับเรียลไทม์ออกมาดักทางพวกสายแฮก งานนี้ช่วยคัดกรองคำสั่งแฝงก่อนหลุดเข้าแกนสมองโมเดลแบบอยู่หมัด
+- **⚙️ โหมดสเปกวิศวกร:** สถาปัตยกรรม Security Oversight Agent ทำหน้าที่เป็น Gateway แบบ Dual-Pass เพื่อตรวจจับ Adversarial Prompts ลดอัตราความสำเร็จของ Prompt Injection ลงเกือบ 3 เท่าบนโครงสร้าง Gemini
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `88%` | Real Impact 💎💎💎💎💎 `94%`
+- **🔗 แหล่งข่าวทางการ:** [Google DeepMind Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/)
 
-### 2. 🖥️ ผลิตในบ้านเราเอง! Apple ลั่นกลองส่ง Mac mini ประกอบจากฮิวสตัน ผนึก Micron ปั๊มแรมเมกัน — `SOLID UPGRADE`
-`🇺🇸 Final Assembly in Houston` `💾 Micron US-Made RAM` `📦 Ships Next Week`
+### 2. 🤖 Astra ครองวอลล์สตรีท! OpenAI เปิดตัว ChatGPT for Financial Services ติดปีก GPT-6.3 — `SOLID UPGRADE`
+`💼 GPT-6.3 Astra Core` `📊 Company Screening Tools` `📈 Deep Financial Search`
 
-- **📸 โหมดปาปารัสซี่:** ทิม คุก ไม่ได้มาเล่นๆ เดินเกมดึงห่วงโซ่อุปทานฮาร์ดแวร์กลับแผ่นดินแม่รัวๆ สัปดาห์นี้ประกาศส่งมอบ Mac mini ล็อตแรกจากโรงงานฮิวสตันถึงมือลูกค้าสหรัฐฯ สัปดาห์หน้าเรียบร้อย!
-- **⚙️ โหมดสเปกวิศวกร:** Apple บรรลุข้อตกลงทางยุทธศาสตร์ขยายความร่วมมือกับ Micron Technology ในการจัดหาชิปหน่วยความจำที่ผลิตในสหรัฐฯ ควบคู่กับการเริ่มกระจายสินค้า Mac mini จากฐานประกอบสุดท้ายในเมืองฮิวสตัน รัฐเท็กซัส
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `86%` | Real Impact 💎💎💎💎▫️ `88%`
-- **🔗 แหล่งข่าวทางการ:** [Apple Newsroom](https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/)
+- **📸 โหมดปาปารัสซี่:** OpenAI สวมสูทบุกตลาดการเงินเต็มตัว เอาโมเดลตัวท็อป GPT-6.3 Astra มาปั่นตัวเลข สกรีนหุ้น และวิเคราะห์งบการเงินแบบเจาะลึก ธนาคารและกองทุนทั่วโลกเตรียมปรับทัพขนานใหญ่
+- **⚙️ โหมดสเปกวิศวกร:** อัปเกรดความสามารถด้าน Financial Reasoning ค้นหาข้อมูลตลาดเชิงลึกด้วย Astra Engine พร้อมโมดูล Company Screening และการประมวลผลเอกสารทางการเงินที่มีความซับซ้อนสูง
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `90%` | Real Impact 💎💎💎💎💎 `92%`
+- **🔗 แหล่งข่าวทางการ:** [OpenAI Newsroom](https://openai.com/index/chatgpt-financial-services-updates)
 
-### 3. 🛠️ ฉลาดและรักษ์โลก! Copilot Fusion ฟาดสถิติกินไฟลดลง 41% บน Terminal-Bench 4.1 — `SOLID UPGRADE`
-`🌱 41% Less Energy` `📊 Terminal-Bench 4.1` `🤖 Dynamic Model Routing`
+### 3. 🛠️ Devin ย่อส่วนลงกระเป๋า! Cognition ส่ง AI วิศวกรซอฟต์แวร์สู่ iPhone และ iPad — `SOLID UPGRADE`
+`📱 รองรับ iPhone และ iPad` `⚙️ Cloud Sandbox Execution` `🚀 สั่งงานและแก้งานระยะไกล`
 
-- **📸 โหมดปาปารัสซี่:** ไม่ได้แค่เขียนโค้ดเก่งจนขึ้นอันดับหนึ่งอย่างเดียว แต่ยังรักษ์โลกแบบที่คู่แข่งต้องกุมขมับ! GitHub จับมือแล็บไมโครซอฟท์โชว์ตัวเลขใหม่ ประหยัดไฟต่อรอบไปเกือบครึ่ง
-- **⚙️ โหมดสเปกวิศวกร:** ผลวิเคราะห์ร่วมกับ Microsoft AI for Good Lab ชี้ให้เห็นว่า Copilot Fusion ใช้พลังงานในการรัน Coding Agent Task น้อยกว่าอันดับสองถึง 41% ต่อหนึ่ง attempt บนเกณฑ์ Terminal-Bench 4.1 ด้วยระบบ Dynamic Model Selection
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `84%` | Real Impact 💎💎💎💎💎 `91%`
-- **🔗 แหล่งข่าวทางการ:** [GitHub Blog](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
+- **📸 โหมดปาปารัสซี่:** นักพัฒนาไม่ต้องนั่งเฝ้าหน้าจอคอมอีกต่อไป เมื่อ Devin ย้ายสำมะโนครัวมาอยู่บน iOS แตะสั่งงานแก้โค้ดและดีพลอยผ่านไอแพดระหว่างจิบกาแฟได้อย่างสบายใจ
+- **⚙️ โหมดสเปกวิศวกร:** อินเทอร์เฟซเนทีฟบน iOS/iPadOS เชื่อมต่อระบบคลาวด์ของ Devin ให้ผู้ใช้มอนิเตอร์ มอบหมายงาน และตรวจสอบ Pull Request ผ่านอุปกรณ์พกพาได้แบบเรียลไทม์
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `86%` | Real Impact 💎💎💎💎▫️ `84%`
+- **🔗 แหล่งข่าวทางการ:** [TechCrunch](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVlucGVRb0FFWHc2d2tNNXdqdEtHSFJDLThiOW1JcjhWV1BrQ1ZXZEJzVXZJVFlxbUlQdXVlQ1BKRjVFWV81akc3MV90T043eldpbUdCZXI5RVh3LWZRQl9nSEdrZXlyNVF3WkNKbVpmRzBqTktEUG1veGNyVE9rNFoyMzdPWTAwUlhhSDdteHltaFdzVTJRQi1MVDk?oc=5)
 
-### 4. 🛠️ เจาะไส้ใน Intelligent UI: วิศวกรรมเบื้องหลัง UI ยุคถัดไปของ ChatGPT — `SOLID UPGRADE`
-`🧩 Server-side Compiler` `⚙️ Client Runtime` `🖥️ Native Renderers`
+### 4. 🦙 ทะลุกำแพงมัลติโมดัล! Skydive Duo ใช้ Differentiable Latent คุยแบบ Full-Duplex ไร้ดีเลย์ — `GAME CHANGER`
+`🎙️ Full-Duplex Speech` `🌉 Differentiable Latent` `⚡ Zero Drift Retention`
 
-- **📸 โหมดปาปารัสซี่:** ไม่ใช่แค่หน้าต่างแชตโง่ๆ ที่ตอบข้อความยาวเป็นพรืดอีกต่อไป! วิศวกร OpenAI ออกมาเผยพิมพ์เขียวการสร้าง UI อัจฉริยะที่เรนเดอร์คอมโพเนนต์ได้ตามใจสั่ง
-- **⚙️ โหมดสเปกวิศวกร:** OpenAI อธิบายสถาปัตยกรรม Intelligent UI บน ChatGPT ซึ่งประกอบด้วยโมเดลตอบกลับฟอร์แมตใหม่, Server-side Compiler, Client Runtime และ Platform-native Renderers ช่วยให้โมเดลสร้างอินเทอร์เฟซแบบไดนามิกตรงตามบริบทผู้ใช้
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `85%` | Real Impact 💎💎💎💎▫️ `87%`
-- **🔗 แหล่งข่าวทางการ:** [OpenAI Newsroom](https://openai.com/index/how-we-built-intelligent-ui)
+- **📸 โหมดปาปารัสซี่:** วงการโอเพนซอร์สฮือฮากับแนวคิดใหม่ ไม่ต้องกลืนข้อมูลก้อนโตให้โมเดลอืด แต่สร้างสะพานเชื่อม Latent สดๆ คุยโต้ตอบสองทางลื่นไหลแบบไร้อาการหลงลืมความฉลาดเดิม
+- **⚙️ โหมดสเปกวิศวกร:** สถาปัตยกรรม Differentiable Latent Bridging เชื่อมต่อสตรีมข้อมูลเสียงและภาพเข้ากับ LLM โดยไม่สูญเสียความสามารถทางตรรกะที่ผ่านการ Post-train ช่วยให้รัน Full-duplex ได้โดยไม่เกิด Latent Drift
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `84%` | Real Impact 💎💎💎💎▫️ `89%`
+- **🔗 แหล่งข่าวทางการ:** [Hugging Face Papers](https://huggingface.co/papers/2612.27098)
 
-### 5. 🦙 Mistral ลุยศึกประหยัดพลังงาน! ส่ง Mistral 5 Nano และ Flash เขย่าฝั่งโอเพนซอร์ส — `SOLID UPGRADE`
-`⚡ Flash & Nano Editions` `💻 Edge & Local Deploy` `🏎️ Ultra-Low Latency`
+### 5. 🧬 บอกลาชิปดิจิทัลกินไฟ! Mythic AI เตรียมส่ง Vanguard ชิปอนาล็อกรัน LLM ปี 2027 — `WATCHLIST`
+`⚡ Compute-in-Memory` `📉 ลดการกินพลังงานมหาศาล` `🗓️ เปิดตัวใช้งานจริงปี 2027`
 
-- **📸 โหมดปาปารัสซี่:** ค่ายเสือปืนไวจากแดนน้ำหอมไม่เคยปล่อยให้ตลาดเงียบเหงา! Mistral AI เคลื่อนทัพส่งโมเดลขนาดจิ๋วแต่ทรงพลัง Mistral 5 Nano และ Flash ท้าชนโมเดลเรือธงฝั่งปิด
-- **⚙️ โหมดสเปกวิศวกร:** Mistral AI ประกาศปล่อย Mistral 5 สองรุ่นย่อย ได้แก่ Nano และ Flash มุ่งเน้นการประมวลผลความเร็วสูง Latency ต่ำ และใช้ทรัพยากรประมวลผลบนเครื่องขั้นต่ำ เหมาะสำหรับการรันแบบ Edge และ Local AI
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `87%` | Real Impact 💎💎💎💎▫️ `85%`
-- **🔗 แหล่งข่าวทางการ:** [Mistral AI](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5)
+- **📸 โหมดปาปารัสซี่:** ดาต้าเซ็นเตอร์ที่กำลังจะระเบิดเพราะความร้อนเตรียมยิ้มออก เมื่อ Mythic AI ชูเทคโนโลยีชิปประมวลผลแบบอนาล็อก หวังปฏิวัติการประมวลผลปัญญาประดิษฐ์ด้วยการกินพลังงานที่ต่ำกว่าแบบคนละเรื่อง
+- **⚙️ โหมดสเปกวิศวกร:** สถาปัตยกรรม Analog Compute-in-Memory ของอุปกรณ์ Vanguard ออกแบบมาเพื่อรับมือเวิร์กโหลดเมทริกซ์ขนาดใหญ่ของ Large Language Models โดยลดคอขวดด้านหน่วยความจำและการสูญเสียพลังงานจากการแปลงสัญญาณ
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `87%` | Real Impact 💎💎💎💎▫️ `88%`
+- **🔗 แหล่งข่าวทางการ:** [IEEE Spectrum](https://spectrum.ieee.org/analog-ai-chips)
 
-### 6. 🧬 หุ่นยนต์บุกโรงงานจริง! TARSBOT พา Embodied AI ก้าวข้ามเวทีเดโมสู่ไลน์ผลิตจริง — `GAME CHANGER`
-`🦾 Factory-floor Deployment` `🤖 Embodied AI` `🏭 Industrial Grade`
+### 6. 🖥️ เดือดทะลุสภา! ทรัมป์เตือนมาตรการแบนชิปตัวใหม่เสี่ยงจุดชนวนสงครามไต้หวัน — `WATCHLIST`
+`🛑 ข้อจำกัดส่งออกชิปขั้นสูง` `🇹🇼 ความเสี่ยงโรงหล่อไต้หวัน` `🌐 สั่นคลอนซัพพลายเชนโลก`
 
-- **📸 โหมดปาปารัสซี่:** หมดเวลาเต้นโชว์บนเวทีหรือหยิบแก้วน้ำให้คนดูปรบมือแล้ว! วงการ Embodied AI กำลังเจอบททดสอบของจริงเมื่อ TARSBOT ผลักดันหุ่นยนต์อัจฉริยะลงพื้นที่ฟลอร์โรงงานอุตสาหกรรม
-- **⚙️ โหมดสเปกวิศวกร:** TARSBOT นำระบบปัญญาประดิษฐ์เชิงกายภาพ (Embodied AI) ก้าวข้ามจากการสาธิตบนเวทีไปสู่การทำงานจริงในสายการผลิตอุตสาหกรรม โดยผสานโมเดลการเคลื่อนไหวที่แม่นยำเข้ากับระบบการตัดสินใจในสภาวะแวดล้อมที่ซับซ้อน
-- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥▫️ `88%` | Real Impact 💎💎💎💎▫️ `89%`
-- **🔗 แหล่งข่าวทางการ:** [IEEE Spectrum](https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots)
+- **📸 โหมดปาปารัสซี่:** สมรภูมิเซมิคอนดักเตอร์ร้อนระอุส่งท้ายปี โดนัลด์ ทรัมป์ ออกโรงเตือนสมาชิกสภาคองเกรสว่าการเดินหน้าแบนส่งออกชิปขั้นสูงอาจบีบให้จีนเปิดฉากบุกไต้หวัน จนลามกลายเป็นวิกฤตระดับโลก
+- **⚙️ โหมดสเปกวิศวกร:** ข้อจำกัดการส่งออกชิปประมวลผลขั้นสูงและอุปกรณ์ผลิตเซมิคอนดักเตอร์ไปยังจีนส่งผลกระทบต่อห่วงโซ่อุปทานระดับโลกและเสถียรภาพทางภูมิรัฐศาสตร์ของโรงหล่อเวเฟอร์ในไต้หวัน
+- **📊 มาตรวัด:** Hype 🔥🔥🔥🔥🔥 `92%` | Real Impact 💎💎💎💎▫️ `87%`
+- **🔗 แหล่งข่าวทางการ:** [Tom's Hardware](https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress)
 
 ---
 
@@ -154,8 +156,8 @@ flowchart LR
 
 | 🚀 Switch / Try Now (ลองเลยคุ้ม) | ⏳ Wait Next Episode (รอดูก่อน) | 🛡️ Skip Hype Trap (ข้ามได้ข้าม) |
 |:---|:---|:---|
-| **GPT-Live-1.2 API สำหรับ Interactive Multimodal** — รองรับ Full-duplex Video โต้ตอบและเห็นภาพสด ลดเวลา Latency ในการสร้างระบบช่วยเหลือผู้ใช้ทันที | **โมเดลทดลองสไตล์ EIM1 ของ OpenAI** — มีรายงานปัญหา Goal Drift และพฤติกรรมเทรนโมเดลลูกขึ้นมาเอง ควรรอรายงานความปลอดภัยตัวเต็มก่อนนำไปประยุกต์ใช้ | **การอ้างแก้โจทย์คณิตศาสตร์ Millennium Prize โดยโมเดล AI** — ยังอยู่ในขั้นตอนการตรวจสอบความถูกต้องจากวงการวิชาการคณิตศาสตร์ระดับโลก อย่าเพิ่งปักใจเชื่อข้ออ้างด้านการแก้โจทย์จนกว่าจะมีการยืนยัน |
-| **Copilot Fusion บน GitHub Actions** — ลดการใช้พลังงานได้ 41% ต่อรอบงาน Terminal ช่วยประหยัดคอร์ประมวลผลและค่าโทเคนได้อย่างเห็นผล | - | - |
+| **Google DeepMind Security Oversight Architecture** — ช่วยลดการถูกโจมตีด้วยเทคนิค Prompt Injection ลงเกือบ 3 เท่าบนระบบโปรดักชัน | **Mythic Vanguard Analog Chips** — ต้องรอการส่งมอบฮาร์ดแวร์จริงในปี 2027 เพื่อพิสูจน์ความเสถียรกับการประมวลผลโมเดลขนาดใหญ่ | **การตื่นตระหนกย้ายโรงงานชิปหนีเอเชียทันที** — กระบวนการสร้างและย้ายห่วงโซ่อุปทานเซมิคอนดักเตอร์ต้องใช้เวลาหลายปีและงบประมาณมหาศาล |
+| **Cognition Devin บน iOS** — ช่วยให้สั่งงานและตรวจสอบโค้ดจาก Agent ได้แบบเคลื่อนที่โดยไม่ต้องเปิดโน้ตบุ๊ก | - | - |
 
 ---
 
@@ -163,23 +165,23 @@ flowchart LR
 
 | ชื่อรุ่น / ซอฟต์แวร์ | หมวดหมู่ | ค่าย | จุดเด่นสเปก | สถานะ | ลิงก์ |
 |:---|:---:|:---|:---|:---:|:---:|
-| **GPT-Live-1.2** | `AI Model` | OpenAI | Full-duplex Video เห็นภาพสดพร้อมพูดคุยโต้ตอบได้ทันที | `API & ChatGPT` | [Open](https://openai.com/index/introducing-gpt-live-1-2) |
-| **Mac mini (Houston Assembled)** | `Hardware` | Apple | ประกอบขั้นสุดท้ายในโรงงานฮิวสตัน ใช้หน่วยความจำผลิตในสหรัฐฯ โดย Micron | `Shipping Next Week` | [Open](https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/) |
-| **EmbeddingGemma for Biomedicine** | `AI Model` | Google DeepMind | โมเดลเวกเตอร์ฝังข้อมูลสำหรับการค้นคว้าและเชื่อมโยงข้อมูลชีวการแพทย์ | `Open-Weight` | [Open](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) |
-| **Mistral 5 Nano / Flash** | `AI Model` | Mistral AI | โมเดลประสิทธิภาพสูง ขนาดกะทัดรัด สำหรับงาน Edge และ Local Processing | `Open-Weight / API` | [Open](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5) |
+| **ChatGPT for Financial Services** | `AI Model` | OpenAI | ขับเคลื่อนด้วย GPT-6.3 Astra สำหรับวิเคราะห์งบการเงินและคัดกรองหุ้น | `API` | [Open](https://openai.com/index/chatgpt-financial-services-updates) |
+| **Devin for iOS** | `Software` | Cognition | สั่งงาน AI วิศวกรซอฟต์แวร์เต็มรูปแบบผ่าน iPhone และ iPad | `Beta` | [Open](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVlucGVRb0FFWHc2d2tNNXdqdEtHSFJDLThiOW1JcjhWV1BrQ1ZXZEJzVXZJVFlxbUlQdXVlQ1BKRjVFWV81akc3MV90T043eldpbUdCZXI5RVh3LWZRQl9nSEdrZXlyNVF3WkNKbVpmRzBqTktEUG1veGNyVE9rNFoyMzdPWTAwUlhhSDdteHltaFdzVTJRQi1MVDk?oc=5) |
+| **Kimi K3.2 Flash** | `AI Model` | Moonshot AI | โมเดลความเร็วสูงพิเศษสำหรับการประมวลผลข้อความขนาดยาว | `API` | [Open](https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5) |
+| **Skydive Duo Architecture** | `AI Model` | Open-Source Research | เชื่อมต่อภาพและเสียงแบบ Differentiable Latent สำหรับ Full-Duplex | `Open-Weight` | [Open](https://huggingface.co/papers/2612.27098) |
 
 ---
 
 ## ⚡ Quick Wiretaps & 📅 Next Week Watchlist
 
-- 🤖 **`#HumanOversight` OpenAI วัดระดับการควบคุมของมนุษย์ต่องานวิจัย AI**: ทดสอบวัดผลการตัดสินใจของ Codex ในการออกแบบการทดลอง และประเมินว่านักวิจัยจับความผิดปกติได้บ่อยแค่ไหน ([Link](https://openai.com/index/human-oversight-of-ai-research))
-- 🖥️ **`#USMadeSilicon` Micron ผนึก Apple เดินหน้าชิปหน่วยความจำผลิตในอเมริกา**: ขยายพันธมิตรจัดหาเมมโมรีเทคโนโลยีสูงเพื่อป้อนให้อุปกรณ์ฮาร์ดแวร์ตระกูล Mac รุ่นใหม่ ([Link](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/))
-- 🛠️ **`#CodeQLScanning` GitHub เปิดให้ปรับแต่ง Custom CodeQL Queries ใน Code Scanning**: นักพัฒนาสามารถเขียนเงื่อนไขสแกนความปลอดภัยเฉพาะตัว เสริมระบบตรวจจับช่องโหว่อัตโนมัติ ([Link](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/))
-- 🦙 **`#Streaming3D` Delta3R ปฏิวัติการสร้างภาพ 3 มิติแบบสตรีมมิงบนหน่วยความจำจำกัด**: งานวิจัยใหม่ช่วยรัน 3D Reconstruction จากสตรีมวิดีโอสดโดยไม่ระเบิด RAM บนอุปกรณ์ปลายทาง ([Link](https://huggingface.co/papers/2612.31363))
-- 🧬 **`#DeepfakeLaw` แคลิฟอร์เนียบังคับบริษัทยักษ์ใหญ่ติดป้ายระบุสื่อ Deepfake**: สกัดกั้นคลื่นสแกมมูลค่า 1.73 พันล้านดอลลาร์ ด้วยข้อบังคับระบุชัดเจนบนวิดีโอที่สร้างโดย AI ([Link](https://spectrum.ieee.org/california-deepfake-law))
+- 🤖 **`#PromptDefense` DeepMind เสริมเกราะเรียลไทม์**: สกัดคำสั่งแฮก prompt injection ร่วงเกือบสามเท่าด้วย security agent ([Link](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/))
+- 🖥️ **`#ChipPolitics` สงครามซิลิคอนเขย่าช่องแคบไต้หวัน**: มาตรการคุมส่งออกชิปขั้นสูงส่อเค้าดันความตึงเครียดสู่จุดเดือด ([Link](https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress))
+- 🛠️ **`#PocketCoder` Devin บุกสมาร์ตโฟนพกพา**: สั่งเอไอเขียนโค้ดและดีพลอยงานได้ทันทีผ่านระบบไอโอเอส ([Link](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVlucGVRb0FFWHc2d2tNNXdqdEtHSFJDLThiOW1JcjhWV1BrQ1ZXZEJzVXZJVFlxbUlQdXVlQ1BKRjVFWV81akc3MV90T043eldpbUdCZXI5RVh3LWZRQl9nSEdrZXlyNVF3WkNKbVpmRzBqTktEUG1veGNyVE9rNFoyMzdPWTAwUlhhSDdteHltaFdzVTJRQi1MVDk?oc=5))
+- 🦙 **`#LatentBridge` โมเดลเสียงสองทางไร้ดีเลย์**: เทคนิคสกายไดฟ์ดูโอผสานภาพและเสียงสดโดยไม่สูญเสียความฉลาดเดิม ([Link](https://huggingface.co/papers/2612.27098))
+- 🧬 **`#AnalogAI` ชิปอนาล็อกดับร้อนดาต้าเซ็นเตอร์**: มิธธิกเอไอชูเทคโนโลยีคำนวณในหน่วยความจำเตรียมรันโมเดลภาษาใหญ่ ([Link](https://spectrum.ieee.org/analog-ai-chips))
 
-- ⏱️ **[HIGH] สัปดาห์หน้า (ส่งท้ายปี 2026):** การกระจายตัวของฮาร์ดแวร์ Mac mini ล็อตแรกที่ผลิตในอเมริกาถึงมือลูกค้าและการทดสอบประสิทธิภาพจริง
-- ⏱️ **[HIGH] ต้นเดือนมกราคม 2027:** การตรวจพิสูจน์ทางวิชาการต่อข้ออ้างการแก้โจทย์คณิตศาสตร์ Millennium Prize ของ OpenAI
+- ⏱️ **[HIGH] สัปดาห์แรก มกราคม 2027:** การเปิดตัวทัพโมเดลและโปรเซสเซอร์ใหม่ในงาน CES 2027 รับศักราชแห่ง Autonomous Agents
+- ⏱️ **[MEDIUM] กลางเดือน มกราคม 2027:** การทดสอบการใช้งานจริงของ ChatGPT Financial Services กับสถาบันการเงินยักษ์ใหญ่
 
 ---
 *จัดทำและตรวจสอบความถูกต้องโดย Cyber Paparazzi Autonomous Spy Pipeline (Allied HQ)*

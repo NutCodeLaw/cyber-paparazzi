@@ -222,5 +222,37 @@
       }
     ],
     "updated_at": "2026-12-21T13:41:23.666458+07:00"
+  },
+  {
+    "week_id": "2026-W53",
+    "date": "2026-12-28",
+    "episode_title": "The Agentic Shield & The Silicon Borderline",
+    "topics": [
+      {
+        "title": "เกราะเหล็ก Gemini! DeepMind ปล่อย Security Oversight Agent ปราบ Injection ร่วง 3 เท่า",
+        "track": "ai_frontier"
+      },
+      {
+        "title": "Astra ครองวอลล์สตรีท! OpenAI เปิดตัว ChatGPT for Financial Services ติดปีก GPT-6.3",
+        "track": "ai_frontier"
+      },
+      {
+        "title": "Devin ย่อส่วนลงกระเป๋า! Cognition ส่ง AI วิศวกรซอฟต์แวร์สู่ iPhone และ iPad",
+        "track": "software_devtools"
+      },
+      {
+        "title": "ทะลุกำแพงมัลติโมดัล! Skydive Duo ใช้ Differentiable Latent คุยแบบ Full-Duplex ไร้ดีเลย์",
+        "track": "local_open_ai"
+      },
+      {
+        "title": "บอกลาชิปดิจิทัลกินไฟ! Mythic AI เตรียมส่ง Vanguard ชิปอนาล็อกรัน LLM ปี 2027",
+        "track": "deep_tech"
+      },
+      {
+        "title": "เดือดทะลุสภา! ทรัมป์เตือนมาตรการแบนชิปตัวใหม่เสี่ยงจุดชนวนสงครามไต้หวัน",
+        "track": "hardware_silicon"
+      }
+    ],
+    "updated_at": "2026-12-28T14:37:40.113632+07:00"
   }
 ]

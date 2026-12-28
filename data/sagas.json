@@ -2,28 +2,28 @@
   {
     "saga_id": "frontier-elemental-models",
     "series_title": "The Frontier AI Model Race (Google • OpenAI • Anthropic)",
-    "vendor": "OpenAI • Google DeepMind",
-    "episode_badge": "EP.52 • FULL-DUPLEX LIVE & BIO-EMBEDDINGS",
-    "completion_pct": 98,
-    "previously_on": "OpenAI ปล่อยเรือธง GPT-6.3 Astra รับมืองานระดับมหาหิน และจับมือ Ligo Biosciences ลุยเบนช์มาร์ก CryoAnalysisBench",
-    "latest_twist": "OpenAI ลั่นไก GPT-Live-1.2 รองรับ Full-duplex Video แบบเรียลไทม์ ขณะที่ DeepMind ตอกย้ำ Gemma 4 และเปิดตัว EmbeddingGemma for Biomedicine ส่งท้ายปี",
-    "power_up_multiplier": "👁️ Real-Time Full-Duplex Vision & Bio-Search",
-    "next_episode_rumor": "เปิดฉากปี 2027 ด้วยสงครามโมเดล Autonomous Multimodal ทำงานข้ามวันข้ามคืนแบบไร้มนุษย์ควบคุม",
+    "vendor": "Google DeepMind • OpenAI",
+    "episode_badge": "EP.53 • FINANCIAL REASONING & ACTIVE DEFENSE",
+    "completion_pct": 99,
+    "previously_on": "OpenAI ลั่นไก GPT-Live-1.2 รองรับ Full-duplex Video ขณะที่ DeepMind ตอกย้ำ Gemma 4 และ EmbeddingGemma",
+    "latest_twist": "OpenAI ปล่อย GPT-6.3 Astra บุก Financial Services ด้าน DeepMind ตอบโต้ด้วย Security Oversight Agent สกัด Prompt Injection เกือบ 3 เท่า",
+    "power_up_multiplier": "🛡️ 3x Injection Defense & Astra Finance Core",
+    "next_episode_rumor": "ปี 2027 เตรียมรับมือ Autonomous Multimodal Swarm ที่รันระบบไฟแนนซ์แบบอัตโนมัติเต็มรูปแบบ",
     "element_roster": [
       {
-        "number": "13",
-        "symbol": "Gl",
-        "name": "GPT-Live-1.2",
-        "role_tag": "Full-Duplex Vision",
-        "multiplier_badge": "Real-time Vision/Audio",
+        "number": "15",
+        "symbol": "Sa",
+        "name": "Security Oversight Agent",
+        "role_tag": "Real-time Guard",
+        "multiplier_badge": "3x Prompt Defense",
         "status": "NEW"
       },
       {
-        "number": "14",
-        "symbol": "Eg",
-        "name": "EmbeddingGemma Biomed",
-        "role_tag": "Bio Semantic Vector",
-        "multiplier_badge": "Clinical Scale",
+        "number": "16",
+        "symbol": "Af",
+        "name": "Astra Financial Engine",
+        "role_tag": "Enterprise Quant",
+        "multiplier_badge": "Astra-Powered",
         "status": "NEW"
       },
       {
@@ -39,14 +39,30 @@
   {
     "saga_id": "agentic-infra-wars",
     "series_title": "Autonomous Agent Protocols & DevTools",
-    "vendor": "GitHub • Microsoft • OpenAI",
-    "episode_badge": "EP.52 • TERMINAL-BENCH ENERGY EFFICIENCY",
-    "completion_pct": 92,
-    "previously_on": "GitHub Copilot Fusion ครองเบอร์ 1 Coding Agent ด้วยกลยุทธ์ Dynamic Model Routing ลดต้นทุนโทเคนเหลือ 1 ใน 3",
-    "latest_twist": "GitHub และ Microsoft AI for Good Lab เผย Copilot Fusion ประหยัดพลังงานลงถึง 41% ต่อความพยายามบน Terminal-Bench 4.1",
-    "power_up_multiplier": "🌱 41% Less Energy & Server-side Intelligent UI",
-    "next_episode_rumor": "การเปิดตัวมาตรฐาน Agent-to-Agent Swarm ที่วัดผล Carbon-Footprint แบบเรียลไทม์ใน CI/CD",
+    "vendor": "GitHub • Cognition • Microsoft",
+    "episode_badge": "EP.53 • POCKET AGENTS & SLEEP LEARNING",
+    "completion_pct": 95,
+    "previously_on": "GitHub Copilot Fusion ฟาดสถิติประหยัดพลังงานลง 41% บน Terminal-Bench 4.1",
+    "latest_twist": "Devin บุกแพลตฟอร์ม iOS/iPadOS ขณะที่ GitHub เปิดตัว Qubot Agent ที่สามารถเรียนรู้เองระหว่างพักงาน",
+    "power_up_multiplier": "📱 Mobile Coding & In-Between Request Learning",
+    "next_episode_rumor": "การเปิดตัว Agentic CI/CD ที่แก้บั๊กและคอมมิตโค้ดผ่านสมาร์ตโฟนด้วย zero latency",
     "element_roster": [
+      {
+        "number": "40",
+        "symbol": "Dv",
+        "name": "Devin iOS",
+        "role_tag": "Mobile Coding Agent",
+        "multiplier_badge": "iPad/iPhone Native",
+        "status": "NEW"
+      },
+      {
+        "number": "41",
+        "symbol": "Qb",
+        "name": "Qubot Analytics",
+        "role_tag": "Self-Improving Agent",
+        "multiplier_badge": "Dream Learning",
+        "status": "NEW"
+      },
       {
         "number": "37",
         "symbol": "Cf",
@@ -54,43 +70,35 @@
         "role_tag": "Green Coding Router",
         "multiplier_badge": "41% Energy Drop",
         "status": "UNLOCKED"
-      },
-      {
-        "number": "39",
-        "symbol": "Iu",
-        "name": "Intelligent UI Runtime",
-        "role_tag": "Agent Native UI",
-        "multiplier_badge": "Platform-Native",
-        "status": "NEW"
       }
     ]
   },
   {
     "saga_id": "silicon-titan-war",
-    "series_title": "Next-Gen AI Silicon War (NVIDIA • Apple • Intel)",
-    "vendor": "Apple • Micron",
-    "episode_badge": "EP.52 • ONSHORE SILICON DOMINANCE",
-    "completion_pct": 88,
-    "previously_on": "FIA เปิดทางให้ค่าย F1 หันมาพึ่ง GPU และ ML คุมงานแอโรไดนามิกส์ 125 kW TDP",
-    "latest_twist": "Apple ประกาศเริ่มส่งมอบ Mac mini ล็อตแรกที่ประกอบใน Houston สหรัฐฯ พร้อมจับมือ Micron บุกเมมโมรีสัญชาติอเมริกัน",
-    "power_up_multiplier": "🇺🇸 Onshore Assembly & US-Made Memory",
-    "next_episode_rumor": "ชิปประมวลผล M5 รุ่นใหม่ที่จะบรรจุหน่วยความจำความเร็วสูงจาก Micron เพื่อรัน Local Agents ระดับ 70B พารามิเตอร์",
+    "series_title": "Next-Gen AI Silicon War (NVIDIA • Mythic • Analog AI)",
+    "vendor": "Mythic AI • NVIDIA",
+    "episode_badge": "EP.53 • THE ANALOG HARDWARE GAMBIT",
+    "completion_pct": 91,
+    "previously_on": "Apple เริ่มส่งมอบ Mac mini ประกอบในสหรัฐฯ ผนึก Micron คุมชิปความจำอเมริกัน",
+    "latest_twist": "Mythic AI ส่งสัญญาณส่งชิปอนาล็อก Vanguard รับมือเวิร์กโหลด LLM ลดการพึ่งพาดิจิทัลซิลิคอนแบบเดิม",
+    "power_up_multiplier": "⚡ Compute-in-Memory Analog LLM Processing",
+    "next_episode_rumor": "สงครามระบายความร้อนระดับ Microfluidics เพื่อกด TDP ชิปอนาล็อกรุ่นเรือธง",
     "element_roster": [
+      {
+        "number": "26",
+        "symbol": "Vg",
+        "name": "Mythic Vanguard",
+        "role_tag": "Analog LLM Processor",
+        "multiplier_badge": "Compute-in-Memory",
+        "status": "NEW"
+      },
       {
         "number": "24",
         "symbol": "Mm",
         "name": "Houston Mac mini",
         "role_tag": "Onshore Compact Rig",
         "multiplier_badge": "US Assembled",
-        "status": "NEW"
-      },
-      {
-        "number": "25",
-        "symbol": "Mu",
-        "name": "Micron US-Memory",
-        "role_tag": "High-Density RAM",
-        "multiplier_badge": "American Supply",
-        "status": "NEW"
+        "status": "UNLOCKED"
       }
     ]
   }
