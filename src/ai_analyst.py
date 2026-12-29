@@ -7,7 +7,6 @@ import re
 from typing import Any, Dict, List
 
 from google import genai
-from google.genai import types
 
 from src.config import GEMINI_API_KEY, GEMINI_MODELS, SPY_TRACKS
 from src.utils import format_thai_full_date, get_now_bangkok
@@ -504,33 +503,32 @@ def run_spy_analysis(
     last_error = None
     for model_name in GEMINI_MODELS:
         try:
-            print(f"[SpyAnalyst] Intercepting & analyzing via {model_name}...")
-            cfg_kwargs: Dict[str, Any] = {
-                "response_mime_type": "application/json",
-                "temperature": 0.6,
-            }
+            print(f"[SpyAnalyst] Intercepting & analyzing via {model_name} (Interactions API)...")
+            gen_cfg: Dict[str, Any] = {"temperature": 0.6}
             if "lite" not in model_name:
-                cfg_kwargs["thinking_config"] = types.ThinkingConfig(thinking_level="LOW")
+                gen_cfg["thinking_level"] = "low"
             try:
-                response = client.models.generate_content(
+                interaction = client.interactions.create(
                     model=model_name,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(**cfg_kwargs),
+                    input=prompt,
+                    generation_config=gen_cfg,
+                    response_format={"type": "text", "mime_type": "application/json"},
                 )
             except Exception:
-                response = client.models.generate_content(
+                interaction = client.interactions.create(
                     model=model_name,
-                    contents=prompt,
+                    input=prompt,
+                    response_format={"type": "text", "mime_type": "application/json"},
                 )
 
-            um = getattr(response, "usage_metadata", None)
-            if um:
+            usage = getattr(interaction, "usage", None)
+            if usage:
                 print(
-                    f"[SpyAnalyst] Tokens -> prompt={getattr(um, 'prompt_token_count', 0)} "
-                    f"out={getattr(um, 'candidates_token_count', 0)} "
-                    f"think={getattr(um, 'thoughts_token_count', 0) or 0}"
+                    f"[SpyAnalyst] Tokens -> in={getattr(usage, 'total_input_tokens', 0)} "
+                    f"out={getattr(usage, 'total_output_tokens', 0)} "
+                    f"think={getattr(usage, 'total_thought_tokens', 0) or 0}"
                 )
-            raw_text = response.text or ""
+            raw_text = interaction.output_text or ""
             parsed = extract_json_from_response(raw_text)
             validated = sanitize_analysis(parsed, intel_data)
             print(f"[SpyAnalyst] Dossier synthesized cleanly using {model_name}.")
