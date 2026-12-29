@@ -86,7 +86,7 @@ def fetch_direct_rss(feed_cfg: Dict[str, Any]) -> Dict[str, Any]:
             link = _extract_atom_link(entry)
             pub_raw = _find_child_text(entry, ["pubdate", "published", "updated", "date"])
             desc_raw = _find_child_text(entry, ["description", "summary", "content"])
-            snippet = strip_html_tags(desc_raw, max_len=220)
+            snippet = strip_html_tags(desc_raw, max_len=120)
 
             if title and link.startswith(("http://", "https://")):
                 articles.append({
@@ -163,7 +163,7 @@ def fetch_huggingface_papers(limit: int = 6) -> Dict[str, Any]:
                 paper = row.get("paper", {}) if isinstance(row, dict) else {}
                 paper_id = paper.get("id", "")
                 title = (paper.get("title") or row.get("title") or "").strip()
-                summary = strip_html_tags(paper.get("summary") or "", max_len=220)
+                summary = strip_html_tags(paper.get("summary") or "", max_len=120)
                 upvotes = paper.get("upvotes", 0)
                 pub_raw = row.get("publishedAt") or paper.get("publishedAt") or ""
 
@@ -252,6 +252,21 @@ def collect_spy_intel(
     for art in selected:
         track = art.get("track_hint", "ai_frontier")
         items_by_track.setdefault(track, []).append(art)
+
+    def _rank_key(art: Dict[str, Any]) -> tuple[int, float]:
+        tier = str(art.get("tier") or "")
+        if "Tier-1" in tier:
+            tier_rank = 0
+        elif "Tier-2" in tier:
+            tier_rank = 1
+        else:
+            tier_rank = 2
+        dt = parse_pub_date(art.get("pub_date", ""))
+        ts = dt.timestamp() if dt is not None else 0.0
+        return (tier_rank, -ts)
+
+    for track_id in items_by_track:
+        items_by_track[track_id].sort(key=_rank_key)
 
     ok_feeds = sum(1 for f in feed_health if f["ok"] and f["count"] > 0)
     return {

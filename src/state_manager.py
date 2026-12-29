@@ -170,18 +170,23 @@ def append_weekly_history(week_id: str, date_str: str, episode_title: str, topic
     _save_json(HISTORY_FILE, history[-30:])
 
 
-def get_recent_history_context(max_weeks: int = 3) -> str:
+def get_recent_history_context(max_weeks: int = 2) -> str:
     history = load_history()
     if not history:
-        return "ยังไม่มีประวัติการออกอากาศสัปดาห์ก่อนหน้า (Episode 1 — Season Premiere)"
-    blocks = []
+        return "ยังไม่มีประวัติสัปดาห์ก่อนหน้า (Episode 1)"
+    lines = []
     for entry in history[-max_weeks:]:
         w_id = entry.get("week_id", "")
         d_str = entry.get("date", "")
-        ep_title = entry.get("episode_title", "")
-        topic_lines = [f"  - {t.get('title', '')}" for t in entry.get("topics", []) if isinstance(t, dict)]
-        blocks.append(f"[{w_id} | {d_str}] {ep_title}\n" + "\n".join(topic_lines))
-    return "\n\n".join(blocks)
+        ep_title = str(entry.get("episode_title", "")).strip()
+        topics = [
+            str(t.get("title", "")).strip()[:65]
+            for t in entry.get("topics", [])
+            if isinstance(t, dict) and t.get("title")
+        ][:5]
+        topic_part = "; ".join(topics) if topics else "-"
+        lines.append(f"[{w_id}|{d_str}] {ep_title}: {topic_part}")
+    return "\n".join(lines)
 
 
 def load_seen_urls() -> Set[str]:
@@ -212,7 +217,25 @@ def load_sagas() -> List[Dict[str, Any]]:
 
 def get_sagas_context_for_prompt() -> str:
     sagas = load_sagas()
-    return json.dumps(sagas, ensure_ascii=False, indent=2)
+    compact = []
+    for s in sagas[:3]:
+        if not isinstance(s, dict):
+            continue
+        roster = [
+            f"{el.get('symbol', 'Ai')}:{el.get('name', '')}({el.get('status', 'UNLOCKED')})"
+            for el in (s.get("element_roster") or [])[:4]
+            if isinstance(el, dict)
+        ]
+        compact.append({
+            "id": s.get("saga_id", ""),
+            "title": s.get("series_title", ""),
+            "vendor": s.get("vendor", ""),
+            "ep": s.get("episode_badge", ""),
+            "pct": s.get("completion_pct", 70),
+            "last": s.get("latest_twist", ""),
+            "roster": roster,
+        })
+    return json.dumps(compact, ensure_ascii=False, separators=(",", ":"))
 
 
 def update_sagas(updated_sagas: List[Dict[str, Any]]) -> None:

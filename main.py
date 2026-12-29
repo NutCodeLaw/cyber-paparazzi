@@ -7,7 +7,7 @@ import sys
 
 from src.ai_analyst import run_spy_analysis
 from src.notifier import send_telegram_briefing
-from src.reporter import generate_markdown_report, save_all_reports
+from src.reporter import generate_markdown_report, rebuild_cockpit_html_from_disk, save_all_reports
 from src.spy_network import collect_spy_intel
 from src.state_manager import (
     append_weekly_history,
@@ -27,6 +27,7 @@ def main() -> None:
     parser.add_argument("--preview", action="store_true", help="Print Markdown report to stdout without saving")
     parser.add_argument("--force", action="store_true", help="Force regenerate report even if this week ran already")
     parser.add_argument("--dry-run-sources", action="store_true", help="Test Spy Network RSS/API feeds only")
+    parser.add_argument("--rebuild-ui", action="store_true", help="Rebuild index.html and web/index.html from existing data without calling Gemini")
     parser.add_argument("--telegram", action="store_true", help="Explicitly send Telegram briefing locally")
     args = parser.parse_args()
 
@@ -39,6 +40,12 @@ def main() -> None:
     print("📸 Cyber Paparazzi HQ — Weekly IT & AI Intelligence Engine")
     print(f"📅 {thai_date} | Week: {current_week} | Time: {now.strftime('%H:%M:%S')} BKK")
     print("=" * 68)
+
+    if args.rebuild_ui:
+        print("\n[UI] Rebuilding Cyber Cockpit HTML from existing data/latest.json...")
+        rebuild_cockpit_html_from_disk()
+        print("✅ Rebuilt index.html & web/index.html (no API calls, no Telegram).")
+        sys.exit(0)
 
     if args.dry_run_sources:
         print("\n[Dry-Run] Testing 3-Tier Spy Network feeds...")
@@ -70,7 +77,7 @@ def main() -> None:
 
     # 2. Load Weekly History & Series Sagas
     print("\n[2/5] 🧠 Loading Multi-Week Series Sagas & Continuity Context...")
-    history_context = get_recent_history_context(max_weeks=3)
+    history_context = get_recent_history_context(max_weeks=2)
     sagas_context = get_sagas_context_for_prompt()
 
     # 3. Synthesize Visual Intelligence via Gemini

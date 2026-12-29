@@ -1,7 +1,7 @@
 """
 Reporter Module - Visual-First Markdown & Cyber-Intelligence Cockpit Generator
 Enforces Zero Plain-Text Walls: Mermaid series trees, emoji stat bars, Periodic Element tiles,
-1v1 Tug-of-War Showdown, Dual-Mode Switcher, Web Audio Synth FX, and Thai Voice Briefing.
+1v1 Tug-of-War Showdown, and Dual-Mode Switcher (Silent Reading Edition).
 """
 import html
 import json
@@ -604,18 +604,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
       outline-offset: 3px;
     }
 
-    /* Camera Flash FX on Scoop Snap / Mode Toggle */
-    .camera-flash {
-      position: fixed;
-      inset: 0;
-      background: rgba(255, 255, 255, 0.22);
-      pointer-events: none;
-      opacity: 0;
-      z-index: 9000;
-      transition: opacity 0.28s ease-out;
-    }
-    .camera-flash.active { opacity: 1; transition: none; }
-
     /* Wiretap Ticker */
     .wiretap-bar {
       background: var(--wiretap-bg);
@@ -748,10 +736,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
       background: var(--accent-pink);
       color: #ffffff;
       border-color: var(--accent-pink);
-    }
-    .btn-gold {
-      background: color-mix(in srgb, var(--accent-gold) 18%, var(--bg-elevated));
-      border-color: color-mix(in srgb, var(--accent-gold) 55%, transparent);
     }
     .select-box, .search-input {
       background: var(--bg-elevated);
@@ -1328,7 +1312,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
       ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
       .wiretap-scroll { animation: none; }
       .gauge-needle, .arms-bar-fill, .tug-left, .tug-right, .btn, .el-tile { transition: none; }
-      .camera-flash { display: none; }
       html { scroll-behavior: auto; }
     }
 
@@ -1369,7 +1352,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
   </nav>
 
   <a href="#main-content" class="skip-link visually-hidden">ข้ามไปยังเนื้อหาหลัก</a>
-  <div id="camera-flash" class="camera-flash" aria-hidden="true"></div>
   <div id="live-announcer" class="visually-hidden" aria-live="polite"></div>
 
   <!-- Live Spy Wiretap Ticker -->
@@ -1409,9 +1391,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
           <button type="button" id="mode-engineer-btn" class="btn" aria-pressed="false">⚙️ โหมดสเปกวิศวกร</button>
         </div>
 
-        <button type="button" id="voice-play-btn" class="btn btn-gold" aria-pressed="false">🔊 ฟังวิทยุสายลับ 60 วิ</button>
-        <button type="button" id="voice-speed-btn" class="btn" title="ปรับความเร็วเสียง">⏩ 1.1x</button>
-        <button type="button" id="sfx-toggle-btn" class="btn" aria-pressed="true">📸 Shutter FX: ON</button>
         <button type="button" id="copy-md-btn" class="btn">📋 Copy Markdown</button>
       </div>
     </header>
@@ -1545,10 +1524,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
     let activeTrack = "all";
     let activeLaunchCat = "all";
     let searchQuery = "";
-    let sfxEnabled = true;
-    let isSpeaking = false;
-    let voiceRate = 1.1;
-    let audioCtx = null;
 
     function esc(str) {
       return String(str ?? "")
@@ -1567,55 +1542,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
     function announce(msg) {
       const el = document.getElementById("live-announcer");
       if (el) el.textContent = msg;
-    }
-
-    /* Web Audio API Synth FX (Zero external files) */
-    function playSfx(type = "shutter") {
-      if (!sfxEnabled) return;
-      try {
-        if (!audioCtx) {
-          const Ctx = window.AudioContext || window.webkitAudioContext;
-          if (!Ctx) return;
-          audioCtx = new Ctx();
-        }
-        if (audioCtx.state === "suspended") audioCtx.resume();
-
-        const now = audioCtx.currentTime;
-        if (type === "shutter") {
-          // Camera shutter white-noise burst + flash
-          const bufferSize = Math.floor(audioCtx.sampleRate * 0.06);
-          const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
-          const data = buffer.getChannelData(0);
-          for (let i = 0; i < bufferSize; i++) {
-            data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.28));
-          }
-          const src = audioCtx.createBufferSource();
-          src.buffer = buffer;
-          const gain = audioCtx.createGain();
-          gain.gain.setValueAtTime(0.18, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
-          src.connect(gain).connect(audioCtx.destination);
-          src.start(now);
-
-          const flash = document.getElementById("camera-flash");
-          if (flash) {
-            flash.classList.add("active");
-            requestAnimationFrame(() => setTimeout(() => flash.classList.remove("active"), 45));
-          }
-        } else {
-          // Radar Sonar Ping
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = "sine";
-          osc.frequency.setValueAtTime(880, now);
-          osc.frequency.exponentialRampToValueAtTime(1320, now + 0.12);
-          gain.gain.setValueAtTime(0.09, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
-          osc.connect(gain).connect(audioCtx.destination);
-          osc.start(now);
-          osc.stop(now + 0.15);
-        }
-      } catch (e) {}
     }
 
     function renderDossier(d) {
@@ -1777,7 +1703,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
       nav.querySelectorAll("button").forEach(btn => {
         btn.addEventListener("click", () => {
           activeTrack = btn.dataset.track;
-          playSfx("radar");
           renderTrackButtons();
           renderScoops();
           announce(`กรองสายข่าว: ${btn.textContent}`);
@@ -1867,7 +1792,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
       bar.querySelectorAll("button").forEach(btn => {
         btn.addEventListener("click", () => {
           activeLaunchCat = btn.dataset.cat;
-          playSfx("radar");
           renderLaunchFilters();
           renderLaunchTable();
         });
@@ -1930,7 +1854,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
         if (target === "data/latest.json" || sel.selectedIndex === 0) {
           document.getElementById("raw-markdown-data").value = INITIAL_MARKDOWN;
           renderDossier(INITIAL_DOSSIER);
-          playSfx("shutter");
           return;
         }
         try {
@@ -1947,7 +1870,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
             }
           } catch (e) {}
           renderDossier(data);
-          playSfx("shutter");
         } catch (err) {
           alert("การสลับดูแฟ้มย้อนหลังข้ามไฟล์ต้องเปิดผ่านเว็บ (GitHub Pages หรือ Live Server) ครับ");
           sel.selectedIndex = 0;
@@ -1997,7 +1919,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
       } else {
         apply();
       }
-      playSfx("radar");
       announce("เปลี่ยนธีมเป็น " + theme);
     }
 
@@ -2076,7 +1997,7 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
               searchQuery = "";
               const searchEl = document.getElementById("scoop-search");
               if (searchEl) searchEl.value = "";
-              renderTrackNav();
+              renderTrackButtons();
               renderScoops();
               document.getElementById("sec-scoops-h")?.scrollIntoView({ behavior: "smooth" });
             }
@@ -2142,7 +2063,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
         currentMode = "paparazzi";
         pBtn.setAttribute("aria-pressed", "true");
         eBtn.setAttribute("aria-pressed", "false");
-        playSfx("shutter");
         renderScoops();
         announce("เปลี่ยนเป็นโหมดปาปารัสซี่");
       });
@@ -2150,7 +2070,6 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
         currentMode = "engineer";
         pBtn.setAttribute("aria-pressed", "false");
         eBtn.setAttribute("aria-pressed", "true");
-        playSfx("shutter");
         renderScoops();
         announce("เปลี่ยนเป็นโหมดสเปกวิศวกร");
       });
@@ -2160,62 +2079,51 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
         renderScoops();
       });
 
-      const sfxBtn = document.getElementById("sfx-toggle-btn");
-      sfxBtn.addEventListener("click", () => {
-        sfxEnabled = !sfxEnabled;
-        sfxBtn.setAttribute("aria-pressed", String(sfxEnabled));
-        sfxBtn.textContent = sfxEnabled ? "📸 Shutter FX: ON" : "🔇 Shutter FX: OFF";
-        if (sfxEnabled) playSfx("radar");
-      });
+      const copyBtn = document.getElementById("copy-md-btn");
+      const defaultCopyLabel = copyBtn.textContent;
+      let copyTimer = null;
+      let lastCopyMsg = "";
 
-      document.getElementById("copy-md-btn").addEventListener("click", () => {
+      function legacyCopy(text) {
+        const previousFocus = document.activeElement;
+        const field = Object.assign(document.createElement("textarea"), { value: text });
+        field.setAttribute("readonly", "");
+        field.style.cssText = "position:fixed;inset-block-start:0;opacity:0";
+        document.body.append(field);
+        field.select();
+        try {
+          return document.execCommand("copy");
+        } finally {
+          field.remove();
+          if (previousFocus && typeof previousFocus.focus === "function") {
+            previousFocus.focus({ preventScroll: true });
+          }
+        }
+      }
+
+      copyBtn.addEventListener("click", async () => {
         const md = document.getElementById("raw-markdown-data").value;
-        navigator.clipboard.writeText(md).then(() => {
-          playSfx("shutter");
-          announce("คัดลอกรายงาน Markdown แล้ว");
-          alert("📋 คัดลอกรายงาน Markdown เรียบร้อยแล้ว!");
-        });
-      });
-
-      // Thai Voice Spy Briefing
-      const voiceBtn = document.getElementById("voice-play-btn");
-      const speedBtn = document.getElementById("voice-speed-btn");
-      const rates = [1.0, 1.1, 1.25, 1.5];
-      let rateIdx = 1;
-
-      speedBtn.addEventListener("click", () => {
-        rateIdx = (rateIdx + 1) % rates.length;
-        voiceRate = rates[rateIdx];
-        speedBtn.textContent = `⏩ ${voiceRate}x`;
-      });
-
-      voiceBtn.addEventListener("click", () => {
-        if (!("speechSynthesis" in window)) {
-          alert("เบราว์เซอร์นี้ไม่รองรับการอ่านออกเสียงภาษาไทย");
-          return;
+        if (!md) return;
+        let ok = false;
+        try {
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            await navigator.clipboard.writeText(md);
+            ok = true;
+          } else {
+            ok = legacyCopy(md);
+          }
+        } catch (err) {
+          ok = legacyCopy(md);
         }
-        if (isSpeaking) {
-          window.speechSynthesis.cancel();
-          isSpeaking = false;
-          voiceBtn.setAttribute("aria-pressed", "false");
-          voiceBtn.textContent = "🔊 ฟังวิทยุสายลับ 60 วิ";
-          return;
-        }
-        window.speechSynthesis.cancel();
-        const utt = new SpeechSynthesisUtterance(activeDossier.audio_script_th || "");
-        utt.lang = "th-TH";
-        utt.rate = voiceRate;
-        utt.onstart = () => {
-          isSpeaking = true;
-          voiceBtn.setAttribute("aria-pressed", "true");
-          voiceBtn.textContent = "⏹️ หยุดเสียงวิทยุสายลับ";
-        };
-        utt.onend = utt.onerror = () => {
-          isSpeaking = false;
-          voiceBtn.setAttribute("aria-pressed", "false");
-          voiceBtn.textContent = "🔊 ฟังวิทยุสายลับ 60 วิ";
-        };
-        window.speechSynthesis.speak(utt);
+        clearTimeout(copyTimer);
+        let msg = ok ? "✅ คัดลอก Markdown แล้ว" : "❌ คัดลอกไม่สำเร็จ";
+        copyBtn.textContent = msg;
+        if (msg === lastCopyMsg) msg += "\u00A0";
+        lastCopyMsg = msg;
+        announce(msg);
+        copyTimer = setTimeout(() => {
+          copyBtn.textContent = defaultCopyLabel;
+        }, 2000);
       });
     }
 
@@ -2364,5 +2272,34 @@ python main.py --force
     with open(INDEX_HTML_PATH, "w", encoding="utf-8") as f:
         f.write(cockpit_html)
 
+    with open(ROOT_INDEX_HTML_PATH, "w", encoding="utf-8") as f:
+        f.write(cockpit_html)
+
+
+def rebuild_cockpit_html_from_disk() -> None:
+    """Regenerate web/index.html and index.html from existing JSON/Markdown without API calls."""
+    if not LATEST_JSON_PATH.exists():
+        raise FileNotFoundError(f"Missing {LATEST_JSON_PATH}")
+    with open(LATEST_JSON_PATH, "r", encoding="utf-8") as f:
+        payload = json.load(f)
+    raw_markdown = ""
+    if LATEST_MD_PATH.exists():
+        with open(LATEST_MD_PATH, "r", encoding="utf-8") as f:
+            raw_markdown = f.read()
+    else:
+        raw_markdown = generate_markdown_report(payload)
+    archive_index: List[Dict[str, Any]] = []
+    if ARCHIVE_INDEX_PATH.exists():
+        try:
+            with open(ARCHIVE_INDEX_PATH, "r", encoding="utf-8") as f:
+                loaded = json.load(f)
+                if isinstance(loaded, list):
+                    archive_index = loaded
+        except Exception:
+            archive_index = []
+    cockpit_html = build_cyber_cockpit_html(payload, raw_markdown, archive_index)
+    INDEX_HTML_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with open(INDEX_HTML_PATH, "w", encoding="utf-8") as f:
+        f.write(cockpit_html)
     with open(ROOT_INDEX_HTML_PATH, "w", encoding="utf-8") as f:
         f.write(cockpit_html)
