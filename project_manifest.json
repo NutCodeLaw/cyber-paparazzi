@@ -10,8 +10,8 @@
     "cron_utc": "0 1 * * 1"
   },
   "telegram_alert_standard": {
-    "target_room_id": "-1003712039650",
-    "bot_handle": "@Google_Antigravity_alert_bot",
+    "target_room_id": "<SET_IN_GITHUB_ACTIONS_SECRET_TELEGRAM_CHAT_ID>",
+    "bot_handle": "<TELEGRAM_BOT_HANDLE>",
     "policy": "SINGLE_ROOM_ONLY",
     "max_chars": 1200
   },

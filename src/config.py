@@ -31,7 +31,7 @@ load_dotenv(ROOT_DIR / ".env")
 # API Keys & Telegram Config
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "-1003712039650").strip()
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
 # AI Models (Auto-switches from 3.8-flash promo to 4-hydrogen starting 2027-01-01 BKK)
 _BKK_TZ = timezone(timedelta(hours=7))

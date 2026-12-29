@@ -1,7 +1,7 @@
 """
 Telegram Notifier Module - Allied HQ Monday 08:00 AM BKK Synchronized Fast-Bite
 Follows ALLIED_HQ_TELEGRAM_NOTIFICATION_SPEC.md:
-- Exclusive room: -1003712039650
+- Exclusive room: configured via TELEGRAM_CHAT_ID secret
 - Strict <= 1,200 char summary (hard guard 3,500)
 - Never fires during local tests unless --telegram or FORCE_TELEGRAM is explicitly passed
 """
@@ -90,9 +90,9 @@ def send_telegram_briefing(payload: Dict[str, Any]) -> bool:
         return False
 
     bot_token = os.getenv("TELEGRAM_BOT_TOKEN", TELEGRAM_BOT_TOKEN).strip()
-    chat_id = os.getenv("TELEGRAM_CHAT_ID", TELEGRAM_CHAT_ID).strip() or "-1003712039650"
-    if not bot_token:
-        print("[Notifier] TELEGRAM_BOT_TOKEN missing; skipping dispatch.")
+    chat_id = os.getenv("TELEGRAM_CHAT_ID", TELEGRAM_CHAT_ID).strip()
+    if not bot_token or not chat_id:
+        print("[Notifier] TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID missing; skipping dispatch.")
         return False
 
     text = build_telegram_message(payload)
