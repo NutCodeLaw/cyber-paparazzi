@@ -33,26 +33,17 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
-# AI Models (Auto-switches from 3.8-flash promo to 4-hydrogen starting 2027-01-01 BKK)
+# AI Models (Gemini 4 Hydrogen primary + active fallbacks; legacy 3.6-flash removed)
 _BKK_TZ = timezone(timedelta(hours=7))
 _HYDROGEN_CUTOVER_DATE = date(2027, 1, 1)
 
 
 def select_gemini_models(today_bkk: Optional[date] = None) -> List[str]:
-    """Return cost-optimal active Gemini model priority list for the given Bangkok date."""
-    current = today_bkk or datetime.now(_BKK_TZ).date()
-    if current >= _HYDROGEN_CUTOVER_DATE:
-        return [
-            "gemini-4-hydrogen",
-            "gemini-3.8-flash",
-            "gemini-3.6-flash",
-            "gemini-3.5-flash-lite",
-            "gemini-flash-latest",
-        ]
+    """Return cost-optimal active Gemini model priority list (Hydrogen-first)."""
+    _ = today_bkk
     return [
-        "gemini-3.8-flash",
         "gemini-4-hydrogen",
-        "gemini-3.6-flash",
+        "gemini-3.8-flash",
         "gemini-3.5-flash-lite",
         "gemini-flash-latest",
     ]

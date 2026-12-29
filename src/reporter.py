@@ -1517,7 +1517,7 @@ HTML_SHELL_TEMPLATE = r"""<!DOCTYPE html>
     </main>
 
     <footer>
-      <strong>Cyber Paparazzi HQ v2.0</strong> • Autonomous Monday 08:00 AM BKK Spy Pipeline •
+      <strong>Cyber Paparazzi HQ v3.0</strong> • Gemini 4 Hydrogen (Interactions API) • Autonomous Monday 08:00 AM BKK Spy Pipeline •
       Sources: OpenAI, Google AI/DeepMind, NVIDIA, Apple, Microsoft, Ars Technica, The Verge, Tom's Hardware, MIT Tech Review, IEEE Spectrum, Hugging Face, GitHub
     </footer>
   </div>
@@ -2316,8 +2316,8 @@ def save_all_reports(payload: Dict[str, Any], raw_markdown: str) -> None:
 > ส่งสายลับดักรอข่าว Official Labs & Tier-1 Tech Press ทั่วโลก รายงานเป็น **Series + Visual Dossier** ทุกเช้าวันจันทร์ เวลา 08:00 น.
 
 [![Weekly Spy Dispatch](https://img.shields.io/badge/Schedule-Monday%2008%3A00%20BKK-00f5d4?style=for-the-badge)](./.github/workflows/weekly_spy.yml)
-[![Powered By Gemini](https://img.shields.io/badge/AI-Gemini%20Flash%20Series-3b82f6?style=for-the-badge)](https://ai.google.dev/)
-[![Allied HQ](https://img.shields.io/badge/Allied%20HQ-v2.0%20Synchronized-ff4d8d?style=for-the-badge)](./project_manifest.json)
+[![Powered By Gemini](https://img.shields.io/badge/AI-Gemini%204%20Hydrogen%20(Interactions)-3b82f6?style=for-the-badge)](https://ai.google.dev/)
+[![Allied HQ](https://img.shields.io/badge/Allied%20HQ-v3.0%20Synchronized-ff4d8d?style=for-the-badge)](./project_manifest.json)
 
 ---
 
